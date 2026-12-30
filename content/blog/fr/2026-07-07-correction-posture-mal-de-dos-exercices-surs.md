@@ -24,7 +24,7 @@ Les disques intervertébraux perdent aussi de l'hydratation, ce qui réduit l'am
 
 ### Le rôle du travail sédentaire
 
-Des heures passées assis à un bureau ou devant un écran raccourcissent les muscles pectoraux et affaiblissent les extenseurs du dos. Cette imbalance musculaire pousse graduellement la tête et les épaules vers l'avant, créant une posture en "C".
+Des heures passées assis à un bureau ou devant un écran raccourcissent les muscles pectoraux et affaiblissent les extenseurs du dos. Ce déséquilibre musculaire pousse graduellement la tête et les épaules vers l'avant, créant une posture en "C".
 
 ## Les risques associés à la mauvaise posture
 
@@ -34,7 +34,7 @@ Une mauvaise posture chronique peut entraîner plusieurs problèmes de santé :
 - Raideur musculaire et limitation de la mobilité
 - Réduction de la capacité respiratoire
 - Problèmes digestifs liés à la compression abdominale
-- Accumulation de graisse abdominale due à la faiblesse core
+- Accumulation de graisse abdominale due à la faiblesse du core
 
 La bonne nouvelle : ces problèmes sont largement réversibles avec des exercices appropriés et constants.
 
@@ -52,9 +52,9 @@ Ne pas vouloir "réparer" sa posture en une semaine. Les muscles et les structur
 
 Si une douleur vive apparaît, arrêtez immédiatement et consultez un professionnel de santé. Les exercices doivent créer une sensation d'allongement ou de léger travail musculaire, jamais de douleur aigüe.
 
-### Être cohérent plutôt qu'intensif
+### Être régulier plutôt qu'intensif
 
-Dix minutes quotidiennes d'exercices appropriés donnent meilleurs résultats que deux séances intensives par semaine. La cohérence permet aux muscles de s'adapter et aux habitudes posturales de changer progressivement.
+Dix minutes quotidiennes d'exercices appropriés donnent de meilleurs résultats que deux séances intensives par semaine. La régularité permet aux muscles de s'adapter et aux habitudes posturales de changer progressivement.
 
 ## Exercices de correction posturale pour adultes de 40 ans et plus
 
@@ -113,6 +113,6 @@ Il n'est jamais trop tard. Les adultes de 60, 70 ans et plus voient des amélior
 
 ## Conclusion
 
-Corriger sa posture sans aggraver son mal de dos est tout à fait possible avec des exercices appropriés et une progression graduée. La clé réside dans la cohérence plutôt que l'intensité, en commençant par la respiration consciente, puis en travaillant progressivement l'alignement et le mouvement intégré.
+Corriger sa posture sans aggraver son mal de dos est tout à fait possible avec des exercices appropriés et une progression graduée. La clé réside dans la régularité plutôt que l'intensité, en commençant par la respiration consciente, puis en travaillant progressivement l'alignement et le mouvement intégré.
 
-BellyOff offre une approche structurée et adaptée aux adultes de 40 ans et plus, avec la méthode des trois phases qui guide vous à travers chaque étape. Téléchargez gratuitement l'application BellyOff dès aujourd'hui et découvrez comment 10 minutes quotidiennes peuvent transformer votre posture, soulager votre dos et vous aider à atteindre vos objectifs de santé abdominale.
+BellyOff offre une approche structurée et adaptée aux adultes de 40 ans et plus, avec la méthode des trois phases qui vous guide à travers chaque étape. Téléchargez gratuitement l'application BellyOff dès aujourd'hui et découvrez comment 10 minutes quotidiennes peuvent transformer votre posture, soulager votre dos et vous aider à atteindre vos objectifs de santé abdominale.

@@ -42,7 +42,7 @@ Unlike surface ab muscles (the rectus abdominis), your transverse abdominis wrap
 
 Healthy diaphragmatic breathing builds intra-abdominal pressure in a controlled, supportive way. This internal pressure acts like a hydraulic system, stabilizing your spine and supporting your organs. The pelvic floor muscles at the base of this system also engage reflexively, creating a complete core support system.
 
-This pressure system is far more functional than isolated abdominal crunches. It trains your core to work as nature intended: as a integrated unit that protects and supports your whole body.
+This pressure system is far more functional than isolated abdominal crunches. It trains your core to work as nature intended: as an integrated unit that protects and supports your whole body.
 
 ### The Postural Benefits
 

@@ -29,7 +29,7 @@ Au cours de cette première semaine avec BellyOff, vous établissez une relation
 
 ### Résultats attendus à la fin de la semaine 1
 
-À la fin de la première semaine, vous ne verrez probablement pas de changements majeurs à l'échelle de la balance. Cependant, vous remarquerez peut-être que votre respiration est plus profonde et que vous êtes plus consciente de votre posture tout au long de la journée. C'est le moment où les habitudes commencent à se former.
+À la fin de la première semaine, vous ne verrez probablement pas de changements majeurs sur la balance. Cependant, vous remarquerez peut-être que votre respiration est plus profonde et que vous êtes plus consciente de votre posture tout au long de la journée. C'est le moment où les habitudes commencent à se former.
 
 ## Semaine 2 : L'amélioration posturale
 
@@ -55,7 +55,7 @@ La troisième semaine approfondit vos progrès avec la Phase C : le mouvement. V
 ### Ce que vous ressentirez
 
 - Une augmentation de la force abdominale
-- Une meilleure coordination et équilibre
+- Une meilleure coordination et un meilleur équilibre
 - Une légère augmentation du rythme cardiaque pendant l'exercice
 - Une plus grande capacité à engager les muscles profonds intentionnellement
 

@@ -12,7 +12,7 @@ image_caption: "Les exercices somatiques réduisent le ventre sans le pic de cor
 
 ## Mouvements somatiques ou exercices intensifs : quelle approche choisir pour réduire le ventre ?
 
-La réduction du ventre après 40 ans demande une stratégie adaptée à votre corps en évolution. Les mouvements somatiques, basés sur la conscience corporelle et les micromouvement contrôlés, offrent une approche douce mais profonde. Les exercices intensifs, en revanche, augmentent rapidement la fréquence cardiaque et brûlent des calories rapidement.
+La réduction du ventre après 40 ans demande une stratégie adaptée à votre corps en évolution. Les mouvements somatiques, basés sur la conscience corporelle et les micromouvements contrôlés, offrent une approche douce mais profonde. Les exercices intensifs, en revanche, augmentent rapidement la fréquence cardiaque et brûlent des calories rapidement.
 
 La réponse courte : les deux approches peuvent fonctionner, mais pas de la même manière ni pour les mêmes raisons. Les mouvements somatiques excellent à restaurer la connexion avec votre corps, corriger la posture et activer les muscles profonds. Les exercices intensifs brûlent plus de calories à court terme, mais peuvent être difficiles à maintenir régulièrement et risquent de surcharger un corps qui change. Pour la plupart des adultes de 40 ans et plus cherchant une réduction durable du ventre, une approche hybride ou progressive fonctionne mieux qu'un seul type d'exercice.
 
@@ -22,11 +22,11 @@ La réponse courte : les deux approches peuvent fonctionner, mais pas de la mêm
 
 Le mouvement somatique, c'est bouger avec une conscience pleine de votre corps. Au lieu de chercher à "brûler" des calories, vous réapprenez à sentir et utiliser correctement vos muscles. Ces mouvements sont lents, intentionnels et souvent petits, mais étonnamment efficaces pour engager les muscles profonds du noyau (core).
 
-Ce que BellyOff appelle "Phase A breathing" s'inscrit dans cette logique : avant tout mouvement intense, vous apprenez à respirer correctement et à réveiller les muscles stabilisateurs profonds. C'est la fondation.
+Ce que BellyOff appelle "Phase A (respiration)" s'inscrit dans cette logique : avant tout mouvement intense, vous apprenez à respirer correctement et à réveiller les muscles stabilisateurs profonds. C'est la fondation.
 
 ### Avantages pour la réduction du ventre
 
-- Activation des muscles transversaux abdominaux, souvent "endormis" après 40 ans
+- Activation des muscles transverses abdominaux, souvent "endormis" après 40 ans
 - Amélioration de la posture, ce qui réduit l'apparence du ventre naturellement
 - Moins de stress articulaire et de fatigue
 - Résultats visibles grâce à l'amélioration de la posture et de la tonicité
@@ -48,7 +48,7 @@ L'exercice intensif, c'est bouger rapidement, avec effort, pour augmenter votre 
 - Peut créer des résultats visibles rapidement chez certaines personnes
 - Efficace pour réduire la graisse viscérale (celle autour des organes)
 
-Cependant, après 40 ans, le corps se récupère différemment. Les exercices intensifs demandent plus de sommeil, plus de nutrition, et certaines personnes risquent de se blesser si elles manquent de base technique ou de conscience corporelle.
+Cependant, après 40 ans, le corps récupère différemment. Les exercices intensifs demandent plus de sommeil, plus de nutrition, et certaines personnes risquent de se blesser si elles manquent de base technique ou de conscience corporelle.
 
 ## Comparaison directe pour les adultes de 40 ans et plus
 
@@ -60,9 +60,9 @@ Un corps sans conscience de sa posture peut faire des burpees tous les jours san
 
 ### Durabilité et constance
 
-C'est où les mouvements somatiques brillent pour les adultes de 40 ans et plus. Vous pouvez les faire tous les jours, même quand vous êtes fatigué ou stressé. Dix minutes de mouvement somatique conscient reste un succès. Dix minutes d'exercice intensif, c'est à peine un échauffement.
+C'est là que les mouvements somatiques brillent pour les adultes de 40 ans et plus. Vous pouvez les faire tous les jours, même quand vous êtes fatigué ou stressé. Dix minutes de mouvement somatique conscient restent un succès. Dix minutes d'exercice intensif, c'est à peine un échauffement.
 
-La constance bât l'intensité. BellyOff propose justement des sessions de 10 minutes quotidiennes parce que c'est faisable dans une vie réelle. Phase B (posture) et Phase C (mouvement) s'ajoutent progressivement à Phase A, construisant une pratique soutenable.
+La constance bat l'intensité. BellyOff propose justement des sessions de 10 minutes quotidiennes parce que c'est faisable dans une vie réelle. Phase B (posture) et Phase C (mouvement) s'ajoutent progressivement à la Phase A, construisant une pratique soutenable.
 
 ### Impact sur les articulations et le stress
 
@@ -90,11 +90,11 @@ Cette combinaison gère le stress, maintient un déficit calorique modéré, pro
 
 ## Quand choisir l'un plutôt que l'autre ?
 
-Choisissez les mouvements somatiques si vous êtes nouveau à l'exercice régulier, si vous avez des douleurs ou des antécédents de blessures, ou si vous préférez une approche lente mais profonde.
+Choisissez les mouvements somatiques si vous débutez dans l'exercice régulier, si vous avez des douleurs ou des antécédents de blessures, ou si vous préférez une approche lente mais profonde.
 
 Choisissez les exercices intensifs si vous avez déjà une base de condition physique, si vous aimez le défi et l'intensité, et si vous pouvez récupérer correctement.
 
-Pour la plupart des adultes de 40 ans et plus cherchant une réduction durable du ventre, commencez somatique, puis progressez.
+Pour la plupart des adultes de 40 ans et plus cherchant une réduction durable du ventre, commencez par des mouvements somatiques, puis progressez.
 
 ## FAQ
 

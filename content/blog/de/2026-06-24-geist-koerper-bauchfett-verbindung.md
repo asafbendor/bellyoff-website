@@ -26,15 +26,15 @@ Chronischer Stress führt zu erhöhten, konstanten Cortisolleveln. Das fördert 
 
 Die gute Nachricht: Durch bewusstes Stressmanagement können Sie diesen Prozess umkehren. Regelmässige Bewegung, Entspannungstechniken und ausreichend Schlaf senken den Cortisolspiegel.
 
-Die BellyOff-App nutzt genau diesen Ansatz. Mit den 10-minütigen Workouts lernen Sie, wie Phase A (Atemtechniken) Ihren Nervensystem beruhigt und Stress abbaut, während Sie gleichzeitig Bauchmuskulatur aufbauen.
+Die BellyOff-App nutzt genau diesen Ansatz. Mit den 10-minütigen Workouts lernen Sie, wie Phase A (Atemtechniken) Ihr Nervensystem beruhigt und Stress abbaut, während Sie gleichzeitig Bauchmuskulatur aufbauen.
 
 ## Schlaf und emotionale Zustände
 
 ### Schlafmangel und Hunger
 
-Schlechter Schlaf ist ein unterschätzter Faktor bei der Bauchfetteinlagerung. Wenn wir zu wenig schlafen, steigt der Ghrelinspiegel (das "Hunghormon") und sinkt der Leptin-Spiegel (das "Sättigungshormon"). Das führt zu verstärktem Appetit auf kalorienreiche Lebensmittel - besonders auf zucker- und fetthaltige Snacks.
+Schlechter Schlaf ist ein unterschätzter Faktor bei der Bauchfetteinlagerung. Wenn wir zu wenig schlafen, steigt der Ghrelinspiegel (das "Hungerhormon") und sinkt der Leptin-Spiegel (das "Sättigungshormon"). Das führt zu verstärktem Appetit auf kalorienreiche Lebensmittel - besonders auf zucker- und fetthaltige Snacks.
 
-Studien zeigen, dass Menschen, die nur 5-6 Stunden schlafen, deutlich mehr Bauchfett haben als jene, die 7-9 Stunden schlafen. Diese Unterschied ist unabhängig von der Gesamtkalorienzufuhr.
+Studien zeigen, dass Menschen, die nur 5-6 Stunden schlafen, deutlich mehr Bauchfett haben als jene, die 7-9 Stunden schlafen. Dieser Unterschied ist unabhängig von der Gesamtkalorienzufuhr.
 
 ### Emotionale Zustände und Essverhalten
 
@@ -46,11 +46,11 @@ Wenn Sie Ihre Emotionen besser verstehen und regulieren können, haben Sie autom
 
 ### Wie Bewegung das Mindset verändert
 
-Tägliche Bewegung ist nicht nur wichtig für den Muskelaufbau und die Kalorienverbrennung. Sie wirkt auch direkt auf unsere psychische Gesundheit. Nach einem Workout schüttet der Körper Endorphine aus - natürliche "Glückshormone", die Stress abbau und Stimmung verbessern.
+Tägliche Bewegung ist nicht nur wichtig für den Muskelaufbau und die Kalorienverbrennung. Sie wirkt auch direkt auf unsere psychische Gesundheit. Nach einem Workout schüttet der Körper Endorphine aus - natürliche "Glückshormone", die Stress abbauen und die Stimmung verbessern.
 
 BellyOff versteht diesen Zusammenhang. Die 10-minütigen Sessions kombinieren gezieltes Training mit Atemtechniken (Phase A) und bewusster Körperhaltung (Phase B), um sowohl den physischen als auch den mentalen Aspekt zu beeinflussen.
 
-### Die 3-Phase-Methode als ganzheitlicher Ansatz
+### Die 3-Phasen-Methode als ganzheitlicher Ansatz
 
 Die BellyOff-Methode funktioniert auf drei Ebenen:
 
@@ -95,4 +95,4 @@ Ja, definitiv. Mit 40+ ändern sich die Hormonlevels natürlicherweise. Stressma
 
 ## Nächste Schritte
 
-Die Geist-Körper-Verbindung ist kein mystisches Konzept - sie ist Biologie. Wenn Sie bereit sind, diese Verbindung für Ihre Bauchfettreduktion zu nutzen, laden Sie BellyOff herunter und starten Sie heute. 10 Minuten am Tag, 3 Phasen, messbare Ergebnisse. Kostenlosen Download für iOS und Android.
+Die Geist-Körper-Verbindung ist kein mystisches Konzept - sie ist Biologie. Wenn Sie bereit sind, diese Verbindung für Ihre Bauchfettreduktion zu nutzen, laden Sie BellyOff herunter und starten Sie heute. 10 Minuten am Tag, 3 Phasen, messbare Ergebnisse. Kostenloser Download für iOS und Android.

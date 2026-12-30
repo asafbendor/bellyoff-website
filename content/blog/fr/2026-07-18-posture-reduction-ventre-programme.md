@@ -14,7 +14,7 @@ image_caption: "Posture et ventre sont liés : alignez la colonne et le ventre p
 
 La posture est le fondement d'un programme efficace de réduction du ventre, pourtant elle est souvent oubliée. Une posture correcte active naturellement vos muscles abdominaux profonds, améliore votre digestion et aide votre corps à brûler plus de calories au repos. En revanche, une posture affaissée compresse vos organes digestifs, encourage l'accumulation de graisse viscérale et rend vos abdominaux inactifs, même pendant l'exercice.
 
-Chez BellyOff, nous avons reconnu cette lacune et intégré la posture comme pilier central de notre approche en trois phases. Lorsque vous corriger votre posture, vous créez les conditions idéales pour transformer votre silhouette de façon durable.
+Chez BellyOff, nous avons reconnu cette lacune et intégré la posture comme pilier central de notre approche en trois phases. Lorsque vous corrigez votre posture, vous créez les conditions idéales pour transformer votre silhouette de façon durable.
 
 
 ## Pourquoi la posture est le chaînon manquant
@@ -27,14 +27,14 @@ Une posture redressée, en revanche, étire vos muscles abdominaux et augmente l
 
 ### Activation musculaire et engagement naturel
 
-Beaucoup de personnes font des centaines d'abdominaux sans résultats, car leurs muscles ne sont pas correctement engagés. Une mauvaise posture désactive les stabilisateurs profonds du noyau.
+Beaucoup de personnes font des centaines d'abdominaux sans résultats, car leurs muscles ne sont pas correctement engagés. Une mauvaise posture désactive les stabilisateurs profonds du tronc.
 
 Quand vous tenez une bonne posture, vous activez automatiquement :
 
 - Les muscles transverses profonds qui maintiennent le ventre rentré
 - Les muscles érecteurs du rachis qui soutiennent votre colonne vertébrale
 - Le diaphragme, qui améliore la respiration et la digestion
-- Les muscles pelviens, qui stabilisent tout le noyau
+- Les muscles pelviens, qui stabilisent tout le tronc
 
 Cette activation est le point de départ de tout changement visible.
 
@@ -43,7 +43,7 @@ Cette activation est le point de départ de tout changement visible.
 
 ### Phase A : Respiration fondamentale
 
-Avant de corriger votre posture, vous apprenez à respirer correctement. Une respiration diaphragmatique profonde renforce votre sangle abdominale et oxygène vos muscles pour un meilleur brûlage de graisse.
+Avant de corriger votre posture, vous apprenez à respirer correctement. Une respiration diaphragmatique profonde renforce votre sangle abdominale et oxygène vos muscles pour une meilleure combustion des graisses.
 
 Une bonne respiration commence par une bonne posture. C'est pourquoi nous commençons par établir les fondations.
 
@@ -119,7 +119,7 @@ Placez un miroir à proximité de votre bureau ou utilisez des rappels visuels p
 
 ### Combien de temps avant de voir les résultats d'une meilleure posture ?
 
-Vous remarquerez une apparence différente immédiatement quand vous vous redressez. Cependant, les véritables transformations prennent 3 à 4 semaines de pratique cohérente, lorsque vos muscles stabilisateurs deviennent plus forts et que la bonne posture devient naturelle.
+Vous remarquerez une apparence différente immédiatement quand vous vous redressez. Cependant, les véritables transformations prennent 3 à 4 semaines de pratique régulière, lorsque vos muscles stabilisateurs deviennent plus forts et que la bonne posture devient naturelle.
 
 ### La posture seule peut-elle réduire le ventre ?
 
@@ -140,4 +140,4 @@ La posture est le chaînon manquant que vous cherchiez. Elle n'est pas sexy sur 
 
 Si vous êtes prêt à découvrir comment une meilleure posture peut réduire votre ventre, téléchargez gratuitement BellyOff et commencez les 10 minutes quotidiennes. Vous verrez rapidement pourquoi tant de personnes de 40 ans et plus transforment leur silhouette grâce à cette approche souvent négligée.
 
-Votre posture change votre vie. Faisons ensemble.
+Votre posture change votre vie. Faisons-le ensemble.

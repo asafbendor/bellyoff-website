@@ -1,5 +1,5 @@
 ---
-title: "Mouvements somatiques ou exercices haute intensité : lequel choisir pour réduire le ventre ?"
+title: "Mouvements somatiques ou exercices à haute intensité : lesquels choisir pour réduire le ventre ?"
 date: "2026-08-01"
 lang: "fr"
 category: "movement"
@@ -18,7 +18,7 @@ Après 40 ans, le choix entre les mouvements somatiques et l'exercice haute inte
 
 ### Qu'est-ce que la somatique ?
 
-Les mouvements somatiques sont des exercices lents, conscients et intentionnels qui reconnecter vos muscles à votre système nerveux. Contrairement à l'exercice traditionnel basé sur la performance, les mouvements somatiques se concentrent sur la sensation et la libération des tensions chroniques. Cela signifie que vous écoutez activement les signaux de votre corps à chaque instant du mouvement.
+Les mouvements somatiques sont des exercices lents, conscients et intentionnels qui reconnectent vos muscles à votre système nerveux. Contrairement à l'exercice traditionnel basé sur la performance, les mouvements somatiques se concentrent sur la sensation et la libération des tensions chroniques. Cela signifie que vous écoutez activement les signaux de votre corps à chaque instant du mouvement.
 
 ### Comment fonctionnent les mouvements somatiques pour le ventre
 
@@ -28,7 +28,7 @@ Votre abdomen accumule souvent une tension résiduelle liée au stress, à la po
 
 - Conviennent aux articulations sensibles et aux dos douloureux
 - Réduisent le stress et activent le système nerveux parasympathique
-- Crée une conscience corporelle durable
+- Créent une conscience corporelle durable
 - Moins d'impact, donc plus facile à maintenir quotidiennement
 - Particulièrement efficaces pour les personnes sédentaires
 
@@ -96,7 +96,7 @@ Optez pour une approche prioritairement somatique si vous avez :
 L'exercice haute intensité convient mieux si vous avez :
 
 - Déjà une bonne condition physique de base
-- Une histoire d'exercice régulier
+- Un historique d'exercice régulier
 - Des articulations saines
 - Un métabolisme lent ou une résistance à la perte de poids
 - Un amour pour les défis physiques
@@ -119,11 +119,11 @@ Oui, tout à fait. Par exemple, pratiquez les mouvements somatiques 5 jours par 
 
 ### Les mouvements somatiques conviennent-ils vraiment après 40 ans ?
 
-Les mouvements somatiques sont particulièrement adaptés après 40 ans. À cet âge, le corps a accumulé des tensions et des patterns inefficaces. La somatique les corrige sans stress. C'est pourquoi BellyOff cible spécifiquement les adultes 40 ans et plus.
+Les mouvements somatiques sont particulièrement adaptés après 40 ans. À cet âge, le corps a accumulé des tensions et des patterns inefficaces. La somatique les corrige sans stress. C'est pourquoi BellyOff cible spécifiquement les adultes de 40 ans et plus.
 
 ### Et si j'ai très peu de temps chaque jour ?
 
-Si vous avez seulement 10 minutes, les mouvements somatiques sont votre meilleur allié. Vous ferez plus de progrès avec 10 minutes quotidiennes de somatique que 3 séances hebdomadaires de HIIT que vous abandonnerez par fatigue. La régularité bat l'intensité.
+Si vous avez seulement 10 minutes, les mouvements somatiques sont votre meilleur allié. Vous ferez plus de progrès avec 10 minutes quotidiennes de somatique qu'avec 3 séances hebdomadaires de HIIT que vous abandonnerez par fatigue. La régularité bat l'intensité.
 
 ## Commencez votre transformation dès aujourd'hui
 

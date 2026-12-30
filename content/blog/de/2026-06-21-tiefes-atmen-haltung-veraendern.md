@@ -34,7 +34,7 @@ Dein Zwerchfell ist ein großer Muskel unter deinen Lungen. Wenn du tief einatme
 
 Tiefes Atmen signalisiert deinem Körper, dass alles in Ordnung ist. Das aktiviert dein parasympathisches Nervensystem, den "Ruhe- und Verdauungsmodus". Wenn dein Körper entspannt ist, entspannen sich auch deine Muskeln - besonders in Nacken und Schultern. Eine entspannte Muskulatur erlaubt deiner Wirbelsäule, ihre natürliche S-Form anzunehmen, was automatisch zu besserer Haltung führt.
 
-## Die 3-Phase-Methode: Atemtechnik zur Haltungsverbesserung
+## Die 3-Phasen-Methode: Atemtechnik zur Haltungsverbesserung
 
 BellyOff nutzt eine bewährte 3-Phasen-Methode, die speziell für Erwachsene ab 40 entwickelt wurde:
 
@@ -44,7 +44,7 @@ Hier lernst du, richtig vom Zwerchfell aus zu atmen. Fünf Sekunden einatmen dur
 
 ### Phase B: Haltungsarbeit (Posture)
 
-Nachdem du deine Atemtechnik stabilisiert hast, kombinierst du sie mit bewussten Haltungskorrektionen. Mit jeder tiefen Einatmung richtest du dich ein wenig mehr auf, bis aufrechte Haltung zur Gewohnheit wird. Diese Phase braucht kein hartes Trainieren - es geht um sanfte, wiederholte Neuprogrammierung deines Körpers.
+Nachdem du deine Atemtechnik stabilisiert hast, kombinierst du sie mit bewussten Haltungskorrekturen. Mit jeder tiefen Einatmung richtest du dich ein wenig mehr auf, bis aufrechte Haltung zur Gewohnheit wird. Diese Phase braucht kein hartes Trainieren - es geht um sanfte, wiederholte Neuprogrammierung deines Körpers.
 
 ### Phase C: Bewegung (Movement)
 
@@ -74,7 +74,7 @@ Eine aufrechte Körperhaltung verbessert nicht nur dein äußeres Erscheinungsbi
 - Bessere Atmungseffizienz und mehr Energie
 - Reduziertes Bauchfett durch stabilere Rumpfmuskulatur
 
-Mit nur 10 Minuten tägliches Training, wie in der BellyOff-App, können diese Veränderungen innerhalb von vier bis acht Wochen sichtbar werden.
+Mit nur 10 Minuten täglichem Training, wie in der BellyOff-App, können diese Veränderungen innerhalb von vier bis acht Wochen sichtbar werden.
 
 ## FAQ
 
@@ -88,12 +88,12 @@ Ja, tiefes Zwerchfell-Atmen ist sogar therapeutisch für viele Rückenprobleme. 
 
 ### Kann ich diese Atemtechniken überall praktizieren?
 
-Absolut. Du kannst tiefes Atmen im Büro, zu Hause, im Auto oder im Park praktizieren. Es braucht keine spezielle Ausrüstung, keinen viel Platz und keinen großen Zeitaufwand. Deshalb ist es perfekt für Erwachsene mit einem vollen Terminkalender.
+Absolut. Du kannst tiefes Atmen im Büro, zu Hause, im Auto oder im Park praktizieren. Es braucht keine spezielle Ausrüstung, nicht viel Platz und keinen großen Zeitaufwand. Deshalb ist es perfekt für Erwachsene mit einem vollen Terminkalender.
 
 ### Hilft bessere Haltung wirklich bei Bauchfettabbau?
 
-Ja, indirekt. Bessere Haltung bedeutet aktivierte Rumpfmuskulatur, die konstant kalorien verbrennt. Außerdem unterstützt aufrechtes Sitzen bessere Verdauung und reduziert das Gefühl von Aufgeblähtheit. Kombiniert mit den anderen Funktionen von BellyOff führt das zu sichtbaren Ergebnissen.
+Ja, indirekt. Bessere Haltung bedeutet aktivierte Rumpfmuskulatur, die konstant Kalorien verbrennt. Außerdem unterstützt aufrechtes Sitzen bessere Verdauung und reduziert das Gefühl von Aufgeblähtheit. Kombiniert mit den anderen Funktionen von BellyOff führt das zu sichtbaren Ergebnissen.
 
 ## Beginne deine Reise zu besserer Haltung
 
-Tiefes Atmen ist dein natürliches Werkzeug für eine aufrechte Haltung - kostenlos und immer verfügbar. Laden dir die BellyOff-App kostenlos herunter und starten mit der Phase-A-Atemtechnik. In nur 10 Minuten pro Tag kannst du deinen Körper neu trainieren und dich wieder aufrecht, energisch und selbstbewusst fühlen. Dein Körper dankt dir bereits nach wenigen Wochen.
+Tiefes Atmen ist dein natürliches Werkzeug für eine aufrechte Haltung - kostenlos und immer verfügbar. Lade dir die BellyOff-App kostenlos herunter und starte mit der Phase-A-Atemtechnik. In nur 10 Minuten pro Tag kannst du deinen Körper neu trainieren und dich wieder aufrecht, energiegeladen und selbstbewusst fühlen. Dein Körper dankt dir bereits nach wenigen Wochen.

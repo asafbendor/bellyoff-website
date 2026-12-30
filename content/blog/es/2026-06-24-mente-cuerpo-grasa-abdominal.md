@@ -72,13 +72,13 @@ Priorizar 7-9 horas de sueño consistente es tan importante como el ejercicio. D
 
 ### ¿Puedo reducir grasa abdominal solo con técnicas de respiración?
 
-La respiración es una herramienta poderosa para reducir el cortisol y el estrés, pero es más efectiva como parte de un enfoque integral. BellyOff combina respiración, postura consciente y movimiento porque funcionan sinérgicamente. La respiración calma tu mente, la postura mejora tu relación con tu cuerpo, y el movimiento tonifica tu núcleo. Juntos, crean cambios reales.
+La respiración es una herramienta poderosa para reducir el cortisol y el estrés, pero es más efectiva como parte de un enfoque integral. BellyOff combina respiración, postura consciente y movimiento porque funcionan sinérgicamente. La respiración calma tu mente, la postura mejora tu relación con tu cuerpo, y el movimiento tonifica tu core. Juntos, crean cambios reales.
 
 ### ¿A qué edad es más importante la conexión mente-cuerpo?
 
 Después de los 40 años, la conexión mente-cuerpo se vuelve aún más crítica. Los cambios hormonales naturales y el estrés acumulado de décadas hacen que el cuerpo sea más sensible al cortisol. Esto significa que el trabajo mental y emocional es especialmente valioso en esta etapa de la vida.
 
-### ¿Cuánto tiempo tarda en verse resultado si reduzco el estrés mental?
+### ¿Cuánto tiempo tardan en verse resultados si reduzco el estrés mental?
 
 Cambios reales toman consistencia. Muchas personas notan que duermen mejor y se sienten menos ansiosas en 1-2 semanas. La reducción visible de grasa abdominal generalmente toma 4-8 semanas de práctica consistente, combinada con una alimentación consciente y movimiento regular.
 

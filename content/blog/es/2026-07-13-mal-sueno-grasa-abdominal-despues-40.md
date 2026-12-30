@@ -12,7 +12,7 @@ image_caption: "La falta de sueño y el aumento de peso se unen por un cortisol 
 
 ## ¿Por qué el mal sueño aumenta la grasa abdominal después de los 40?
 
-Después de los 40 años, el cuerpo cambia significativamente en la forma en que procesa el sueño y la energía. Cuando durmamos mal o insuficiente, nuestro cuerpo produce más cortisol, la hormona del estrés, que favorece el almacenamiento de grasa especialmente en la zona abdominal. Además, la falta de sueño reduce la sensibilidad a la insulina y aumenta el apetito, creando un ciclo difícil de romper. La conexión entre dormir poco y acumular grasa visceral es directa: mientras descansamos, nuestro metabolismo se regula, se restauran los niveles hormonales y se queman calorías de manera más eficiente.
+Después de los 40 años, el cuerpo cambia significativamente en la forma en que procesa el sueño y la energía. Cuando dormimos mal o insuficiente, nuestro cuerpo produce más cortisol, la hormona del estrés, que favorece el almacenamiento de grasa especialmente en la zona abdominal. Además, la falta de sueño reduce la sensibilidad a la insulina y aumenta el apetito, creando un ciclo difícil de romper. La conexión entre dormir poco y acumular grasa visceral es directa: mientras descansamos, nuestro metabolismo se regula, se restauran los niveles hormonales y se queman calorías de manera más eficiente.
 
 ## La ciencia detrás del sueño y la grasa abdominal
 
@@ -74,13 +74,13 @@ Una postura inadecuada durante el día también afecta el sueño nocturno, gener
 
 ### El movimiento diurno favorece el sueño nocturno
 
-Las rutinas de movimiento leve y sostenido durante el día, como los trabajos en Fase C del programa BellyOff, mejoran significativamente la calidad del sueño nocturno. Este movimiento regular también acelera el metabolismo y equilibra los niveles hormonales que se regulan durante el sueño.
+Las rutinas de movimiento leve y sostenido durante el día, como los ejercicios de la Fase C del programa BellyOff, mejoran significativamente la calidad del sueño nocturno. Este movimiento regular también acelera el metabolismo y equilibra los niveles hormonales que se regulan durante el sueño.
 
 ## Cambios que notarás al mejorar tu sueño
 
 Después de una o dos semanas de mejor sueño, notarás reducción en los antojos de alimentos poco saludables y mayor energía durante el día. Tu concentración mejorará y te resultará más fácil mantener una rutina de ejercicio y nutrición saludable.
 
-En dos a cuatro semanas de sueño consistente de calidad, combinado con ejercicio regular, comenzarás a ver cambios en la composición de tu cuerpo, especialmente en la reducción de grasa abdominal. La paciencia y la consistencia son clave a esta etapa de la vida.
+En dos a cuatro semanas de sueño consistente de calidad, combinado con ejercicio regular, comenzarás a ver cambios en la composición de tu cuerpo, especialmente en la reducción de grasa abdominal. La paciencia y la consistencia son clave en esta etapa de la vida.
 
 ## FAQ
 

@@ -36,7 +36,7 @@ Ce processus s'amplifie si vous combinez stress chronique, sommeil insuffisant e
 
 ### Changements hormonaux naturels
 
-Après 40 ans, le corps connaît des transitions hormonales majeures. Ces changements rendent le corps plus sensible au stress et plus prone à stocker de la graisse abdominale. Le métabolisme ralentit également, ce qui signifie que le même niveau d'activité ne brûle plus autant de calories qu'auparavant.
+Après 40 ans, le corps connaît des transitions hormonales majeures. Ces changements rendent le corps plus sensible au stress et plus enclin à stocker de la graisse abdominale. Le métabolisme ralentit également, ce qui signifie que le même niveau d'activité ne brûle plus autant de calories qu'auparavant.
 
 ### Préoccupations liées à la santé et au vieillissement
 
@@ -70,9 +70,9 @@ L'exercice physique régulier réduit le cortisol et brûle la graisse viscéral
 
 Établissez une routine de sommeil régulière, limitez les écrans une heure avant le coucher, et maintenez une température fraîche dans votre chambre. Un sommeil de qualité réduit naturellement le cortisol et facilite la perte de poids.
 
-### Alimenter intelligemment
+### S'alimenter intelligemment
 
-Privilegiez les aliments anti-inflammatoires : poissons gras, légumes feuillus, fruits entiers et légumineuses. Réduisez les sucres raffinés et l'alcool, qui amplifient la réaction de stress. Une alimentation stable aide aussi à maintenir des niveaux d'énergie plus constants et à réduire les fringales liées au stress.
+Privilégiez les aliments anti-inflammatoires : poissons gras, légumes feuillus, fruits entiers et légumineuses. Réduisez les sucres raffinés et l'alcool, qui amplifient la réaction de stress. Une alimentation stable aide aussi à maintenir des niveaux d'énergie plus constants et à réduire les fringales liées au stress.
 
 ## Pourquoi une approche holistique fonctionne mieux
 
@@ -98,6 +98,6 @@ Non. Tant que vous gérez le stress, bougez régulièrement et dormez suffisamme
 
 ---
 
-La graisse abdominale liée au stress après 40 ans n'est pas une fatalité. En comprenant les mécanismes hormonal impliqués et en adoptant une approche holistique combinant respiration, posture et mouvement quotidien, vous pouvez retrouver une silhouette plus tonique et une santé meilleure.
+La graisse abdominale liée au stress après 40 ans n'est pas une fatalité. En comprenant les mécanismes hormonaux impliqués et en adoptant une approche holistique combinant respiration, posture et mouvement quotidien, vous pouvez retrouver une silhouette plus tonique et une santé meilleure.
 
 Prêt à commencer ? Téléchargez gratuitement BellyOff dès aujourd'hui et découvrez comment 10 minutes par jour peuvent transformer votre abdomen et votre rapport au stress.

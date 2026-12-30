@@ -34,7 +34,7 @@ Cette technique simple active immédiatement votre transverse abdominal sans eff
 
 ### La respiration avec engagement musculaire
 
-Une fois à l'aise avec la respiration abdominale, ajoutez une contraction musculaire légère. Pendant l'expiration, imaginez que vous rentrez le ventre pour faire entrer votre nombril vers votre colonne vertébrale.
+Une fois à l'aise avec la respiration abdominale, ajoutez une contraction musculaire légère. Pendant l'expiration, imaginez que vous rentrez le ventre pour rapprocher votre nombril de votre colonne vertébrale.
 
 Maintenez cette contraction douce pendant 3 à 5 secondes, puis relâchez progressivement. Ne forcez pas : le transverse abdominal réagit mieux à une contraction légère et soutenue qu'à une contraction violente.
 

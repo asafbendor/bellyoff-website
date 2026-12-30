@@ -109,6 +109,6 @@ Evening breathing addresses the hormonal driver of belly fat storage, but sustai
 
 ## Start Your Evening Breathing Practice Today
 
-Evening breathing routines are a free, accessible, and science-backed way to lower cortisol and support belly fat reduction. Begin with box breathing or 4-7-8 breathing this evening, and commit to 10 minutes for the next two weeks. As you deepen your practice, explore the BelleyOff app to layer in Phase B posture alignment and Phase C movement for faster, lasting results.
+Evening breathing routines are a free, accessible, and science-backed way to lower cortisol and support belly fat reduction. Begin with box breathing or 4-7-8 breathing this evening, and commit to 10 minutes for the next two weeks. As you deepen your practice, explore the BellyOff app to layer in Phase B posture alignment and Phase C movement for faster, lasting results.
 
 Download BellyOff today and start your 10-minute daily routine designed specifically for adults 40 and older. Your calmer evenings and leaner belly await.

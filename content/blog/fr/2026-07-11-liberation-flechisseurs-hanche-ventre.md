@@ -12,7 +12,7 @@ image_caption: "L'étirement du psoas laisse le bassin revenir en arrière, et l
 
 ## Comment la libération des fléchisseurs de la hanche réduit le ventre ?
 
-La libération des fléchisseurs de la hanche est une stratégie souvent négligée pour réduire le ventre. Lorsque ces muscles situés à l'avant de la hanche se contractent et se raccourcissent, ils tirent le bassin vers l'avant, créant une posture voûtée qui fait saillie l'abdomen. En relâchant cette tension, vous redressez votre bassin, améliorez votre alignement postural et réduisez la pression intra-abdominale. Cette libération s'inscrit naturellement dans l'approche progressive de BellyOff, qui combine la respiration, la posture et le mouvement pour des résultats durables.
+La libération des fléchisseurs de la hanche est une stratégie souvent négligée pour réduire le ventre. Lorsque ces muscles situés à l'avant de la hanche se contractent et se raccourcissent, ils tirent le bassin vers l'avant, créant une posture voûtée qui fait ressortir l'abdomen. En relâchant cette tension, vous redressez votre bassin, améliorez votre alignement postural et réduisez la pression intra-abdominale. Cette libération s'inscrit naturellement dans l'approche progressive de BellyOff, qui combine la respiration, la posture et le mouvement pour des résultats durables.
 
 
 ## Pourquoi les fléchisseurs de la hanche sont importants après 40 ans
@@ -62,13 +62,13 @@ Un rouleau de mousse peut vous aider à relâcher les tensions accumulées. Allo
 Les mouvements circulaires de la hanche, les fentes inverses et les mouvements de marche maîtrisée engagent progressivement les fléchisseurs tout en les relâchant. Ces exercices font partie de l'approche équilibrée que propose BellyOff, que vous pouvez pratiquer 10 minutes par jour.
 
 
-## L'importance de la cohérence et de la progressivité
+## L'importance de la régularité et de la progressivité
 
 La libération des fléchisseurs de la hanche n'est pas un effet instantané. Chez les adultes de 40 ans et plus, les déséquilibres posturaux se sont accumulés sur des années. Une pratique régulière et progressive est nécessaire pour voir des changements durables.
 
-BellyOff a été conçu pour cette approche graduelle. Les 10 minutes quotidiennes permettent à votre corps d'adapter progressivement sans surcharge. Au bout de quelques semaines, vous remarquerez une meilleure posture naturelle et une apparence abdominale plus fine.
+BellyOff a été conçu pour cette approche graduelle. Les 10 minutes quotidiennes permettent à votre corps de s'adapter progressivement sans surcharge. Au bout de quelques semaines, vous remarquerez une meilleure posture naturelle et une apparence abdominale plus fine.
 
-La cohérence prime sur l'intensité. Même des séances courtes mais régulières produisent des résultats remarquables, surtout combinées avec une alimentation équilibrée et une hydratation adéquate.
+La régularité prime sur l'intensité. Même des séances courtes mais régulières produisent des résultats remarquables, surtout combinées avec une alimentation équilibrée et une hydratation adéquate.
 
 
 ## Intégrer la libération des fléchisseurs dans votre routine quotidienne
@@ -76,7 +76,7 @@ La cohérence prime sur l'intensité. Même des séances courtes mais régulièr
 Vous n'avez pas besoin de longues séances spécialisées. Quelques gestes simples tout au long de la journée font la différence :
 
 - Debout à votre bureau, faites des mouvements circulaires de la hanche
-- Prenez des pauses assises régulièrement et changez de position
+- Faites des pauses régulières quand vous êtes assis et changez de position
 - Pratiquez un étirement doux le soir avant de vous coucher
 - Maintenez une posture consciente en marchant et en restant assis
 
@@ -87,9 +87,9 @@ Vous n'avez pas besoin de longues séances spécialisées. Quelques gestes simpl
 
 La plupart des personnes remarquent une meilleure posture et une sensation d'allègement dans les deux à trois semaines. Les changements visibles à la taille peuvent prendre quatre à six semaines avec une pratique régulière, selon votre point de départ et votre engagement.
 
-### Les fléchisseurs de la hanche serrés causent-ils toujours un ventre apparent ?
+### Les fléchisseurs de la hanche tendus causent-ils toujours un ventre apparent ?
 
-Les fléchisseurs de la hanche serrés ne causent pas à eux seuls un ventre proéminent, mais ils contribuent significativement à l'apparence en modifiant la posture pelvienne. Combined avec une faible force abdominale, c'est une cause fréquente.
+Les fléchisseurs de la hanche tendus ne causent pas à eux seuls un ventre proéminent, mais ils contribuent significativement à l'apparence en modifiant la posture pelvienne. Combiné avec une faible force abdominale, c'est une cause fréquente.
 
 ### Puis-je pratiquer la libération des fléchisseurs tous les jours ?
 

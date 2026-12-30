@@ -12,7 +12,7 @@ image_caption: "Somatische Übungen verkleinern den Bauch ohne den Cortisolschub
 
 ## Somatische Bewegung oder hochintensives Training: Was hilft besser gegen Bauchfett?
 
-Die Antwort ist nuancierter als einfach "das eine oder das andere". Für Menschen ab 40 Jahren ist somatische Bewegung oft die bessere Wahl gegen Bauchfett, besonders wenn Sie gerade anfangen oder bereits Gelenkprobleme haben. Hochintensives Training kann schnelle Ergebnisse bringen, führt aber häufig zu Überbelastung und Burnout. Der Schlüssel liegt darin, die richtige Methode für Ihren Körper zu wählen und sie nachhaltig umzusetzen. BellyOff nutzt einen kombinierten Ansatz mit der bewährten 3-Phasen-Methode: zunächst Atemtechnik (Phase A), dann Haltungskorrekt (Phase B) und schließlich gezielte Bewegung (Phase C).
+Die Antwort ist nuancierter als einfach "das eine oder das andere". Für Menschen ab 40 Jahren ist somatische Bewegung oft die bessere Wahl gegen Bauchfett, besonders wenn Sie gerade anfangen oder bereits Gelenkprobleme haben. Hochintensives Training kann schnelle Ergebnisse bringen, führt aber häufig zu Überbelastung und Burnout. Der Schlüssel liegt darin, die richtige Methode für Ihren Körper zu wählen und sie nachhaltig umzusetzen. BellyOff nutzt einen kombinierten Ansatz mit der bewährten 3-Phasen-Methode: zunächst Atemtechnik (Phase A), dann Haltungskorrektur (Phase B) und schließlich gezielte Bewegung (Phase C).
 
 ## Was ist somatische Bewegung?
 
@@ -22,7 +22,7 @@ Die Übungen sind normalerweise langsam, fließend und erfordern intensive Konze
 
 ## Was ist hochintensives Training?
 
-Hochintensives Training (HIIT oder andere intensive Formen) zielt darauf ab, Ihren Herzschlag schnell zu erhöhen und große Muskelgruppen zu aktivieren. Die Übungen sind kraftvoll, schnell und fordernd. Diese Trainingsmethode ist wissenschaftlich belegt, um Kalorien zu verbrennen und Ausdauer zu verbessern.
+Hochintensives Training (HIIT oder andere intensive Formen) zielt darauf ab, Ihren Herzschlag schnell zu erhöhen und große Muskelgruppen zu aktivieren. Die Übungen sind kraftvoll, schnell und fordernd. Diese Trainingsmethode eignet sich nachweislich dafür, Kalorien zu verbrennen und Ausdauer zu verbessern.
 
 Allerdings erfordert intensives Training eine gute Grundfitness und kann bei falscher Ausführung zu Verletzungen führen. Für Menschen über 40 mit sitzendem Beruf oder bestehenden Rückenproblemen kann es zu belastend sein. Die Erholung dauert länger, und die Verletzungsrisiken sind höher.
 
@@ -30,7 +30,7 @@ Allerdings erfordert intensives Training eine gute Grundfitness und kann bei fal
 
 Forschungen zeigen, dass somatische Bewegung Muskelspannungen abbaut, die Körperhaltung verbessert und das Körperbewusstsein erhöht. Diese Verbesserungen wirken sich direkt auf die Bauchregion aus. Wenn Ihre Haltung besser wird, sieht Ihr Bauch automatisch flacher aus, und die Bauchmuskeln können besser funktionieren.
 
-Ein großer Vorteil für Menschen ab 40: somatische Bewegung ist gelenkschonend und verursacht weniger Entzündungen im Körper. Das ist wichtig, weil chronische Entzündungen Bauchfett fördern. Regelmäßige somatische Praxis senkt auch Cortisol (das Stresshormon), das direkt mit Bauchfettansammlung verbunden ist.
+Ein großer Vorteil für Menschen ab 40: Somatische Bewegung ist gelenkschonend und verursacht weniger Entzündungen im Körper. Das ist wichtig, weil chronische Entzündungen Bauchfett fördern. Regelmäßige somatische Praxis senkt auch Cortisol (das Stresshormon), das direkt mit Bauchfettansammlung verbunden ist.
 
 ## Die Wissenschaft: Hochintensives Training und Effektivität
 
@@ -58,7 +58,7 @@ Außerdem hilft tägliche Bewegung, den Stoffwechsel gleichmäßig zu halten und
 
 Beginnen Sie langsam und achten Sie auf Ihr Körperbewusstsein. Jede Bewegung sollte mit Intention ausgeführt werden, nicht nur "abgehakt" werden. Üben Sie an einem ruhigen Ort, wo Sie sich konzentrieren können.
 
-Vergessen Sie nicht die Atmung: Eine bewusste, tiefe Atmung aktiviert den parasympathischen Nervensystem und hilft, Stress abzubauen. Dies ist fundamental für die Phase A der BellyOff-Methode und sollte nicht übersprungen werden.
+Vergessen Sie nicht die Atmung: Eine bewusste, tiefe Atmung aktiviert das parasympathische Nervensystem und hilft, Stress abzubauen. Dies ist fundamental für die Phase A der BellyOff-Methode und sollte nicht übersprungen werden.
 
 Hören Sie auf Ihren Körper. Bei Schmerzen (nicht Muskelspannung, sondern echte Schmerzen) stoppen Sie und passen Sie an. Menschen über 40 sollten keine Schmerzen beim Training haben.
 
@@ -72,7 +72,7 @@ Nein. Obwohl langsamer, aktiviert somatische Bewegung tiefe Muskeln, die für Ba
 
 Ja, aber mit höherem Risiko. Sie können schnellere Anfangsergebnisse sehen, aber die Wahrscheinlichkeit von Verletzungen oder Burnout ist höher, besonders ab 40 Jahren. Eine Basis aus somatischer Bewegung reduziert diese Risiken erheblich.
 
-### Wie lange bis ich Ergebnisse sehe?
+### Wie lange, bis ich Ergebnisse sehe?
 
 Mit regelmäßiger somatischer Praxis (10 Minuten täglich) bemerken viele Menschen nach 2-3 Wochen bessere Haltung und weniger Bauchspannung. Sichtbare Veränderungen in der Bauchform dauern normalerweise 4-6 Wochen, abhängig von Ernährung und anderen Faktoren.
 

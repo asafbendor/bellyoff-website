@@ -42,7 +42,7 @@ Esta técnica es una de las más efectivas y puede practicarse en cualquier mome
 - Sostén la respiración contando hasta 7
 - Exhala contando hasta 8
 
-El exhala prolongado es la clave. Cuando el exhala es más largo que el inhala, activas directamente el nervio vago, el principal conductor del sistema parasimpático. Practica 5 ciclos, tres veces al día.
+La exhalación prolongada es la clave. Cuando la exhalación es más larga que la inhalación, activas directamente el nervio vago, el principal conductor del sistema parasimpático. Practica 5 ciclos, tres veces al día.
 
 ### Respiración diafragmática o abdominal
 
@@ -81,7 +81,7 @@ Una vez que has activado tu sistema parasimpático, la postura consciente refuer
 
 Con el sistema nervioso tranquilo y la postura establecida, los movimientos de bajo impacto trabajan los músculos abdominales sin agregar estrés físico al cuerpo.
 
-Esta progresión garantiza que 10 minutos de ejercicio diario genere cambios reales tanto en el estrés como en la composición corporal.
+Esta progresión garantiza que 10 minutos de ejercicio diario generen cambios reales tanto en el estrés como en la composición corporal.
 
 ## Beneficios medibles de la respiración parasimpática
 
@@ -105,7 +105,7 @@ Si usas BellyOff, integra estas técnicas en tu rutina diaria. La app incluye gu
 
 ### ¿Cuánto tiempo se necesita para ver resultados en la reducción de grasa abdominal?
 
-La hormona cortisol comienza a disminuir en la primera semana de práctica regular. Sin embargo, cambios visibles en la grasa abdominal typically requieren 4-6 semanas de práctica diaria combinada con movimiento ligero. La consistencia importa más que la intensidad, especialmente después de los 40 años.
+La hormona cortisol comienza a disminuir en la primera semana de práctica regular. Sin embargo, cambios visibles en la grasa abdominal normalmente requieren 4-6 semanas de práctica diaria combinada con movimiento ligero. La consistencia importa más que la intensidad, especialmente después de los 40 años.
 
 ### ¿Es segura la respiración parasimpática para personas con problemas de corazón?
 
@@ -117,7 +117,7 @@ Absolutamente. De hecho, es ideal. Comenzar cualquier rutina de ejercicio (inclu
 
 ### ¿Qué diferencia hay entre respiración parasimpática y meditación?
 
-La respiración parasimpática es técnica y enfocada en patrones específicos de inhala-exhala. La meditación es más amplia y puede incluir conciencia, visualización o mantras. Pueden complementarse, pero la respiración parasimpática es más directa para activar el sistema nervioso de descanso.
+La respiración parasimpática es técnica y enfocada en patrones específicos de inhalación y exhalación. La meditación es más amplia y puede incluir conciencia, visualización o mantras. Pueden complementarse, pero la respiración parasimpática es más directa para activar el sistema nervioso de descanso.
 
 ---
 

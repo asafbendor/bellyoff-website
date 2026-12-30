@@ -61,7 +61,7 @@ Es importante aclarar que el transverso abdominal no reduce grasa directamente, 
 
 Además, un core fuerte permite moverte con más seguridad y confianza durante el ejercicio, lo que facilita mantener una rutina consistente. BellyOff aprovecha esto integrando la respiración, postura y movimiento en una secuencia corta de diez minutos que no causa estrés ni lesiones, permitiendo que la practiques día tras día sin quemarte.
 
-Con el tiempo, este tipo de entrenamiento consistente también puede mejorar ligeramente la composición corporal, reduciendo gradualmente la grasa abdominal mientras construyes músculo funcional y estabilidad de larga plazo.
+Con el tiempo, este tipo de entrenamiento consistente también puede mejorar ligeramente la composición corporal, reduciendo gradualmente la grasa abdominal mientras construyes músculo funcional y estabilidad a largo plazo.
 
 ## FAQ
 
@@ -77,7 +77,7 @@ Lo ideal es practicar diariamente. BellyOff está diseñado como rutina diaria d
 
 Sí, de hecho fortalecerlo típicamente reduce el dolor de espalda baja. Sin embargo, si tienes una lesión activa o dolor severo, consulta con un profesional de salud antes de comenzar. La respiración diafragmática y postura correcta son especialmente beneficiosas para personas con espalda sensible.
 
-### ¿Cuánto tiempo tarda en ver resultados?
+### ¿Cuánto tiempo se tarda en ver resultados?
 
 Algunas personas notan que el vientre se ve más plano después de 2-3 semanas de práctica consistente, gracias a la compresión natural del transverso activado. Cambios más significativos en fuerza y apariencia típicamente aparecen después de 4-8 semanas de rutina diaria.
 

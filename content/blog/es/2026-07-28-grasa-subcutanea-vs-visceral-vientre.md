@@ -38,11 +38,11 @@ La grasa visceral produce inflamación crónica de bajo grado que daña la sensi
 
 ### Ejercicio y movimiento dirigido
 
-El ejercicio es una de las herramientas más efectivas para reducir grasa visceral. Los estudios muestran que el entrenamiento cardiovascular y de resistencia disminuyen la grasa visceral incluso sin pérdida de peso significativa. Para personas de 40 años en adelante, sesiones cortas y consistentes funcionan mejor que entrenamientos esporádicos intensos. BellyOff utiliza este principio con su enfoque de 10 minutos diarios, basado en la metodología de tres fases: la Fase A de respiración activa el sistema nervioso parasimpático y reduce el cortisol, la Fase B de postura refortalece el core profundo, y la Fase C de movimiento quema calorías de forma eficiente.
+El ejercicio es una de las herramientas más efectivas para reducir grasa visceral. Los estudios muestran que el entrenamiento cardiovascular y de resistencia disminuyen la grasa visceral incluso sin pérdida de peso significativa. Para personas de 40 años en adelante, sesiones cortas y consistentes funcionan mejor que entrenamientos esporádicos intensos. BellyOff utiliza este principio con su enfoque de 10 minutos diarios, basado en la metodología de tres fases: la Fase A de respiración activa el sistema nervioso parasimpático y reduce el cortisol, la Fase B de postura fortalece el core profundo, y la Fase C de movimiento quema calorías de forma eficiente.
 
 ### Nutrición inteligente
 
-Reducir calorías bruscamente no es la solución óptima, especialmente después de los 40 años. En su lugar, enfoque en eliminar azúcares añadidos, harinas refinadas y ultraprocesados. Aumentar la ingesta de proteína ayuda a mantener la masa muscular mientras se pierde grasa. Las grasas saludables de fuentes como aguacate, frutos secos y aceite de oliva no solo sacian más, sino que reducen la inflamación. Limitar el alcohol también ayuda, ya que el exceso de bebidas alcohólicas promueve la acumulación de grasa visceral.
+Reducir calorías bruscamente no es la solución óptima, especialmente después de los 40 años. En su lugar, enfócate en eliminar azúcares añadidos, harinas refinadas y ultraprocesados. Aumentar la ingesta de proteína ayuda a mantener la masa muscular mientras se pierde grasa. Las grasas saludables de fuentes como aguacate, frutos secos y aceite de oliva no solo sacian más, sino que reducen la inflamación. Limitar el alcohol también ayuda, ya que el exceso de bebidas alcohólicas promueve la acumulación de grasa visceral.
 
 ### Manejo del estrés y sueño
 
@@ -64,7 +64,7 @@ En promedio, la acumulación de grasa visceral acelera notablemente después de 
 
 ### ¿Cómo sé si tengo demasiada grasa visceral?
 
-Un indicador simple es la circunferencia de la cintura: en personas mayores de 40, más de 94 cm en hombres y 80 cm en mujeres indica riesgo. Un vientre duro, distendido o que sobresale significativamente, aún en personas delgadas, sugiere grasa visceral elevada. Solo una resonancia magnética o tomografía puede medir con precisión, pero el perímetro abdominal es una aproximación práctica.
+Un indicador simple es la circunferencia de la cintura: en personas mayores de 40, más de 94 cm en hombres y 80 cm en mujeres indica riesgo. Un vientre duro, distendido o que sobresale significativamente, aun en personas delgadas, sugiere grasa visceral elevada. Solo una resonancia magnética o tomografía puede medir con precisión, pero el perímetro abdominal es una aproximación práctica.
 
 ### ¿Cuánto tiempo toma ver resultados reduciendo grasa visceral?
 

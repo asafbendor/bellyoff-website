@@ -17,16 +17,16 @@ Les exercices de posture au sol offrent une solution douce et efficace pour renf
 
 Avec l'âge, notre posture a tendance à se dégrader progressivement. Les muscles stabilisateurs s'affaiblissent, les épaules s'arrondissent vers l'avant et le bas du dos subit plus de tension. Ces changements peuvent sembler inévitables, mais ils ne le sont pas.
 
-Les exercices de posture au sol ciblent directement ces zones problématiques en renforçant les muscles profonds qui soutiennent votre colonne vertébrale. Contrairement aux craquements ou aux redressements assis agressifs, ils travaillent sur la stabilité et l'équilibre plutôt que sur la force brute.
+Les exercices de posture au sol ciblent directement ces zones problématiques en renforçant les muscles profonds qui soutiennent votre colonne vertébrale. Contrairement aux crunchs ou aux redressements assis agressifs, ils travaillent sur la stabilité et l'équilibre plutôt que sur la force brute.
 
-Une bonne posture présente aussi des avantages immédiats : elle vous paraît plus mince, elle réduit les maux de dos chroniques et elle améliore votre respiration et votre confiance en vous. Quand vous vous tenez droit, votre ventre paraît automatiquement plus plat.
+Une bonne posture présente aussi des avantages immédiats : elle vous fait paraître plus mince, elle réduit les maux de dos chroniques et elle améliore votre respiration et votre confiance en vous. Quand vous vous tenez droit, votre ventre paraît automatiquement plus plat.
 
 
 ## Les principes fondamentaux des exercices au sol
 
 Avant de commencer, il est important de comprendre les principes qui rendent ces exercices sûrs et efficaces pour votre corps à 40 ans et plus.
 
-### Engagement du cœur et conscience respiratoire
+### Engagement du centre et conscience respiratoire
 
 La respiration est le fondement de tout exercice de posture sécuritaire. Pendant les mouvements au sol, respirez lentement par le nez et expirez par la bouche. Cette approche consciente active votre transverse de l'abdomen, le muscle profond qui agit comme une ceinture naturelle autour de votre taille.
 
@@ -55,11 +55,11 @@ Cet exercice fondamental stabilise votre base et prépare votre corps pour des m
 
 En position ventrale, placez vos avant-bras parallèles au sol, coudes sous les épaules. Levez votre bassin pour former une ligne droite de la tête aux talons. Maintenez 15 à 30 secondes, en respirant régulièrement.
 
-Ne retenez pas votre souffle : une respiration constante assure que votre cœur travaille correctement. Répétez 3 fois avec une pause entre chaque.
+Ne retenez pas votre souffle : une respiration constante assure que votre tronc travaille correctement. Répétez 3 fois avec une pause entre chaque.
 
 ### Le pont pour les fessiers et le bas du dos
 
-Allongez-vous sur le dos, genoux fléchis. Poussez par les talons pour soulever vos hanches vers le plafond. Contractez vos fessiers et votre ceinture abdominale. Maintenez 2 à 3 secondes, puis redescendez lentement.
+Allongez-vous sur le dos, genoux fléchis. Poussez sur les talons pour soulever vos hanches vers le plafond. Contractez vos fessiers et votre ceinture abdominale. Maintenez 2 à 3 secondes, puis redescendez lentement.
 
 Cet exercice renforce votre chaîne postérieure et diminue la tension dans le bas du dos. Faites 12 à 15 répétitions.
 
@@ -94,7 +94,7 @@ Une routine courte et cohérente surpasse toujours une séance occasionnelle int
 
 La constance prime sur l'intensité. Même une session courte de 10 minutes chaque matin peut transformer votre posture et votre confiance en vous.
 
-Créez un rituel : pratiquez vos exercices au sol à la même heure chaque jour. Cela renforce l'habitude et vous aide à rester motivé. Combinez ces mouvements avec une respiration consciente inspirée de la Phase A et B de BellyOff pour des résultats optimaux.
+Créez un rituel : pratiquez vos exercices au sol à la même heure chaque jour. Cela renforce l'habitude et vous aide à rester motivé. Combinez ces mouvements avec une respiration consciente inspirée des Phases A et B de BellyOff pour des résultats optimaux.
 
 Au fil des semaines, vous remarquerez une amélioration visible : votre ventre paraît plus tonique, votre dos est moins tendu et votre silhouette générale s'affine.
 
@@ -122,4 +122,4 @@ Non. Un tapis de yoga épais ou une serviette pliée suffisent pour protéger vo
 
 Les exercices de posture au sol offrent un chemin simple et sécuritaire vers un corps plus tonique, une colonne vertébrale plus forte et une confiance accrue après 40 ans. En pratiquant régulièrement ces mouvements, vous établissez une base solide pour une meilleure santé posturale à long terme.
 
-Prêt à commencer ? Téléchargez BellyOff gratuitement et explorez comment la Phase A, B et C peuvent transformer votre posture et votre silhouette en seulement 10 minutes par jour. Votre corps de 40 ans et plus mérite une approche douce, intelligente et durable.
+Prêt à commencer ? Téléchargez BellyOff gratuitement et explorez comment les Phases A, B et C peuvent transformer votre posture et votre silhouette en seulement 10 minutes par jour. Votre corps de 40 ans et plus mérite une approche douce, intelligente et durable.

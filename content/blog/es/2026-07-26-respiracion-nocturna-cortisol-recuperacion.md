@@ -43,9 +43,9 @@ La respiración nocturna es especialmente poderosa porque te ayuda a:
 
 ## Las tres fases de la respiración para la recuperación nocturna
 
-BellyOff utiliza el enfoque de tres fases que también aplica a la respiración nocturna: Phase A breathing (respiración de base), Phase B posture (postura correcta), y Phase C movement (movimiento integrado).
+BellyOff utiliza el enfoque de tres fases que también aplica a la respiración nocturna: Fase A (respiración de base), Fase B (postura correcta) y Fase C (movimiento integrado).
 
-### Phase A: Respiración de base - La respiración 4-7-8
+### Fase A: Respiración de base - La respiración 4-7-8
 
 La técnica 4-7-8 es una de las más efectivas para reducir el cortisol nocturno. Funciona así:
 
@@ -57,7 +57,7 @@ Este patrón activa tu sistema nervioso parasimpático inmediatamente. La exhala
 
 Practica esta técnica 5 veces seguidas, cada noche, durante 2 minutos aproximadamente.
 
-### Phase B: Postura correcta - Posición para máxima relajación
+### Fase B: Postura correcta - Posición para máxima relajación
 
 La postura afecta significativamente cómo tu cuerpo responde a la respiración. Para la respiración nocturna, la mejor posición es:
 
@@ -68,7 +68,7 @@ La postura afecta significativamente cómo tu cuerpo responde a la respiración.
 
 Esta postura abierta reduce la tensión física y permite que tu respiración sea más profunda y relajante. Evita posiciones encorvadas que limiten tu capacidad de respiración diafragmática.
 
-### Phase C: Movimiento integrado - Respiración con visualización
+### Fase C: Movimiento integrado - Respiración con visualización
 
 Después de establecer tu respiración y postura, agrega un elemento de movimiento mental:
 

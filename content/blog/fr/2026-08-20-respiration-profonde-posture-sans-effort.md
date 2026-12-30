@@ -60,7 +60,7 @@ Voici une approche simple à pratiquer quotidiennement. Asseyez-vous confortable
 
 ### Intégration dans votre routine
 
-Ces exercices de respiration fondamentale s'intègrent parfaitement dans l'approche globale de BellyOff. L'application propose des sessions de 10 minutes qui combinent la respiration profonde avec des mouvements légers, guidant votre corps à travers la Phase A breathing, la Phase B posture, et la Phase C movement. Cette progression méthodique assure que votre posture s'améliore de façon durable et sans effort excessif.
+Ces exercices de respiration fondamentale s'intègrent parfaitement dans l'approche globale de BellyOff. L'application propose des sessions de 10 minutes qui combinent la respiration profonde avec des mouvements légers, guidant votre corps à travers la Phase A respiration, la Phase B posture, et la Phase C mouvement. Cette progression méthodique assure que votre posture s'améliore de façon durable et sans effort excessif.
 
 ## La science derrière cette transformation
 
@@ -80,7 +80,7 @@ Oui, absolument. Le corps humain a une capacité remarquable à se réaligner qu
 
 Oui, c'est l'un des grands avantages. Vous pouvez respirer profondément le matin au réveil, pendant une pause au travail, ou avant de vous coucher. Il n'y a aucune restriction. Plus vous pratiquez, mieux c'est, mais même 10 minutes quotidiennes avec BellyOff suffisent pour transformer votre posture.
 
-### La respiration profonde aide-t-elle aussi avec la réduction du ventre ?
+### La respiration profonde aide-t-elle aussi à la réduction du ventre ?
 
 Oui. Une respiration diaphragmatique correcte engage constamment votre sangle abdominale profonde, ce qui contribue à tonifier votre ventre et à réduire sa circonférence. C'est une raison pour laquelle BellyOff intègre la respiration profonde dans chaque session, puisque la respiration et la réduction du ventre sont intimement liées.
 

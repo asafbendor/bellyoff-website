@@ -76,7 +76,7 @@ Ja, aber nicht durch Wunderdiäten oder teure Nahrungsergänzungsmittel. Die eff
 
 ### Welche Lebensmittel helfen gegen einen langsamen Stoffwechsel?
 
-Es gibt kein "Wundermittel"-Lebensmittel. Sinnvoll sind: ausreichend Protein (unterstützt Muskelbau und Sättigung), komplexe Kohlenhydrate (stabilisieren Blutzucker), gesunde Fette (wichtig für Hormonproduktion) und viel Wasser. Grüner Tee kann den Stoffwechsel minimal beschleunigen, ist aber kein Ersatz für Training und gute Ernährung.
+Es gibt kein "Wundermittel"-Lebensmittel. Sinnvoll sind: ausreichend Protein (unterstützt Muskelaufbau und Sättigung), komplexe Kohlenhydrate (stabilisieren Blutzucker), gesunde Fette (wichtig für Hormonproduktion) und viel Wasser. Grüner Tee kann den Stoffwechsel minimal beschleunigen, ist aber kein Ersatz für Training und gute Ernährung.
 
 ### Ist Stoffwechsel angeboren oder kann ich ihn ändern?
 

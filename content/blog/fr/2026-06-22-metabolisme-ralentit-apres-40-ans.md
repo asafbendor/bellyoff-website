@@ -48,7 +48,7 @@ L'inactivité accélère la perte musculaire et réduit votre dépense énergét
 
 Un sommeil insuffisant augmente le cortisol, une hormone qui favorise le stockage des graisses abdominales. Après 40 ans, la qualité du sommeil se dégrade souvent, ce qui aggrave ce phénomène.
 
-Le stress chronique a un effet similaire. Il élève le cortisol et peut jusqu'à 10% ralentir votre métabolisme sur le long terme.
+Le stress chronique a un effet similaire. Il élève le cortisol et peut ralentir votre métabolisme jusqu'à 10 % sur le long terme.
 
 ### La qualité de l'alimentation
 
@@ -62,7 +62,7 @@ Les protéines sont particulièrement importantes après 40 ans : elles soutienn
 
 L'activité physique, particulièrement le renforcement musculaire, est le levier le plus efficace pour combattre le ralentissement métabolique. Vous n'avez pas besoin de séances marathoniennes : 10 minutes d'exercices ciblés, pratiqués quotidiennement, créent des résultats durables.
 
-Les applications comme BellyOff proposent des séances courtes et structurées spécifiquement pour les adultes 40 et plus. L'approche en trois phases - Phase A (respiration et préparation), Phase B (posture et stabilité), Phase C (mouvement et renforcement) - construit progressivement votre force sans surcharge.
+Les applications comme BellyOff proposent des séances courtes et structurées spécifiquement pour les adultes de 40 ans et plus. L'approche en trois phases - Phase A (respiration et préparation), Phase B (posture et stabilité), Phase C (mouvement et renforcement) - construit progressivement votre force sans surcharge.
 
 ### Privilégiez les protéines
 
@@ -74,7 +74,7 @@ Dormez 7 à 9 heures par nuit et pratiquez des techniques de relaxation : médit
 
 ### Restez actif au quotidien
 
-Au-delà de l'exercice formel, bougez plus chaque jour : prenez les escaliers, marchez, changez de position régulièrement. Cette activité accumule rapidement.
+Au-delà de l'exercice formel, bougez plus chaque jour : prenez les escaliers, marchez, changez de position régulièrement. Cette activité s'accumule rapidement.
 
 ## FAQ
 
@@ -96,4 +96,4 @@ Les hormones jouent un rôle, mais c'est rarement la seule cause. Elles interagi
 
 ---
 
-Après 40 ans, votre métabolisme change, c'est vrai. Mais vous n'êtes pas passif face à cette réalité. Des exercices réguliers, même brefs, peuvent transformer votre composition corporelle et votre énergie. Essayez BellyOff gratuitement : une approche simple, progressive et basée sur la science pour les adultes 40 et plus.
+Après 40 ans, votre métabolisme change, c'est vrai. Mais vous n'êtes pas passif face à cette réalité. Des exercices réguliers, même brefs, peuvent transformer votre composition corporelle et votre énergie. Essayez BellyOff gratuitement : une approche simple, progressive et basée sur la science pour les adultes de 40 ans et plus.

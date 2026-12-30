@@ -12,7 +12,7 @@ image_caption: "El estiramiento de los flexores de cadera deja que la pelvis vue
 
 ## ¿Cómo liberar los flexores de cadera para reducir la barriga?
 
-Liberar los flexores de cadera es fundamental para reducir la barriga porque estos músculos tensos tiran de la pelvis hacia adelante, lo que proyecta el abdomen y compromete la postura. Cuando los flexores de cadera (principalmente el iliopsoas) están acortados, tu pelvis se inclina en exceso, sacando el vientre hacia afuera y debilitando los músculos profundos del core. A través de estiramientos específicos y activación correcta, puedes realinear tu pelvis, mejorar tu postura y crear las condiciones ideales para que tu abdomen se vea más plano y definido. Este cambio postura también mejora la respiración, facilita la digestión y reduce la tensión lumbar, beneficios que notarás en poco tiempo con una práctica consistente.
+Liberar los flexores de cadera es fundamental para reducir la barriga porque estos músculos tensos tiran de la pelvis hacia adelante, lo que proyecta el abdomen y compromete la postura. Cuando los flexores de cadera (principalmente el iliopsoas) están acortados, tu pelvis se inclina en exceso, sacando el vientre hacia afuera y debilitando los músculos profundos del core. A través de estiramientos específicos y activación correcta, puedes realinear tu pelvis, mejorar tu postura y crear las condiciones ideales para que tu abdomen se vea más plano y definido. Este cambio postural también mejora la respiración, facilita la digestión y reduce la tensión lumbar, beneficios que notarás en poco tiempo con una práctica consistente.
 
 ## Por qué los flexores de cadera tensos afectan tu vientre
 
@@ -48,7 +48,7 @@ Desde esta posición, permite que tus caderas se relajen completamente hacia el 
 
 Mantén esta posición 2 a 3 minutos. Es simple pero profundamente efectiva para liberar tensión acumulada.
 
-### Estiramiento dinámico del rectus femoris
+### Estiramiento dinámico del recto femoral
 
 De pie, lleva un pie hacia los glúteos, sosteniéndote con una mano en una pared si es necesario. Inclina la pelvis hacia atrás manteniendo las rodillas juntas.
 
@@ -88,13 +88,13 @@ Mantén la práctica incluso después de notar mejoras. La consistencia es lo qu
 
 ## FAQ
 
-### ¿Cuánto tiempo toma ver resultados en la barriga desde liberar los flexores de cadera?
+### ¿Cuánto tiempo toma ver resultados en la barriga al liberar los flexores de cadera?
 
 Muchas personas notan que su vientre se ve más plano después de la primera sesión debido a la corrección postural inmediata. Los cambios más profundos y duraderos toman 2 a 3 semanas de práctica consistente cuando se combina con ejercicios de fortalecimiento como los de BellyOff.
 
 ### ¿Es normal sentir dolor al estirar los flexores de cadera?
 
-Una tensión moderada es normal y esperada, especialmente si has estado sentado mucho. Sin embargo, el dolor agudo o punzante es una señal de que debes detener. Si el dolor persiste después de 2 semanas de práctica suave, consulta un profesional de salud.
+Una tensión moderada es normal y esperada, especialmente si has estado sentado mucho. Sin embargo, el dolor agudo o punzante es una señal de que debes detenerte. Si el dolor persiste después de 2 semanas de práctica suave, consulta un profesional de salud.
 
 ### ¿Puedo hacer estos estiramientos si tengo dolor lumbar?
 

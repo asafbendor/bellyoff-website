@@ -38,7 +38,7 @@ Your glutes and lower back extensors are meant to counterbalance forward-pulling
 
 Understanding the anatomy helps explain why you see belly bulging with anterior pelvic tilt.
 
-When your pelvis tilts forward, your lower spine curves excessively inward, a condition called hyperlordosis. This increased spinal curve naturally displaces your abdominal contents forward. Your organs and fat deposits shift anteriorly, making your stomach protrude noticeably. Even people with relatively low body fat can appear to have significant belly when their pelvis tilts this way.
+When your pelvis tilts forward, your lower spine curves excessively inward, a condition called hyperlordosis. This increased spinal curve naturally displaces your abdominal contents forward. Your organs and fat deposits shift anteriorly, making your stomach protrude noticeably. Even people with relatively low body fat can appear to have a significant belly when their pelvis tilts this way.
 
 Additionally, anterior pelvic tilt often accompanies weak abdominal muscles. Without proper core tension, there's no muscular "corset" holding your belly in. Your abdominal wall becomes slack, allowing your organs to push outward. The combination of skeletal misalignment and weak muscles creates a pronounced protrusion that's difficult to hide.
 
@@ -68,7 +68,7 @@ Each phase builds on the previous one, creating lasting postural change and visi
 
 ## Practical Steps You Can Take Today
 
-Beyond structured workouts, simple changes help immediately. Stand with your pelvis in neutral: imagine a slight tucking of your tailbone without over-corracting. Notice when you're slouching and gently reposition. Take standing and walking breaks from sitting every 30 minutes. Stretch your hip flexors daily with simple lunges. Activate your glutes with bridges or clamshells.
+Beyond structured workouts, simple changes help immediately. Stand with your pelvis in neutral: imagine a slight tucking of your tailbone without over-correcting. Notice when you're slouching and gently reposition. Take standing and walking breaks from sitting every 30 minutes. Stretch your hip flexors daily with simple lunges. Activate your glutes with bridges or clamshells.
 
 These habits, combined with consistent exercise like BellyOff's targeted routines, create powerful changes in how your body looks and feels.
 
@@ -76,7 +76,7 @@ These habits, combined with consistent exercise like BellyOff's targeted routine
 
 ### What's the difference between anterior pelvic tilt and just having belly fat?
 
-Anterior pelvic tilt is a postural position that pushes your belly forward regardless of body fat. You can have low body fat but still appear to have significant belly protrusion if your pelvis tilts forward. However, the two often occur together. Correcting your posture won't eliminate fat, but it does reveal your true shape and allows your abdominal muscles to support better appearance.
+Anterior pelvic tilt is a postural position that pushes your belly forward regardless of body fat. You can have low body fat but still appear to have significant belly protrusion if your pelvis tilts forward. However, the two often occur together. Correcting your posture won't eliminate fat, but it does reveal your true shape and allows your abdominal muscles to support a better appearance.
 
 ### Can anterior pelvic tilt be corrected at age 50 or older?
 

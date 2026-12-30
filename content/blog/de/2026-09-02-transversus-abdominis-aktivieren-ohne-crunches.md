@@ -1,16 +1,16 @@
 ---
-title: "Wie aktivierst du deinen transversus abdominis ohne Crunches?"
+title: "Wie aktivierst du deinen Transversus abdominis ohne Crunches?"
 date: "2026-09-02"
 lang: "de"
 category: "breathing"
-excerpt: "Der transversus abdominis ist der tiefste Bauchmuskel und lässt sich am effektivsten durch Atemtechniken und bewusste Körperspannung aktivieren - ohne belastende Crunches."
+excerpt: "Der Transversus abdominis ist der tiefste Bauchmuskel und lässt sich am effektivsten durch Atemtechniken und bewusste Körperspannung aktivieren - ohne belastende Crunches."
 slug: "transversus-abdominis-aktivieren-ohne-crunches"
 image: "/blog/transverse-abdominis-exercises-6.jpg"
 image_alt: "Transversus abdominis Übungen: Nahaufnahme einer Frau, die auf einer Matte sitzt, eine Hand auf dem Unterbauch, Pflanze und Fenster im Hintergrund"
 image_caption: "Transversus-abdominis-Übungen beginnen mit einer Hand auf dem Bauch und einer langsamen Ausatmung, nicht mit einem Crunch."
 ---
 
-## Wie aktivierst du deinen transversus abdominis ohne Crunches?
+## Wie aktivierst du deinen Transversus abdominis ohne Crunches?
 
 Der transversus abdominis ist dein natürliches Bauch-Korsett. Dieser tiefe Bauchmuskel umschließt deinen Bauch von allen Seiten und ist der Schlüssel zu einem flacheren Bauch und besserer Stabilität. Anders als bei Crunches, die nur oberflächliche Muskeln trainieren und den Nacken belasten können, aktivierst du den transversus abdominis am besten durch Atemtechniken und bewusste Muskelspannung.
 
@@ -44,7 +44,7 @@ Eine korrekte Körperhaltung ist das Fundament für Muskelaktivierung. Wenn du d
 
 Stelle dich hin, als würdest du gegen eine unsichtbare Wand drücken. Spanne deinen Bauch an, als würde jemand dich unerwartet in den Bauch boxen wollen. Diese Spannung sollte fest sein, aber nicht so angespannt, dass du nicht atmen kannst. Halte diese Position 20 bis 30 Sekunden lang. Wiederhole dies 5 bis 8 Mal.
 
-Diese statische Spannung ist deutlich effektiver als Crunches, weil sie den Muskel kontinuierlich unter Last arbeitet lässt.
+Diese statische Spannung ist deutlich effektiver als Crunches, weil sie den Muskel kontinuierlich unter Last arbeiten lässt.
 
 ### Aufrecht sitzen und stehen
 
@@ -100,7 +100,7 @@ Ja, absolut. Die meisten dieser Übungen benötigen keinen Platz oder Ausrüstun
 
 ### Benötige ich eine spezielle App?
 
-Eine strukturierte Anleitung hilft vielen Menschen, die richtige Technik zu erlernen. BellyOff bietet 10-Minuten-Workouts, die speziell für die 3-Phase-Methode (Breathing, Posture, Movement) entwickelt wurden und dich durch korrekte Ausführung leiten. Eine App ist nicht zwingend erforderlich, aber unterstützend.
+Eine strukturierte Anleitung hilft vielen Menschen, die richtige Technik zu erlernen. BellyOff bietet 10-Minuten-Workouts, die speziell für die 3-Phasen-Methode (Breathing, Posture, Movement) entwickelt wurden und dich durch korrekte Ausführung leiten. Eine App ist nicht zwingend erforderlich, aber unterstützend.
 
 ## Jetzt selbst beginnen
 

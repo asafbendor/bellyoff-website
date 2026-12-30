@@ -43,7 +43,7 @@ Die gute Nachricht: Die gleichen Maßnahmen, die subkutanes Fett reduzieren, wir
 
 ### Bewegung ist entscheidend
 
-Aerobische Aktivität und Krafttraining sind besonders wirksam gegen viszerales Fett. Studien zeigen, dass schon 10-15 Minuten tägliches moderates Training viszerales Fett signifikant reduziert, ohne dass Sie Gewicht verlieren müssen. Apps wie BellyOff bieten speziell konzipierte Workouts für Menschen ab 40, die genau dieses Problem adressieren.
+Aerobe Aktivität und Krafttraining sind besonders wirksam gegen viszerales Fett. Studien zeigen, dass schon 10-15 Minuten tägliches moderates Training viszerales Fett signifikant reduziert, ohne dass Sie Gewicht verlieren müssen. Apps wie BellyOff bieten speziell konzipierte Workouts für Menschen ab 40, die genau dieses Problem adressieren.
 
 ### Die richtige Ernährung
 

@@ -45,13 +45,13 @@ Estas hormonas ayudan a mantener la masa muscular, regulan el apetito y aumentan
 
 El estrés crónico acelera este proceso aumentando el cortisol, una hormona que promueve el almacenamiento de grasa abdominal. Después de los 40, los niveles de insulina también tienden a elevarse, favoreciendo la resistencia a la insulina y el aumento de peso.
 
-La tiroides, responsable del metabolismo, también ralentiza su función con la edad. Estos cambios hormonales simultáneos crean el "tormenta perfecta" para la acumulación de grasa visceral.
+La tiroides, responsable del metabolismo, también ralentiza su función con la edad. Estos cambios hormonales simultáneos crean la "tormenta perfecta" para la acumulación de grasa visceral.
 
 ## Cómo el metabolismo se ralentiza con la edad
 
 El metabolismo basal es la cantidad de calorías que quemamos en reposo. Después de los 40, este número disminuye, requiriendo menos comida para mantener el mismo peso. Sin cambios correspondientes en la dieta o aumento de actividad física, el resultado inevitable es el aumento de peso.
 
-La pérdida de masa muscular es la principal culpable. El músculo es metabolicamente activo: consume calorías incluso en reposo. Cuando perdemos músculo, perdemos también esa capacidad de quemar calorías. Por cada kilogramo de músculo que perdemos, el cuerpo quema aproximadamente 6 calorías menos por día. Esto parece poco, pero multiplicado por meses y años, suma miles de calorías almacenadas como grasa.
+La pérdida de masa muscular es la principal culpable. El músculo es metabólicamente activo: consume calorías incluso en reposo. Cuando perdemos músculo, perdemos también esa capacidad de quemar calorías. Por cada kilogramo de músculo que perdemos, el cuerpo quema aproximadamente 6 calorías menos por día. Esto parece poco, pero multiplicado por meses y años, suma miles de calorías almacenadas como grasa.
 
 ## Estrategias para reducir la grasa visceral después de los 40
 
@@ -75,7 +75,7 @@ La clave está en la consistencia. Una sesión de 10 minutos de ejercicio diario
 
 ### ¿Puede una persona sin peso excesivo tener grasa visceral peligrosa?
 
-Sí, absolutamente. Este fenómeno se llama "obesidad metabólicamente obesa de peso normal". Personas con peso normal pueden tener niveles altos de grasa visceral si tienen baja masa muscular o son sedentarias. Por esto es importante el movimiento regular independiente del peso actual.
+Sí, absolutamente. Este fenómeno se llama "obesidad metabólica con peso normal". Personas con peso normal pueden tener niveles altos de grasa visceral si tienen baja masa muscular o son sedentarias. Por esto es importante el movimiento regular independiente del peso actual.
 
 ### ¿A qué edad comienza realmente el problema de la grasa visceral?
 

@@ -74,7 +74,7 @@ These 10-minute daily sessions on BellyOff combine all three phases, ensuring yo
 
 ## Why Results Happen Faster When You Activate the TA
 
-When you engage the transverse abdominis correctly, you're doing what most people have never done: actually training the muscle responsible for belly flattening. This muscle, when activated and strengthened,:
+When you engage the transverse abdominis correctly, you're doing what most people have never done: actually training the muscle responsible for belly flattening. This muscle, when activated and strengthened:
 
 - Pulls your abdomen inward naturally
 - Supports your lower back and improves posture

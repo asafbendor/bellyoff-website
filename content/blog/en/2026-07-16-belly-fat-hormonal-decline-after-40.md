@@ -62,7 +62,7 @@ Your cells become less responsive to insulin after 40, especially in the belly r
 
 ### Movement That Targets Deep Core Muscles
 
-The most effective approach combines hormonal awareness with smart exercise. BellyOff's 3-phase method directly addresses the mechanics that engage visceral fat loss: Phase A breathing activates your diaphragm and transverse abdominis (the deepest core muscle), Phase B posture improvements reduce stress on your spine and engage stabilizer muscles, and Phase C movement creates metabolic demand without exhausting your joints.
+The most effective approach combines hormonal awareness with smart exercise. BellyOff's 3-phase method directly addresses the mechanics that drive visceral fat loss: Phase A breathing activates your diaphragm and transverse abdominis (the deepest core muscle), Phase B posture improvements reduce stress on your spine and engage stabilizer muscles, and Phase C movement creates metabolic demand without exhausting your joints.
 
 Just 10 minutes daily is enough because these phases target the specific muscles that stabilize your organs and improve metabolic function. You're not fighting gravity with endless crunches, you're engaging the deep muscles that support fat loss.
 
@@ -70,7 +70,7 @@ Just 10 minutes daily is enough because these phases target the specific muscles
 
 Sleep is when growth hormone peaks. Aim for 7-9 hours nightly to maximize GH and lower cortisol. Poor sleep directly increases belly fat storage, regardless of diet.
 
-Stress management is equally crucial. Meditation, walking, or even 5 minutes of deep breathing reduces cortisol. High cortisol blocks fat loss and promotes hunger, so lowering it creates metabolic advantage.
+Stress management is equally crucial. Meditation, walking, or even 5 minutes of deep breathing reduces cortisol. High cortisol blocks fat loss and promotes hunger, so lowering it creates a metabolic advantage.
 
 ### Adjust Nutrition for Hormonal Balance
 

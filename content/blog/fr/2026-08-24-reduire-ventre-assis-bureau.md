@@ -44,7 +44,7 @@ Répétez cet exercice 5 fois par jour, et vous remarquerez une amélioration de
 
 ### Ajustements ergonomiques
 
-Investissez dans une chaise de bureau offrant un bon soutien lombaire. Un coussin ergonomique placé derrière le bas de votre dos aide à maintenir la courbe naturelle de votre colonne. Une repose-pieds peut également corriger votre alignement global.
+Investissez dans une chaise de bureau offrant un bon soutien lombaire. Un coussin ergonomique placé derrière le bas de votre dos aide à maintenir la courbe naturelle de votre colonne. Un repose-pieds peut également corriger votre alignement global.
 
 L'environnement de travail compte autant que votre effort personnel. Un poste de travail bien aménagé rend la bonne posture naturelle et durable.
 
@@ -60,7 +60,7 @@ Ces mouvements prennent moins d'une minute et activent votre sangle abdominale s
 
 Pour des résultats optimaux, complétez votre routine de bureau par une séance de 10 minutes d'exercices ciblés. BellyOff propose des programmes spécialement conçus pour les adultes de 40 ans et plus, combinant respiration (Phase A), posture (Phase B) et mouvements efficaces (Phase C). Ces séances, pratiquées le matin avant le travail ou le soir après, amplifient les effets de votre correction posturale tout au long de la journée.
 
-La cohérence est plus importante que l'intensité. Dix minutes quotidiennes pendant 30 jours produisent des changements durables.
+La régularité est plus importante que l'intensité. Dix minutes quotidiennes pendant 30 jours produisent des changements durables.
 
 ### Exercices assis à votre bureau
 
@@ -90,7 +90,7 @@ Un sommeil insuffisant ralentit votre métabolisme et aggrave la protrusion abdo
 
 ### Combien de temps avant de voir des résultats ?
 
-Vous pouvez remarquer une amélioration de votre posture en 1 à 2 semaines. Pour une réduction visible de la protrusion, comptez 4 à 8 semaines de pratique régulière, combinant correction posturale et exercices ciblés. La consistance prime sur la rapidité.
+Vous pouvez remarquer une amélioration de votre posture en 1 à 2 semaines. Pour une réduction visible de la protrusion, comptez 4 à 8 semaines de pratique régulière, combinant correction posturale et exercices ciblés. La régularité prime sur la rapidité.
 
 ### Puis-je réduire mon ventre sans quitter mon bureau ?
 

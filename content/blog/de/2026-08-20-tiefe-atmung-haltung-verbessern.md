@@ -16,7 +16,7 @@ Tiefe Atmung ist ein kraftvolles Werkzeug zur Verbesserung deiner Körperhaltung
 
 ## Warum unsere Haltung mit dem Alter schlechter wird
 
-Mit zunehmendem Alter neigen viele Menschen zu einer vorgebeugten Haltung. Das kommt von verschiedenen Faktoren wie sitzende Arbeit, Stress und schwächere Bauch- und Rückenmuskeln. Diese Muskeln sind wie eine natürliche Korsett, die deine Wirbelsäule aufrecht halten. Wenn sie schwächer werden, sackt der Oberkörper zusammen, und die Schultern rollen nach vorne. Eine schlechte Haltung wiederum führt zu:
+Mit zunehmendem Alter neigen viele Menschen zu einer vorgebeugten Haltung. Das kommt von verschiedenen Faktoren wie sitzender Arbeit, Stress und schwächeren Bauch- und Rückenmuskeln. Diese Muskeln sind wie ein natürliches Korsett, das deine Wirbelsäule aufrecht hält. Wenn sie schwächer werden, sackt der Oberkörper zusammen, und die Schultern rollen nach vorne. Eine schlechte Haltung wiederum führt zu:
 
 - Rückenschmerzen und Nackenverspannungen
 - Weniger Lungenkapazität und flacheres Atmen
@@ -27,7 +27,7 @@ Hier kommt die gute Nachricht: Tiefe Atmung kann diesen Prozess umkehren, und zw
 
 ## Die Verbindung zwischen Atmung und Haltung
 
-Deine Atmung und deine Körperhaltung sind eng miteinander verbunden. Wenn du zusammengesunken sitzt, atmest du automatisch flacher. Umgekehrt: Wenn du tiefer atmest, richtet sich dein Körper auf. Das funktioniert, weil tiefe Atmung deinen Zwerchfell aktiviert - einen grossen Muskel unter deiner Lunge, der beim Einatmen nach unten bewegt wird.
+Deine Atmung und deine Körperhaltung sind eng miteinander verbunden. Wenn du zusammengesunken sitzt, atmest du automatisch flacher. Umgekehrt: Wenn du tiefer atmest, richtet sich dein Körper auf. Das funktioniert, weil tiefe Atmung dein Zwerchfell aktiviert - einen grossen Muskel unter deiner Lunge, der beim Einatmen nach unten bewegt wird.
 
 Wenn dein Zwerchfell aktiv ist, dehnt sich dein Brustkorb aus, deine Bauchmuskulatur stabilisiert sich, und deine Wirbelsäule wird länger. Diese Verlängerung ist genau die Bewegung, die zu einer aufrechteren Haltung führt. Athleten und Sänger wissen das schon lange - sie trainieren bewusst tiefe Atmung, um ihre Körperhaltung zu optimieren.
 
@@ -45,7 +45,7 @@ Diese einfache Praxis aktiviert deine Bauchmuskulatur und dehnt deine Wirbelsäu
 
 ## Von Phase B bis Phase C: Haltung in Bewegung
 
-Wenn du die Phase A Atmung beherrschst, sind die nächsten Schritte Phase B Postur und Phase C Bewegung. In Phase B kombinierst du deine tiefe Atmung mit bewusstem Aufrechtsein. Statt nur zu atmen, merkst du gleichzeitig, wie dein Körper von allein aufgerichtet wird. Keine Anstrengung, nur Bewusstsein.
+Wenn du die Phase A Atmung beherrschst, sind die nächsten Schritte Phase B Körperhaltung und Phase C Bewegung. In Phase B kombinierst du deine tiefe Atmung mit bewusstem Aufrechtsein. Statt nur zu atmen, merkst du gleichzeitig, wie dein Körper von allein aufgerichtet wird. Keine Anstrengung, nur Bewusstsein.
 
 Phase C fügt leichte Bewegungen hinzu - einfache Dehnungen, sanfte Drehungen - immer kombiniert mit deiner neuen Atemtechnik. So wird die bessere Haltung zu deinem neuen Standard, nicht nur beim Üben, sondern auch im Alltag.
 

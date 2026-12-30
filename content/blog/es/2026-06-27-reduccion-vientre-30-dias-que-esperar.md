@@ -22,7 +22,7 @@ Durante los primeros 3-4 días, tu enfoque principal es aprender a respirar corr
 
 ### Qué sentirás
 
-Esperarás sentir algo de incomodidad al adoptar nuevos patrones respiratorios, pero esto es normal y pasajero. Tu cuerpo está aprendiendo a activar músculos que quizás no ha usado conscientemente en años. Al final de la semana 1, notarás que te sientes ligeramente más consciente de tu vientre y postura.
+Es esperable sentir algo de incomodidad al adoptar nuevos patrones respiratorios, pero esto es normal y pasajero. Tu cuerpo está aprendiendo a activar músculos que quizás no ha usado conscientemente en años. Al final de la semana 1, notarás que te sientes ligeramente más consciente de tu vientre y postura.
 
 ### Cambios observables
 
@@ -50,7 +50,7 @@ La tercera semana marca la transición a la Fase C de movimiento. Ahora tu respi
 
 ### Cambios en energía y vitalidad
 
-Durante esta semana, muchas personas reportan mejor energía general, mejor sueño y incluso mejor digestión. Tu sistema cardiovascular está mejorando, y la actividad regular comienza a influir positivamente en tus hábitos de todo el día. Es común sentir menos antojo de alimentos pesados.
+Durante esta semana, muchas personas reportan mejor energía general, mejor sueño e incluso mejor digestión. Tu sistema cardiovascular está mejorando, y la actividad regular comienza a influir positivamente en tus hábitos de todo el día. Es común sentir menos antojo de alimentos pesados.
 
 ### Resultados visibles significativos
 
@@ -60,7 +60,7 @@ Para el final de la semana 3, los resultados son más notables. Muchas personas 
 
 ### Cierre del ciclo de 30 días
 
-La cuarta semana es sobre consolidar lo que has aprendido. Tu cuerpo ha pasado por todas las fases: respiración profunda, postura mejorada, y movimiento dinámico. Ahora todo funciona en conjunto de manera más fluida y natural.
+La cuarta semana consiste en consolidar lo que has aprendido. Tu cuerpo ha pasado por todas las fases: respiración profunda, postura mejorada, y movimiento dinámico. Ahora todo funciona en conjunto de manera más fluida y natural.
 
 ### Transformación física observable
 
@@ -110,4 +110,4 @@ Consulta con tu profesional de salud antes de comenzar si tienes lesiones serias
 
 Treinta días es suficiente para ver cambios reales en tu vientre y cómo te sientes. El programa BellyOff está diseñado específicamente para trabajar con tu cuerpo, no contra él. Con solo 10 minutos diarios, puedes lograr resultados significativos que te motivarán a seguir adelante.
 
-Descarga BellyOff de forma gratuita hoy y comienza tu primer día del programa de 30 días. Verás por qué miles de personas a los 40 años y más confían en este método para reducir vientre y ganar confianza.
+Descarga BellyOff de forma gratuita hoy y comienza tu primer día del programa de 30 días. Verás por qué miles de personas a los 40 años y más confían en este método para reducir el vientre y ganar confianza.

@@ -12,7 +12,7 @@ image_caption: "Ein tägliches 10-Minuten-Training schlägt eine Stunde, die der
 
 ## Warum ist kurzes Training ab 40 Jahren wirkungsvoller?
 
-Nach dem 40. Lebensjahr verändert sich der Körper grundlegend. Der Stoffwechsel sinkt um etwa 5-10% pro Dekade, die Regenerationsfähigkeit nimmt ab, und die Wahrscheinlichkeit von Übertraining steigt. Lange, intensive Trainingseinheiten von 60 Minuten führen zu erhöhtem Cortisolspiegel, was wiederum zu mehr Bauchfetteinlagerung führt. Ein smartes 10-Minuten-Training mit Fokus auf die richtigen Bewegungen bringt dagegen schnellere Ergebnisse ohne die negativen Nebenwirkungen. Die Wissenschaft zeigt: Konsistenz und Effizienz schlagen Umfang.
+Nach dem 40. Lebensjahr verändert sich der Körper grundlegend. Der Stoffwechsel sinkt um etwa 5-10% pro Dekade, die Regenerationsfähigkeit nimmt ab, und die Wahrscheinlichkeit von Übertraining steigt. Lange, intensive Trainingseinheiten von 60 Minuten führen zu einem erhöhten Cortisolspiegel, was wiederum zu mehr Bauchfetteinlagerung führt. Ein smartes 10-Minuten-Training mit Fokus auf die richtigen Bewegungen bringt dagegen schnellere Ergebnisse ohne die negativen Nebenwirkungen. Die Wissenschaft zeigt: Konsistenz und Effizienz schlagen Umfang.
 
 ## Die physiologischen Gründe für kurze, intensive Trainings
 
@@ -52,7 +52,7 @@ BellyOff versteht diese Psychologie und baut die App genau darauf auf: 10 Minute
 
 Mehrere Studien belegen, dass hochintensives Intervalltraining (HIIT) und kurze, fokussierte Sessions für die Altersgruppe 40+ besser sind als lange, moderate Trainings. Ein Grund ist die Mitochondrien-Funktion: kurze intensive Reize verbessern die Mitochondrien-Dichte mehr als lange moderate Einheiten.
 
-Außerdem zeigt sich bei älteren Traineenden eine schnellere Ermüdung bei gleichbleibend hoher Motivation bei kurzen Sessions. Das ist psychologisch wichtig: Sie fühlen sich nicht überfordert.
+Außerdem zeigt sich bei älteren Trainierenden eine schnellere Ermüdung bei gleichbleibend hoher Motivation bei kurzen Sessions. Das ist psychologisch wichtig: Sie fühlen sich nicht überfordert.
 
 ## Praktische Tipps für Ihren 10-Minuten-Tag
 
@@ -62,7 +62,7 @@ Außerdem zeigt sich bei älteren Traineenden eine schnellere Ermüdung bei glei
 - Beginnen Sie langsam und steigern Sie die Intensität progressiv
 - Tragen Sie bequeme, stützende Kleidung
 
-Mit BellyOff erhalten Sie geführte 10-Minuten-Sessions, die diese Prinzipien umsetzten. Keine Überraschungen, keine langen Videoanleitungen. Klarheit und Effizienz.
+Mit BellyOff erhalten Sie geführte 10-Minuten-Sessions, die diese Prinzipien umsetzen. Keine Überraschungen, keine langen Videoanleitungen. Klarheit und Effizienz.
 
 ## Die langfristigen Vorteile von kurzem, konsequentem Training
 
@@ -76,7 +76,7 @@ Menschen, die sich an 10-Minuten-Routinen halten, sehen langfristig bessere Erge
 
 ## FAQ
 
-### Wie kann 10 Minuten genauso wirksam sein wie 60 Minuten?
+### Wie können 10 Minuten genauso wirksam sein wie 60 Minuten?
 
 Qualität schlägt Quantität. Die richtigen 10 Minuten mit fokussierter Atmung, korrekter Postur und gezielten Bewegungen aktivieren die Muskulatur intensiver und vermeiden Übertraining. Bei Menschen über 40 ist dies bewiesen effizienter als Volumen-basiertes Training.
 

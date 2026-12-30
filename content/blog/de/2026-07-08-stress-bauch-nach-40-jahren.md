@@ -26,23 +26,23 @@ Besonders problematisch ist die Wirkung auf den Bauchbereich. Cortisol signalisi
 
 Mit zunehmendem Alter sinkt der Spiegel des Wachstumshormons und es entstehen Schwankungen bei Östrogen und Testosteron. Diese Veränderungen verstärken die Wirkung von Cortisol. Der Körper wird weniger effizient darin, Bauchfett zu verbrennen und mehr geneigt, es einzulagern.
 
-Besonders in den Wechseljahren und während hormoneller Umbruchphasen können diese Prozesse beschleunigt werden. Das ist völlig normal, aber es ist wichtig zu wissen, dass Sie durch gezielte Massnahmen wie regelmässige Bewegung und Stressabbau dagegen ankommen können.
+Besonders in den Wechseljahren und während hormoneller Umbruchphasen können diese Prozesse beschleunigt werden. Das ist völlig normal, aber es ist wichtig zu wissen, dass Sie durch gezielte Maßnahmen wie regelmäßige Bewegung und Stressabbau dagegen ankommen können.
 
 ## Moderne Lebensweise verstärkt chronischen Stress
 
 ### Die ständige Erreichbarkeit
 
-In der heutigen Zeit erleben wir durch digitale Dauererreichbarkeit einen kontinuierlichen Stresszustand. Emails, Nachrichten und Benachrichtigungen halten das Nervensystem ständig in Alarmbereitschaft. Der Körper bleibt in einem erhöhten Cortisol-Zustand, auch wenn keine echte Gefahr besteht. Nach 40 Jahren ist die Fähigkeit, sich von dieser ständigen Anspannung zu erholen, oft geschwächt.
+In der heutigen Zeit erleben wir durch digitale Dauererreichbarkeit einen kontinuierlichen Stresszustand. E-Mails, Nachrichten und Benachrichtigungen halten das Nervensystem ständig in Alarmbereitschaft. Der Körper bleibt in einem erhöhten Cortisol-Zustand, auch wenn keine echte Gefahr besteht. Nach 40 Jahren ist die Fähigkeit, sich von dieser ständigen Anspannung zu erholen, oft geschwächt.
 
 ### Unregelmässiger Schlaf und Ernährung
 
-Wenn Schlaf und Essensrhythmen unregelmässig sind, verschärft dies den Stresseffekt. Der Körper kann Cortisol nicht richtig regulieren, wenn die grundlegenden Rhythmen durcheinander geraten. Dies führt zu verstärkter Bauchfetteinlagerung und einem Teufelskreis aus schlechterem Schlaf und mehr Stresshormonen.
+Wenn Schlaf und Essensrhythmen unregelmäßig sind, verschärft dies den Stresseffekt. Der Körper kann Cortisol nicht richtig regulieren, wenn die grundlegenden Rhythmen durcheinander geraten. Dies führt zu verstärkter Bauchfetteinlagerung und einem Teufelskreis aus schlechterem Schlaf und mehr Stresshormonen.
 
 ## Wie Stress physiologisch zum Bauchfett führt
 
 ### Das Speicherungsmuster
 
-Wenn Cortisol erhöht ist, signalisiert es dem Körper, Nährstoffe als Fett einzulagern - besonders in Bauchbereich. Das passiert, weil der evolutionäre Mechanismus Bauchfett als schnell verfügbare Energiereserve für "Notzeiten" betrachtet. Nach 40 Jahren braucht der Körper länger, um diesen Speicher wieder abzubauen.
+Wenn Cortisol erhöht ist, signalisiert es dem Körper, Nährstoffe als Fett einzulagern - besonders im Bauchbereich. Das passiert, weil der evolutionäre Mechanismus Bauchfett als schnell verfügbare Energiereserve für "Notzeiten" betrachtet. Nach 40 Jahren braucht der Körper länger, um diesen Speicher wieder abzubauen.
 
 Besonders tückisch: Bauchfett ist biologisch aktiv. Es produziert selbst Stoffe, die Entzündungen fördern und noch mehr Cortisol-Ausschüttung begünstigen. Ein Kreislauf entsteht, den man bewusst unterbrechen muss.
 
@@ -54,17 +54,17 @@ Der Grundumsatz sinkt nach 40 Jahren um etwa 3-5% pro Dekade. Gleichzeitig wird 
 
 ### Bewegung und Atemtechniken
 
-Regelmässige Bewegung senkt nachweislich den Cortisol-Spiegel. Das ist der Grund, warum die 3-Phase-Methode von BellyOff so wirksam ist:
+Regelmässige Bewegung senkt nachweislich den Cortisol-Spiegel. Das ist der Grund, warum die 3-Phasen-Methode von BellyOff so wirksam ist:
 
 - Phase A: Atemtechniken zur Aktivierung des Parasympathikus und Stressabbau
-- Phase B: Posturierungsübungen zur Stabilisierung der Rumpfmuskulatur
+- Phase B: Haltungsübungen zur Stabilisierung der Rumpfmuskulatur
 - Phase C: Bewegungssequenzen zur gezielten Bauchfettreduktion
 
 Bereits 10 Minuten tägliche Bewegung können den Cortisol-Spiegel messbar senken und die Fettverteilung verändern.
 
 ### Schlaf und Erholung priorisieren
 
-Ausreichender Schlaf ist möglicherweise die wichtigste Massnahme gegen Bauchfett. Sorgen Sie für 7-8 Stunden regelmässigen Schlaf. Dies gibt dem Körper Zeit, Cortisol zu regulieren und den Stoffwechsel zu stabilisieren.
+Ausreichender Schlaf ist möglicherweise die wichtigste Maßnahme gegen Bauchfett. Sorgen Sie für 7-8 Stunden regelmäßigen Schlaf. Dies gibt dem Körper Zeit, Cortisol zu regulieren und den Stoffwechsel zu stabilisieren.
 
 ### Achtsamkeit und Stressabbau
 
@@ -86,10 +86,10 @@ Sport ist wichtig, aber nicht ausreichend allein. Sie brauchen auch Schlaf, Stre
 
 ### Wie schnell merke ich erste Verbesserungen?
 
-Viele Menschen berichten schon nach 2-3 Wochen von besserem Schlaf und weniger Bauchspannung. Sichtbare Veränderungen beim Bauchfett brauchen meist 4-8 Wochen regelmässiger Bewegung und Stressabbau.
+Viele Menschen berichten schon nach 2-3 Wochen von besserem Schlaf und weniger Bauchspannung. Sichtbare Veränderungen beim Bauchfett brauchen meist 4-8 Wochen regelmäßiger Bewegung und Stressabbau.
 
 ## Nächste Schritte
 
-Der gute Nachricht: Sie können diese biologischen Prozesse nicht einfach akzeptieren müssen. Mit bewusster Bewegung, Stressabbau und den richtigen Techniken können Sie die Bauchfetteinlagerung bremsen und sogar umkehren.
+Die gute Nachricht: Sie müssen diese biologischen Prozesse nicht einfach akzeptieren. Mit bewusster Bewegung, Stressabbau und den richtigen Techniken können Sie die Bauchfetteinlagerung bremsen und sogar umkehren.
 
 Laden Sie BellyOff kostenlos herunter und beginnen Sie noch heute mit den 10-Minuten-Workouts. Ihre Gesundheit wird es Ihnen danken.

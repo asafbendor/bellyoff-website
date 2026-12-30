@@ -97,7 +97,7 @@ Vergessen Sie nicht, regelmäßig aufzustehen und sich zu bewegen, wenn Sie lang
 
 ### Was ist der Unterschied zwischen anteriorer Beckenneigung und posteriorer Beckenneigung?
 
-Bei anteriorer Beckenneigung kippt das Becken nach vorne, wodurch der untere Rücken überüberzeugt wird. Bei posteriorer Beckenneigung kippt das Becken nach hinten, wodurch der untere Rücken flach wird. Beide sind problematisch. Die neutrale Position ist das Ziel.
+Bei anteriorer Beckenneigung kippt das Becken nach vorne, wodurch der untere Rücken überstreckt wird. Bei posteriorer Beckenneigung kippt das Becken nach hinten, wodurch der untere Rücken flach wird. Beide sind problematisch. Die neutrale Position ist das Ziel.
 
 ### Kann ich anteriore Beckenneigung allein durch Gewichtsverlust beheben?
 

@@ -3,7 +3,7 @@ title: "How to Release Hip Flexors for Better Posture and Belly Reduction"
 date: "2026-08-10"
 lang: "en"
 category: "posture"
-excerpt: "Tight hip flexors pull your pelvis forward, creating slouch and belly protrusion. Learning to release them properly can improve posture, reduce belly appearance, and enhance your core stability."
+excerpt: "Tight hip flexors pull your pelvis forward, creating a slouch and belly protrusion. Learning to release them properly can improve posture, reduce belly appearance, and enhance your core stability."
 slug: "hip-flexor-release-belly-reduction"
 image: "/blog/hip-flexor-stretch-belly-2.jpg"
 image_alt: "hip flexor stretch: a man doing a low lunge hip flexor stretch on a mat near a window, shoulders relaxed"
@@ -76,7 +76,7 @@ BellyOff's Phase C movement exercises integrate hip flexor release into full-bod
 
 ### Make It a Morning Practice
 
-Start your day with 2-3 minutes of hip flexor release before you even sit down. This prevents the tightness from building throughout the day. A quick kneeling stretch and some walking resets your posture before work begins.
+Start your day with 2-3 minutes of hip flexor release before you even sit down. This prevents the tightness from building throughout the day. A quick kneeling stretch and some walking reset your posture before work begins.
 
 ### Stretch Regularly Throughout the Day
 

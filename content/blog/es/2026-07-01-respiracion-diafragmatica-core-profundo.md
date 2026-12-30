@@ -35,7 +35,7 @@ Cuando inhalas profundamente:
 
 Este ciclo de activación es similar al del movimiento funcional, pero ocurre en cada respiración. No requiere esfuerzo consciente extremo, solo la técnica correcta.
 
-En BellyOff, el enfoque de las tres fases (Phase A breathing, Phase B posture, Phase C movement) integra exactamente esto: comenzamos con la respiración diafragmática como base, porque sin una respiración correcta, los ejercicios posteriores no pueden activar el core profundo de manera efectiva.
+En BellyOff, el enfoque de las tres fases (Fase A de respiración, Fase B de postura, Fase C de movimiento) integra exactamente esto: comenzamos con la respiración diafragmática como base, porque sin una respiración correcta, los ejercicios posteriores no pueden activar el core profundo de manera efectiva.
 
 ## Cómo practicar la respiración diafragmática correctamente
 
@@ -71,7 +71,7 @@ Si cometes estos errores, no te desanimes. El cuerpo aprende con repetición. De
 
 ## La respiración diafragmática en el contexto de BellyOff
 
-En BellyOff, cada sesión de 10 minutos comienza con Phase A breathing, que establece los fundamentos. Los ejercicios posteriores (Phase B posture y Phase C movement) se construyen sobre esta base respiratoria sólida.
+En BellyOff, cada sesión de 10 minutos comienza con la Fase A de respiración, que establece los fundamentos. Los ejercicios posteriores (Fase B de postura y Fase C de movimiento) se construyen sobre esta base respiratoria sólida.
 
 La aplicación guía a cada usuario a través de la respiración correcta, asegurando que antes de realizar cualquier movimiento, el core profundo esté activado y listo. Esto significa resultados más rápidos y una conexión más fuerte con los músculos abdominales.
 

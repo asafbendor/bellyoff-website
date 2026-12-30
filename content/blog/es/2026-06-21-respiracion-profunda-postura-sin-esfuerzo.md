@@ -64,7 +64,7 @@ Estos cambios no son casualidad. Tu cuerpo está finalmente recibiendo el soport
 
 Dedica 10 minutos cada mañana a respiración enfocada. Siéntate en una posición cómoda, coloca una mano en el pecho y otra en el vientre. Inhala lentamente por la nariz mientras expandes el vientre (la mano del vientre sube, la del pecho permanece quieta). Exhala lentamente, imaginando que vacías el aire desde la parte más profunda de tu abdomen.
 
-Practica esto consciente durante 10 minutos. Tu objetivo es reprogramar tu patrón respiratorio reflexivo. Con el tiempo, comenzarás a respirar de esta forma automáticamente durante el día, incluso cuando estés trabajando o distraído. Esto es exactamente lo que el programa BellyOff enfatiza en su Fase A.
+Practica esto consciente durante 10 minutos. Tu objetivo es reprogramar tu patrón respiratorio reflejo. Con el tiempo, comenzarás a respirar de esta forma automáticamente durante el día, incluso cuando estés trabajando o distraído. Esto es exactamente lo que el programa BellyOff enfatiza en su Fase A.
 
 ## Por qué los resultados son sostenibles
 
@@ -80,7 +80,7 @@ Muchas personas notan cambios en 3-5 días de práctica consistente. Los cambios
 
 ### ¿Puedo hacer esto mientras trabajo o durante actividades diarias?
 
-Sí, ese es el punto. Una vez que aprendes la técnica durante tus 10 minutos diarios, puedes aplicarla en cualquier momento. Practica la respiración profunda mientras estás sentado en tu escritorio, durante reuniones, o mientras caminando. Cada respiración profunda refuerza tu postura mejorada.
+Sí, ese es el punto. Una vez que aprendes la técnica durante tus 10 minutos diarios, puedes aplicarla en cualquier momento. Practica la respiración profunda mientras estás sentado en tu escritorio, durante reuniones, o mientras caminas. Cada respiración profunda refuerza tu postura mejorada.
 
 ### ¿La respiración profunda ayuda con la reducción de grasa abdominal?
 

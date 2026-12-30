@@ -18,7 +18,7 @@ La inclinación pélvica anterior ocurre cuando la pelvis se inclina hacia adela
 
 Un arco excesivo en la zona lumbar es la primera indicación de inclinación pélvica anterior. Si notas que tu columna forma una curva muy marcada en la parte baja de la espalda, probablemente tu pelvis está inclinada hacia adelante.
 
-Muchas personas en la cuarentena o más allá desarrollan este patrón sin darse cuenta. Puede ocurrir gradualmente después de años de permanecer sentadas en trabajos de oficina o por debilidad en el core. Este arco excesivo, también llamado hiperlordosis, comprime los discos vertebrales y hace que el vientre se projete más hacia afuera.
+Muchas personas en la cuarentena o más allá desarrollan este patrón sin darse cuenta. Puede ocurrir gradualmente después de años de permanecer sentadas en trabajos de oficina o por debilidad en el core. Este arco excesivo, también llamado hiperlordosis, comprime los discos vertebrales y hace que el vientre se proyecte más hacia afuera.
 
 Para verificar esto, colócate de espaldas contra una pared. Si puedes pasar más de una mano entre tu espalda baja y la pared, probablemente tengas una inclinación pélvica significativa.
 
@@ -34,7 +34,7 @@ Con BellyOff, nuestro enfoque de tres fases aborda exactamente esto. La Fase A s
 
 El dolor crónico en la zona lumbar a menudo acompaña a la inclinación pélvica anterior. Los músculos de la espalda baja trabajan excesivamente para compensar el desequilibrio, lo que genera tensión y molestia.
 
-Si experimentas este dolor, especialmente al estar de pie durante largos períodos o después de permanecer sentada, tu pelvis probablemente está fuera de alineación. Este dolor es la forma que tu cuerpo te avisa que algo no está bien estructuralmente.
+Si experimentas este dolor, especialmente al estar de pie durante largos períodos o después de permanecer sentada, tu pelvis probablemente está fuera de alineación. Este dolor es la forma en que tu cuerpo te avisa de que algo no está bien estructuralmente.
 
 Corregir la postura pélvica no solo reduce la protuberancia abdominal, sino que también alivia este dolor asociado. Muchas personas descubren que al mejorar su alineación, el dolor desaparece naturalmente.
 
@@ -42,11 +42,11 @@ Corregir la postura pélvica no solo reduce la protuberancia abdominal, sino que
 
 La inclinación pélvica anterior raramente ocurre aisladamente. Generalmente, viene acompañada de una postura general encorvada o desplomada, con los hombros hacia adelante y la cabeza protruida.
 
-Observa cómo te sientas normalmente. ¿Tiendes a hundirte en la silla? ¿Tus hombros se rodean hacia adelante? ¿Tu mentón se proyecta hacia afuera? Todos estos patrones están conectados a través de la cadena miofascial. Cuando la pelvis se inclina hacia adelante, toda tu columna vertebral se adapta.
+Observa cómo te sientas normalmente. ¿Tiendes a hundirte en la silla? ¿Tus hombros se redondean hacia adelante? ¿Tu mentón se proyecta hacia afuera? Todos estos patrones están conectados a través de la cadena miofascial. Cuando la pelvis se inclina hacia adelante, toda tu columna vertebral se adapta.
 
 Mejorar la conciencia postural es fundamental. Con BellyOff, entrenamos este patrón correcto de alineación desde la cabeza hasta los pies mediante movimientos específicos diseñados para adultos de 40 años o más.
 
-## Señal 5: No ves resultados abdominal es a pesar de hacer ejercicio regular
+## Señal 5: No ves resultados abdominales a pesar de hacer ejercicio regular
 
 Has estado haciendo abdominales y ejercicio cardiovascular, pero tu vientre no cambia. Esto es una señal clara de que el problema no es la falta de esfuerzo, sino la posición base de tu pelvis.
 
@@ -60,7 +60,7 @@ Afortunadamente, la inclinación pélvica anterior es corregible a cualquier eda
 
 El primer paso es aprender a identificar tu alineación neutral. De pie, imagina una línea recta desde el esternón hasta el pubis. En alineación neutral, esta línea debe ser vertical, no inclinada. Practica este posicionamiento varias veces al día.
 
-A continuación, enfócate en estirar los flexores de la cadera, que frecuentemente están tensos y contribuyen a la inclinación pélvica. Un programa como BellyOff integra esto automáticamente en sus 10 minutos diarios. El diseño progressivo del programa trabaja en todas las fases necesarias para una corrección duradera.
+A continuación, enfócate en estirar los flexores de la cadera, que frecuentemente están tensos y contribuyen a la inclinación pélvica. Un programa como BellyOff integra esto automáticamente en sus 10 minutos diarios. El diseño progresivo del programa trabaja en todas las fases necesarias para una corrección duradera.
 
 ## FAQ
 

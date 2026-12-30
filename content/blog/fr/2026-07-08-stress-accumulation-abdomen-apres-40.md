@@ -12,7 +12,7 @@ image_caption: "Le ventre de stress, c'est le corps qui stocke une longue journ�
 
 ## Comment le stress s'accumule dans l'abdomen après 40 ans ?
 
-Après 40 ans, le stress ne s'installe pas uniformément dans le corps. Il se concentre spécifiquement dans la région abdominale pour plusieurs raisons biologiques et hormonales. Lorsque vous traversez une période stressante, votre organisme libère du cortisol, une hormone qui signale au corps de stocker les graisses viscérales autour de l'abdomen plutôt que ailleurs. Cette accumulation est amplifiée par des changements métaboliques naturels qui surviennent avec l'âge. Comprendre ce mécanisme vous aide à mieux cibler vos efforts de bien-être et à adopter une approche globale, comme celle proposée par BellyOff.
+Après 40 ans, le stress ne s'installe pas uniformément dans le corps. Il se concentre spécifiquement dans la région abdominale pour plusieurs raisons biologiques et hormonales. Lorsque vous traversez une période stressante, votre organisme libère du cortisol, une hormone qui signale au corps de stocker les graisses viscérales autour de l'abdomen plutôt qu'ailleurs. Cette accumulation est amplifiée par des changements métaboliques naturels qui surviennent avec l'âge. Comprendre ce mécanisme vous aide à mieux cibler vos efforts de bien-être et à adopter une approche globale, comme celle proposée par BellyOff.
 
 ## Les changements hormonaux après 40 ans
 
@@ -20,7 +20,7 @@ Après 40 ans, le stress ne s'installe pas uniformément dans le corps. Il se co
 
 Le cortisol est votre hormone de survie. En situation de stress chronique, votre corps produit continuellement du cortisol pour maintenir l'état d'alerte. Ce mécanisme était utile à l'époque des dangers physiques immédiats, mais face aux défis modernes (surcharge de travail, préoccupations financières, inquiétudes sociales), il devient problématique.
 
-Une fois après 40 ans, votre sensibilité au cortisol augmente. Les récepteurs de cortisol sont particulièrement concentrés autour de l'abdomen, ce qui explique pourquoi le stress se manifeste d'abord par une accumulation de graisse ventrale. Ce n'est pas une question de faiblesse ou de manque de discipline : c'est une réalité biologique.
+Passé 40 ans, votre sensibilité au cortisol augmente. Les récepteurs de cortisol sont particulièrement concentrés autour de l'abdomen, ce qui explique pourquoi le stress se manifeste d'abord par une accumulation de graisse ventrale. Ce n'est pas une question de faiblesse ou de manque de discipline : c'est une réalité biologique.
 
 ### Les modifications du métabolisme
 
@@ -74,7 +74,7 @@ La Phase B de BellyOff vous aide à corriger progressivement votre posture. Une 
 
 ### Phase C : le mouvement régulier et adapté
 
-Le mouvement régulier, adapté à votre âge et capacités, est essentiel pour maintenir le métabolisme et réguler les hormones du stress.
+Le mouvement régulier, adapté à votre âge et à vos capacités, est essentiel pour maintenir le métabolisme et réguler les hormones du stress.
 
 Des séances courtes et constantes sont plus efficaces qu'un exercice intensif occasionnel. C'est le fondement de la Phase C de BellyOff : des mouvements efficaces en dix minutes.
 
@@ -90,7 +90,7 @@ Bien que visible après 40 ans, le processus commence plus tôt. Cependant, apr�
 
 ### Peut-on vraiment changer cela sans régime strict ?
 
-Oui, en adressant le stress, le sommeil et l'activité physique. Une approche holistique est plus efficace qu'un régime seul. BellyOff combine respiration, posture et mouvement pour cette raison : cela traite la cause, pas juste le symptôme.
+Oui, en traitant le stress, le sommeil et l'activité physique. Une approche holistique est plus efficace qu'un régime seul. BellyOff combine respiration, posture et mouvement pour cette raison : cela traite la cause, pas juste le symptôme.
 
 ### Combien de temps faut-il pour voir des résultats ?
 

@@ -46,7 +46,7 @@ Choisissez un espace calme, de préférence dans la chambre ou le salon. Réduis
 
 ### Minutes 1-3 : respiration 4-6 basique (Phase A)
 
-Asseyez-vous ou allongez-vous confortablement. Inspirez lentement par le nez pendant 4 comptes, puis expirez par la bouche pendant 6 comptes. Cette ratio inspire plus d'air et prolonge l'expiration, ce qui apaise le système nerveux. Répétez 10 cycles. Focalisez votre attention sur le mouvement du souffle, non sur les pensées de la journée.
+Asseyez-vous ou allongez-vous confortablement. Inspirez lentement par le nez pendant 4 comptes, puis expirez par la bouche pendant 6 comptes. Ce ratio permet d'inspirer plus d'air et prolonge l'expiration, ce qui apaise le système nerveux. Répétez 10 cycles. Focalisez votre attention sur le mouvement du souffle, non sur les pensées de la journée.
 
 ### Minutes 4-7 : respiration avec conscience posturale (Phase B)
 
@@ -76,7 +76,7 @@ Pensez à télécharger l'application et à ajouter cette routine dans votre jou
 
 ###  À quel moment exact du soir faut-il pratiquer cette routine ?
 
-Idéalement 30 à 60 minutes avant le coucher. Cela laisse le temps au cortisol de baisser sans que vous ne soyez endormi lors de la pratique. Si vous rentrez tard, même 10-15 minutes avant le lit apporte des bénéfices.
+Idéalement 30 à 60 minutes avant le coucher. Cela laisse le temps au cortisol de baisser sans que vous ne soyez endormi lors de la pratique. Si vous rentrez tard, même 10-15 minutes avant le coucher apportent des bénéfices.
 
 ### Peut-on combiner cette respiration avec d'autres techniques de relaxation ?
 

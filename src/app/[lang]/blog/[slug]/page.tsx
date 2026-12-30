@@ -4,7 +4,7 @@ import Link from 'next/link';
 import DownloadCTA from '@/components/DownloadCTA';
 import { Lang, RTL_LANGS, t } from '@/i18n/translations';
 import { getBlogPost, getAllStaticParams } from '@/lib/blog';
-import { categoryImage } from '@/lib/blogImages';
+import { categoryImage, categoryLabel } from '@/lib/blogImages';
 
 export async function generateStaticParams() {
   return getAllStaticParams();
@@ -95,7 +95,7 @@ export default async function BlogPostPage({
           </Link>
           <div className="flex items-center gap-2 mb-4">
             <span className="text-xs font-semibold text-[#6C63FF] bg-[#6C63FF]/10 px-2 py-0.5 rounded-full uppercase">
-              {post.category}
+              {categoryLabel(post.category, lang)}
             </span>
             <span className="text-xs text-[#8A8A9A]">{post.date} · {post.readingMinutes} {tr.blog_min}</span>
           </div>

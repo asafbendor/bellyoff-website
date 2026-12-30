@@ -1,5 +1,5 @@
 ---
-title: "Comment utiliser les routines de respiration du soir pour récupérer du cortisol ?"
+title: "Comment utiliser les routines de respiration du soir pour réguler le cortisol ?"
 date: "2026-07-26"
 lang: "fr"
 category: "breathing"
@@ -10,7 +10,7 @@ image_alt: "exercices de respiration pour dormir: une chambre tamisée le soir, 
 image_caption: "Les exercices de respiration pour dormir amènent le cortisol à son point le plus bas, là où il doit être la nuit."
 ---
 
-## Comment utiliser les routines de respiration du soir pour récupérer du cortisol ?
+## Comment utiliser les routines de respiration du soir pour réguler le cortisol ?
 
 Les routines de respiration du soir constituent une stratégie naturelle et efficace pour abaisser les niveaux de cortisol après une journée chargée. En pratiquant des techniques respiratoires ciblées en fin d'après-midi ou en début de soirée, vous activez votre système nerveux parasympathique, ce qui signale à votre corps qu'il peut se détendre. Ces exercices prennent seulement quelques minutes par jour et ne nécessitent aucun équipement. Pour les personnes de 40 ans et plus, intégrer ces routines peut améliorer la qualité du sommeil, réduire l'anxiété et favoriser une meilleure gestion du poids. Des applications comme BellyOff proposent des séquences respiratoires guidées conçues spécifiquement pour cet objectif de récupération.
 
@@ -28,9 +28,9 @@ Les sources communes du cortisol élevé incluent:
 - L'exposition prolongée aux écrans
 
 
-## La Phase A Breathing: fondation de la récupération
+## La Phase A Respiration: fondation de la récupération
 
-La Phase A Breathing, le cœur de la méthode BellyOff, se concentre sur la respiration abdominale profonde. Cette technique engage naturellement votre diaphragme et crée un massage interne bénéfique pour vos organes digestifs.
+La Phase A Respiration, le cœur de la méthode BellyOff, se concentre sur la respiration abdominale profonde. Cette technique engage naturellement votre diaphragme et crée un massage interne bénéfique pour vos organes digestifs.
 
 Pour pratiquer la respiration abdominale en soirée:
 
@@ -54,12 +54,12 @@ Les meilleures positions de soirée incluent:
 - Allongé sur le dos, les genoux pliés, un coussin sous la tête
 - Assis en tailleur sur un tapis ou un coussin
 
-Maintenez votre menton légèrement abaissé et vos épaules détendues. Cette posture ouvre vos poumons et permet une respiration plus profonde, augmentant la quantité d'oxygène et la signalisation de calme à votre cerveau.
+Maintenez votre menton légèrement abaissé et vos épaules détendues. Cette posture ouvre vos poumons et permet une respiration plus profonde, augmentant la quantité d'oxygène et l'envoi de signaux de calme à votre cerveau.
 
 
-## La Phase C Movement: mouvements doux avant le coucher
+## La Phase C Mouvement: mouvements doux avant le coucher
 
-La Phase C Movement introduit des mouvements lents et fluides qui préparent votre corps au repos. Ces gestes ne sont pas de l'exercice vigoureux, mais plutôt des étirements doux combinés à la respiration.
+La Phase C Mouvement introduit des mouvements lents et fluides qui préparent votre corps au repos. Ces gestes ne sont pas de l'exercice vigoureux, mais plutôt des étirements doux combinés à la respiration.
 
 Essayez cette séquence 30 à 45 minutes avant le coucher:
 
@@ -80,7 +80,7 @@ Créez une routine cohérente:
 - Même heure chaque jour
 - Même espace calme et faiblement éclairé
 - Coupez tous les appareils électroniques 15 minutes avant de commencer
-- Portez des vêtements confortables et détendus
+- Portez des vêtements confortables et amples
 
 La régularité renforce l'effet de récupération du cortisol. Votre corps apprend à reconnaître le signal et libère progressivement le stress. Après deux semaines, vous constaterez un changement mesurable dans votre énergie matinale et votre sensation de bien-être.
 
@@ -95,7 +95,7 @@ Complétez votre routine respiratoire du soir avec ces pratiques simples:
 - Utilisez l'application BellyOff pour guider votre séance, 10 minutes suffisent
 - Notez votre humeur et votre sommeil pour suivre vos progrès
 
-Ces habitudes convertes travaillent ensemble pour réduire votre charge stressante globale et favoriser une meilleure composition corporelle à long terme.
+Ces habitudes combinées travaillent ensemble pour réduire votre charge de stress globale et favoriser une meilleure composition corporelle à long terme.
 
 
 ## FAQ

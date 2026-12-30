@@ -1,9 +1,9 @@
 ---
-title: "Comment activer le transverse abdominis pour un ventre plat : le muscle oublié par la plupart des programmes"
+title: "Comment activer le transverse de l'abdomen pour un ventre plat : le muscle oublié par la plupart des programmes"
 date: "2026-08-19"
 lang: "fr"
 category: "breathing"
-excerpt: "Le transverse abdominis est le muscle profond qui maintient votre ventre rentré naturellement. Découvrez pourquoi il est essentiel pour réduire le tour de taille après 40 ans."
+excerpt: "Le transverse de l'abdomen est le muscle profond qui maintient votre ventre rentré naturellement. Découvrez pourquoi il est essentiel pour réduire le tour de taille après 40 ans."
 slug: "transverse-abdominis-ventre-plat"
 image: "/blog/transverse-abdominis-exercises-5.jpg"
 image_alt: "transverse abdominal exercices: gros plan d'une femme assise sur un tapis, une main posée sur le bas du ventre, une plante et une fenêtre derrière elle"
@@ -12,9 +12,9 @@ image_caption: "Les exercices du transverse abdominal commencent par une main su
 
 ## Qu'est-ce que le transverse abdominis et pourquoi l'ignorer vous coûte cher ?
 
-Le transverse abdominis est le muscle abdominal le plus profond, situé sous les abdominaux droits que vous voyez dans le miroir. Contrairement aux crunchs classiques qui ciblent les abdominaux superficiels, ce muscle agit comme une gaine naturelle qui rentre votre ventre et stabilise votre colonne vertébrale. Après 40 ans, ce muscle s'affaiblit progressivement, ce qui explique pourquoi le ventre s'arrondit même sans prise de poids importante. La plupart des programmes de fitness ignorent ce muscle fondamental et se concentrent sur des exercices visibles, mais moins efficaces pour réduire la graisse abdominale profonde.
+Le transverse de l'abdomen est le muscle abdominal le plus profond, situé sous les abdominaux droits que vous voyez dans le miroir. Contrairement aux crunchs classiques qui ciblent les abdominaux superficiels, ce muscle agit comme une gaine naturelle qui rentre votre ventre et stabilise votre colonne vertébrale. Après 40 ans, ce muscle s'affaiblit progressivement, ce qui explique pourquoi le ventre s'arrondit même sans prise de poids importante. La plupart des programmes de fitness ignorent ce muscle fondamental et se concentrent sur des exercices visibles, mais moins efficaces pour réduire la graisse abdominale profonde.
 
-ActiverCorrectement le transverse abdominis est la clé pour obtenir un ventre plus plat et tonifié durablement. BellyOff reconnaît cette réalité scientifique et a construit son programme autour de ce muscle souvent oublié.
+Activer correctement le transverse abdominis est la clé pour obtenir un ventre plus plat et tonifié durablement. BellyOff reconnaît cette réalité scientifique et a construit son programme autour de ce muscle souvent oublié.
 
 
 ## Pourquoi le transverse abdominis est plus important que les abdominaux droits

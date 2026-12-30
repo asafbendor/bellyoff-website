@@ -12,7 +12,7 @@ image_caption: "Los beneficios de la respiración profunda empiezan en la postur
 
 ## ¿Cómo la respiración profunda mejora tu postura sin esfuerzo?
 
-La respuesta es simple pero transformadora: cuando respiras profundamente desde el diafragma, activas automáticamente los músculos estabilizadores del núcleo, particularmente el transverso del abdomen. Este músculo profundo funciona como un corsé natural que sostiene tu columna vertebral y te alínea correctamente sin que tengas que pensar en "sacar el pecho" o "meter el abdomen". Con tan solo practicar respiración diafragmática durante diez minutos al día, notarás cambios visibles en tu postura. La mayoría de personas mayores de 40 años respiran superficialmente desde el pecho, lo que debilita estos músculos estabilizadores y permite que la columna se desplome hacia adelante. La respiración profunda invierte este patrón, creando sostenibilidad desde adentro hacia afuera.
+La respuesta es simple pero transformadora: cuando respiras profundamente desde el diafragma, activas automáticamente los músculos estabilizadores del núcleo, particularmente el transverso del abdomen. Este músculo profundo funciona como un corsé natural que sostiene tu columna vertebral y te alinea correctamente sin que tengas que pensar en "sacar el pecho" o "meter el abdomen". Con tan solo practicar respiración diafragmática durante diez minutos al día, notarás cambios visibles en tu postura. La mayoría de personas mayores de 40 años respiran superficialmente desde el pecho, lo que debilita estos músculos estabilizadores y permite que la columna se desplome hacia adelante. La respiración profunda invierte este patrón, creando sostenibilidad desde adentro hacia afuera.
 
 
 ## Por qué la postura colapsa después de los 40
@@ -43,26 +43,26 @@ El cambio comienza inmediatamente, aunque algunos efectos son más evidentes des
 
 En los primeros días de practicar respiración profunda, notarás que automáticamente te sientas más erguido. No es esfuerzo consciente: es que tus músculos estabilizadores se activan naturalmente cuando respiras correctamente. Tu cabeza se alinea sobre tus hombros, tus hombros se relajan hacia atrás, y tu pecho se abre. Después de una o dos semanas, este cambio se hace permanente porque has entrenado tu cuerpo a mantener esta alineación.
 
-BellyOff integra la respiración profunda en su primera fase del programa: la Phase A breathing. Este enfoque te enseña exactamente cómo respirar desde el diafragma antes de añadir cualquier movimiento, creando una base sólida para cambios posturales reales.
+BellyOff integra la respiración profunda en su primera fase del programa: la Fase A de respiración. Este enfoque te enseña exactamente cómo respirar desde el diafragma antes de añadir cualquier movimiento, creando una base sólida para cambios posturales reales.
 
 
-## La Phase A breathing: tu fundación
+## La Fase A de respiración: tu base
 
-La respiración diafragmática es la base de cualquier mejora postura duradera.
+La respiración diafragmática es la base de cualquier mejora postural duradera.
 
-En BellyOff, dedicamos toda la Phase A a establecer este patrón respiratorio correcto. No se trata de técnicas complicadas ni retenciones de aliento. Es simplemente aprender a dejar que tu diafragma haga su trabajo natural. Practiarás:
+En BellyOff, dedicamos toda la Fase A a establecer este patrón respiratorio correcto. No se trata de técnicas complicadas ni retenciones de aliento. Es simplemente aprender a dejar que tu diafragma haga su trabajo natural. Practicarás:
 
 - Respiración nasal lenta y profunda
 - Expansión abdominal completa en cada inhalación
 - Exhalación controlada que activa tu núcleo
 - Ejercicios en diferentes posiciones para entrenar tu cuerpo
 
-Después de completar la Phase A, pasas a la Phase B posture, donde aplicas esta respiración a posiciones específicas que refuerzan aún más tu alineación.
+Después de completar la Fase A, pasas a la Fase B de postura, donde aplicas esta respiración a posiciones específicas que refuerzan aún más tu alineación.
 
 
-## Movimiento consciente en la Phase C
+## Movimiento consciente en la Fase C
 
-Una vez que has dominado la respiración y mejorado tu postura estática, la Phase C movement introduce ejercicios suaves que mantienen tu alineación mientras te mueves.
+Una vez que has dominado la respiración y mejorado tu postura estática, la Fase C de movimiento introduce ejercicios suaves que mantienen tu alineación mientras te mueves.
 
 Estos movimientos están diseñados específicamente para personas de 40 años en adelante. No son agresivos ni exigen flexibilidad extrema. Son funcionales: trabajan exactamente los músculos que sostienen tu postura durante tu vida diaria. Cuando combinas respiración profunda con movimiento consciente, crean un efecto multiplicador que transforma tu cuerpo.
 
@@ -97,7 +97,7 @@ Algunos cambios son inmediatos: en el primer día notarás que te sientas más e
 
 ### ¿La respiración profunda puede ayudarme a reducir la barriga?
 
-Sí, pero de manera indirecta pero real. La respiración diafragmática fortalece los músculos abdominales profundos, mejora tu postura, y puede reducir la inflamación asociada con la respiración superficial y el estrés. Combinada con movimiento regular, como en BellyOff, contribuye significativamente a la reducción de grasa abdominal.
+Sí, de manera indirecta pero real. La respiración diafragmática fortalece los músculos abdominales profundos, mejora tu postura, y puede reducir la inflamación asociada con la respiración superficial y el estrés. Combinada con movimiento regular, como en BellyOff, contribuye significativamente a la reducción de grasa abdominal.
 
 ### ¿Es segura la respiración profunda para personas con problemas de espalda?
 
@@ -111,4 +111,4 @@ No. Solo necesitas un lugar cómodo para sentarte o acostarte. BellyOff guía to
 
 La respiración profunda es la herramienta más subestimada para transformar tu postura y tu salud general. No requiere esfuerzo, equipo costoso, ni cambios drásticos en tu vida. Solo diez minutos diarios de respiración consciente cambiarán cómo te sientes, cómo te ves, y cómo funciona tu cuerpo.
 
-Descarga BellyOff hoy y comienza con la Phase A breathing. Tu postura, tu espalda y tu confianza te lo agradecerán.
+Descarga BellyOff hoy y comienza con la Fase A de respiración. Tu postura, tu espalda y tu confianza te lo agradecerán.

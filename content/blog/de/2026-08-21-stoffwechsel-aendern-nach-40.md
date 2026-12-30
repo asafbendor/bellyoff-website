@@ -50,7 +50,7 @@ Der größte Unterschied liegt in der Energieverwendung für tägliche Aktivitä
 
 Regelmäßiges Krafttraining ist die effektivste Methode, um Muskelmasse zu erhalten und aufzubauen. Schon zwei bis drei Einheiten pro Woche können den Muskelabbau stoppen und sogar umkehren.
 
-Mit BellyOff können Sie in nur 10 Minuten täglich gezieltes Training absolvieren. Die App nutzt die 3-Phase-Methode: Phase A Atemtechnik für die Kernstabilität, Phase B Körperhaltung zur Aktivierung der Bauchmuskulatur und Phase C Bewegung für effektive Muskelarbeit. Dieses strukturierte Vorgehen hilft, den Metabolismus gezielt zu stimulieren.
+Mit BellyOff können Sie in nur 10 Minuten täglich gezieltes Training absolvieren. Die App nutzt die 3-Phasen-Methode: Phase A Atemtechnik für die Kernstabilität, Phase B Körperhaltung zur Aktivierung der Bauchmuskulatur und Phase C Bewegung für effektive Muskelarbeit. Dieses strukturierte Vorgehen hilft, den Metabolismus gezielt zu stimulieren.
 
 ### Ausreichend Protein konsumieren
 
@@ -102,4 +102,4 @@ Mit konsistentem Training wie BellyOff 10 Minuten täglich können viele Mensche
 
 ---
 
-Wenn Sie bereit sind, Ihren Stoffwechsel aktiv zu unterstützen und gezielt Bauchfett zu reduzieren, laden Sie sich BellyOff kostenlos herunter und starten Sie mit der 10-Minuten-Trainingsroutine. Mit der 3-Phase-Methode, speziell für Erwachsene ab 40 entwickelt, werden Sie schnell Fortschritte sehen.
+Wenn Sie bereit sind, Ihren Stoffwechsel aktiv zu unterstützen und gezielt Bauchfett zu reduzieren, laden Sie sich BellyOff kostenlos herunter und starten Sie mit der 10-Minuten-Trainingsroutine. Mit der 3-Phasen-Methode, speziell für Erwachsene ab 40 entwickelt, werden Sie schnell Fortschritte sehen.

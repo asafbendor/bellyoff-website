@@ -22,7 +22,7 @@ A partir de los 40 años, los cambios en la composición muscular y ósea afecta
 
 ### Beneficios de trabajar la postura en el suelo
 
-Los ejercicios en el suelo ofrecen estabilidad y control que resulta especialmente valiosa después de los 40. Permiten activar músculos profundos sin la presión del peso corporal completo sobre las articulaciones. Esta estrategia reduce el riesgo de lesiones y permite trabajar con precisión. Además, los ejercicios en el suelo se alinean perfectamente con la Fase B de postura del método de 3 fases de BellyOff.
+Los ejercicios en el suelo ofrecen estabilidad y control que resultan especialmente valiosos después de los 40. Permiten activar músculos profundos sin la presión del peso corporal completo sobre las articulaciones. Esta estrategia reduce el riesgo de lesiones y permite trabajar con precisión. Además, los ejercicios en el suelo se alinean perfectamente con la Fase B de postura del método de 3 fases de BellyOff.
 
 ## Preparación: lo primero es la respiración
 
@@ -38,7 +38,7 @@ Elige una zona con buena iluminación y suficiente espacio para estirarte comple
 
 ### El gato-vaca modificado
 
-Este ejercicio suave prepara la columna vertebral para movimientos más complejos. Posiciónate en cuatro puntos: manos bajo los hombros, rodillas bajo las caderas. Al exhalar, redondea la espalda vertebra por vertebra, bajando la barbilla hacia el pecho, como un gato asustado. Al inhalar, recupera la posición neutral, manteniendo el core activado. Realiza 10 repeticiones lentas, sincronizando el movimiento con la respiración. Este movimiento es parte de la Fase B de postura, donde estableces la alineación correcta antes de progresiones más desafiantes.
+Este ejercicio suave prepara la columna vertebral para movimientos más complejos. Posiciónate en cuatro puntos: manos bajo los hombros, rodillas bajo las caderas. Al exhalar, redondea la espalda vértebra por vértebra, bajando la barbilla hacia el pecho, como un gato asustado. Al inhalar, recupera la posición neutral, manteniendo el core activado. Realiza 10 repeticiones lentas, sincronizando el movimiento con la respiración. Este movimiento es parte de la Fase B de postura, donde estableces la alineación correcta antes de progresiones más desafiantes.
 
 ### El puente abdominal
 

@@ -28,7 +28,7 @@ Anteriore Beckenkippung bedeutet, dass die Vorderseite des Beckens nach unten ki
 - Die Atmung wird flacher und weniger effektiv
 - Die Körperhaltung insgesamt wirkt gebeugt und schwächer
 
-Diese Haltungsfehler entstehen nicht über Nacht. Sie entwickeln sich über Jahre hinweg durch wiederholte Bewegungsmuster und mangelnde Körperbewusstsein.
+Diese Haltungsfehler entstehen nicht über Nacht. Sie entwickeln sich über Jahre hinweg durch wiederholte Bewegungsmuster und mangelndes Körperbewusstsein.
 
 ## Warum passiert das bei Menschen über 40?
 
@@ -66,12 +66,12 @@ Bevor Ihre Körperhaltung verändert werden kann, müssen Sie lernen, Ihren Bauc
 - Die Verbindung zwischen Atem und Bauchmuskulatur spüren
 - Die Körperwahrnehmung verbessern
 
-### Phase B: Posturkorrekturen
+### Phase B: Haltungskorrekturen
 
 Nachdem Sie ein Körperbewusstsein entwickelt haben, können Sie anfangen, Ihre Haltung zu korrigieren. Dies beinhaltet das Neutralisieren der Beckenkippung und das Aufrichten der Wirbelsäule.
 
 - Beckenneutralposition finden
-- Die Bauchmuskulatur anspannen, ohne zu atmen
+- Die Bauchmuskulatur anspannen, ohne die Luft anzuhalten
 - Tägliche Aufrichtungsübungen durchführen
 - Längeres Sitzen unterbrechen
 
@@ -89,7 +89,7 @@ Stellen Sie sich aufrecht hin. Legen Sie eine Hand auf Ihren unteren Bauch und e
 
 ### Planks und Bauchmuskeltraining
 
-Planks sind hervorragend, um die Bauchmuskulatur zu aktivieren und die Haltung zu stabilisieren. Beginnen Sie mit kürzeren Serien und arbeiten Sie sich hochkomplexere Variationen.
+Planks sind hervorragend, um die Bauchmuskulatur zu aktivieren und die Haltung zu stabilisieren. Beginnen Sie mit kürzeren Serien und arbeiten Sie sich zu komplexeren Variationen hoch.
 
 ### Hüftflexor-Dehnung
 

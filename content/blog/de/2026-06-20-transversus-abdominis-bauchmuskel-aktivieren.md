@@ -45,14 +45,14 @@ BellyOff unterscheidet sich, weil das Programm gezielt alle Schichten der Bauchm
 
 Alles beginnt mit bewusster Atmung. In dieser Phase lernen Sie, den Transversus abdominis durch die richtige Atemtechnik zu wecken:
 
-- Setzen oder stehen Sie aufrecht
+- Sitzen oder stehen Sie aufrecht
 - Atmen Sie normal durch die Nase ein
 - Atmen Sie langsam durch den Mund aus
 - Während des Ausatmens ziehen Sie den Bauchnabel sanft zur Wirbelsäule (nicht mit Kraft, sondern mit Kontrolle)
 - Halten Sie diese Spannung für 3-5 Sekunden
 - Entspannen Sie langsam
 
-Diese Übung täglich 5-10 Minuten durchgeführt, aktiviert den tiefen Muskel und bereitet ihn für intensiveres Training vor. Viele Teilnehmende merken bereits nach wenigen Tagen, dass ihr Bauch straffer wirkt.
+Diese Übung, täglich 5-10 Minuten durchgeführt, aktiviert den tiefen Muskel und bereitet ihn für intensiveres Training vor. Viele Teilnehmende merken bereits nach wenigen Tagen, dass ihr Bauch straffer wirkt.
 
 ### Phase B: Haltungsoptimierung
 
@@ -82,8 +82,8 @@ Diese Phase ist nicht laut oder explosiv - sie ist kontrolliert und fokussiert. 
 
 Sie müssen nicht ins Fitnessstudio gehen. Hier sind einfache Dinge, die Sie täglich tun können:
 
-- Spannen Sie beim Zahnputzen Ihren Bauch an und halten Sie die Spannung
-- Gehen Sie bewusst: Achten Sie auf Ihre Haltung und halten Sie den Bauchnabel zur Wirbelsäule
+- Spannen Sie beim Zähneputzen Ihren Bauch an und halten Sie die Spannung
+- Gehen Sie bewusst: Achten Sie auf Ihre Haltung und halten Sie den Bauchnabel zur Wirbelsäule gezogen
 - Atmen Sie während alltäglicher Aktivitäten bewusst
 - Trinken Sie ausreichend Wasser (mindestens 2 Liter täglich)
 - Schlafen Sie 7-8 Stunden pro Nacht
@@ -112,7 +112,7 @@ Die Atmung ist nicht optional - sie ist zentral. Ohne richtige Atmung können Si
 
 ### Was ist der Unterschied zwischen Transversus abdominis und den anderen Bauchmuskeln?
 
-Der Transversus abdominis ist der tiefste Bauchmuskel und liegt unter dem Rectus abdominis (dem sichtbaren Sixpack-Muskel) und den externen Schrägen. Er verläuft horizontal und stabilisiert Ihren Kern. Die anderen Muskeln sind oberflächlicher und sichtbar, aber ohne einen starken Transversus abdominis wird Ihr Bauch nicht wirklich flach aussehen.
+Der Transversus abdominis ist der tiefste Bauchmuskel und liegt unter dem Rectus abdominis (dem sichtbaren Sixpack-Muskel) und den äußeren schrägen Bauchmuskeln. Er verläuft horizontal und stabilisiert Ihren Kern. Die anderen Muskeln sind oberflächlicher und sichtbar, aber ohne einen starken Transversus abdominis wird Ihr Bauch nicht wirklich flach aussehen.
 
 ### Wie lange dauert es, bis ich Ergebnisse sehe?
 
@@ -134,4 +134,4 @@ Der Transversus abdominis ist der Schlüssel zu einem flacheren, strafferen Bauc
 
 BellyOff wurde speziell für Erwachsene über 40 entwickelt und nutzt die 3-Phasen-Methode, um genau diese Ergebnisse zu liefern. Mit nur 10 Minuten täglich können Sie Ihren Bauch transformieren.
 
-Laden Sie BellyOff noch heute kostenlos herunter und beginnen Sie mit Phase A. Ihre zukünftige Selbst wird es Ihnen danken.
+Laden Sie BellyOff noch heute kostenlos herunter und beginnen Sie mit Phase A. Ihr zukünftiges Selbst wird es Ihnen danken.

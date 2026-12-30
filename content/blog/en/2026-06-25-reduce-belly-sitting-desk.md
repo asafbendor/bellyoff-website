@@ -79,7 +79,7 @@ These micro-workouts accumulate throughout the day, strengthening the muscles th
 
 ### The Daily Workout Advantage
 
-For maximum results, pair your desk habits with BellyOff's structured 10-minute daily workouts. These sessions focus specifically on core strengthening and belly reduction for adults over 40. Fifteen minutes of daily dedicated exercise, combined with desk-based Phase A, B, and C practices, creates powerful synergistic results.
+For maximum results, pair your desk habits with BellyOff's structured 10-minute daily workouts. These sessions focus specifically on core strengthening and belly reduction for adults over 40. Ten minutes of daily dedicated exercise, combined with desk-based Phase A, B, and C practices, creates powerful synergistic results.
 
 ## Practical Tips for Success
 

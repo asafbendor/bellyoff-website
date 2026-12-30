@@ -1,22 +1,22 @@
 ---
-title: "¿Cómo reduce el cortisol la grasa abdominal después de los 40?"
+title: "¿Cómo bajar el cortisol reduce la grasa abdominal después de los 40?"
 date: "2026-07-30"
 lang: "es"
 category: "metabolism"
-excerpt: "El cortisol elevado tras los 40 años favorece el almacenamiento de grasa en el abdomen. Controlar el estrés mediante ejercicio y técnicas de respiración ayuda a normalizar este hormona y reducir la barriga."
+excerpt: "El cortisol elevado tras los 40 años favorece el almacenamiento de grasa en el abdomen. Controlar el estrés mediante ejercicio y técnicas de respiración ayuda a normalizar esta hormona y reducir la barriga."
 slug: "cortisol-grasa-abdominal-despues-40"
 image: "/blog/cortisol-belly-fat-after-40-2.jpg"
 image_alt: "cortisol y grasa abdominal: un hombre de mediana edad sentado en el borde de la cama al amanecer con una taza de té, tranquilo, luz suave de la ventana"
 image_caption: "El cortisol y la grasa abdominal van juntos cuando la hormona del estrés se mantiene alta todo el día."
 ---
 
-## ¿Cómo reduce el cortisol la grasa abdominal después de los 40?
+## ¿Cómo bajar el cortisol reduce la grasa abdominal después de los 40?
 
-A partir de los 40 años, el cortisol elevado es uno de los principales culpables del aumento de grasa abdominal. Este hormona del estrés, cuando se mantiene alta de forma crónica, instruye al cuerpo a almacenar más grasa visceral alrededor del vientre. La buena noticia es que mediante ejercicio regular, técnicas de respiración y manejo del estrés, puedes normalizar tus niveles de cortisol y reducir gradualmente esa grasa rebelde. Estudios demuestran que actividades como el ejercicio moderado de 10 minutos diarios, combinado con respiración profunda y movimientos posturales enfocados, pueden disminuir significativamente los niveles de cortisol en semanas. Al controlar este hormona, tu cuerpo deja de acumular grasa en el abdomen y comienza a utilizar esas reservas como energía.
+A partir de los 40 años, el cortisol elevado es uno de los principales culpables del aumento de grasa abdominal. Esta hormona del estrés, cuando se mantiene alta de forma crónica, instruye al cuerpo a almacenar más grasa visceral alrededor del vientre. La buena noticia es que mediante ejercicio regular, técnicas de respiración y manejo del estrés, puedes normalizar tus niveles de cortisol y reducir gradualmente esa grasa rebelde. Estudios demuestran que actividades como el ejercicio moderado de 10 minutos diarios, combinado con respiración profunda y movimientos posturales enfocados, pueden disminuir significativamente los niveles de cortisol en semanas. Al controlar esta hormona, tu cuerpo deja de acumular grasa en el abdomen y comienza a utilizar esas reservas como energía.
 
 ## ¿Qué es el cortisol y por qué aumenta después de los 40?
 
-El cortisol es el hormona natural del estrés producido por las glándulas suprarrenales. En pequeñas cantidades, nos ayuda a responder a situaciones difíciles. Sin embargo, en la vida moderna con estrés constante, muchas personas mantienen niveles elevados todo el día.
+El cortisol es la hormona natural del estrés producida por las glándulas suprarrenales. En pequeñas cantidades, nos ayuda a responder a situaciones difíciles. Sin embargo, en la vida moderna con estrés constante, muchas personas mantienen niveles elevados todo el día.
 
 Después de los 40, varios factores contribuyen a un aumento en cortisol:
 
@@ -97,7 +97,7 @@ Con la práctica consistente de estos movimientos, verás cambios en 4-6 semanas
 
 Además del ejercicio, otros factores reducen cortisol naturalmente:
 
-- Dormir 7-9 horas nocturnos regulares
+- Dormir 7-9 horas nocturnas regulares
 - Reducir cafeína después de las 2 p.m.
 - Practicar meditación o mindfulness 5 minutos diarios
 - Mantener relaciones sociales significativas

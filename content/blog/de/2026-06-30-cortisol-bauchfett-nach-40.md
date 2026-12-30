@@ -44,7 +44,7 @@ Erhöhtes Cortisol führt zu Heißhunger auf zucker- und fetthaltige Lebensmitte
 - Zu wenig Bewegung oder intensives Training ohne Erholung
 - Unausgewogene Ernährung, besonders zu viele verarbeitete Lebensmittel
 - Zu viel Koffein oder Alkohol
-- Hormonelle Umbruch (Wechseljahre und ähnliche Phasen)
+- Hormoneller Umbruch (Wechseljahre und ähnliche Phasen)
 - Langfristige Entzündungen im Körper
 
 
@@ -52,7 +52,7 @@ Erhöhtes Cortisol führt zu Heißhunger auf zucker- und fetthaltige Lebensmitte
 
 ### Phase A: Atemtechniken und innere Ruhe
 
-Die erste Phase des BellyOff-Ansatzes konzentriert sich auf Atemtechniken. Tiefes, bewusstes Atmen senkt das Nervensystem ab und signalisiert dem Körper Entspannung. Dies reduziert sofort die Cortisolproduktion. Schon zehn Minuten täglich mit fokussierter Atmung können einen messbaren Unterschied machen. Diese Technik ist besonders wirksam, weil Sie sie überall einsetzen können: am Morgen, vor Meetings oder in stressigen Momenten.
+Die erste Phase des BellyOff-Ansatzes konzentriert sich auf Atemtechniken. Tiefes, bewusstes Atmen beruhigt das Nervensystem und signalisiert dem Körper Entspannung. Dies reduziert sofort die Cortisolproduktion. Schon zehn Minuten täglich mit fokussierter Atmung können einen messbaren Unterschied machen. Diese Technik ist besonders wirksam, weil Sie sie überall einsetzen können: am Morgen, vor Meetings oder in stressigen Momenten.
 
 ### Phase B: Körperhaltung und Selbstvertrauen
 
@@ -60,14 +60,14 @@ Eine aufrechte, offene Körperhaltung reduziert nachweislich Cortisol. Wenn Sie 
 
 ### Phase C: Gezieltes Bewegungstraining
 
-Moderate Bewegung ist optimal zur Cortisolregulation. Intensives Übertraining kann Cortisol dagegen erhöhen. Die dritte Phase des BellyOff-Programms ist speziell für Menschen über 40 designed: kurze, effektive Bewegungssequenzen ohne Überbelastung. Diese fördern die Fettverbrennung, besonders in der Bauchregion, ohne zusätzlichen Stress für den Körper zu erzeugen.
+Moderate Bewegung ist optimal zur Cortisolregulation. Intensives Übertraining kann Cortisol dagegen erhöhen. Die dritte Phase des BellyOff-Programms ist speziell für Menschen über 40 konzipiert: kurze, effektive Bewegungssequenzen ohne Überbelastung. Diese fördern die Fettverbrennung, besonders in der Bauchregion, ohne zusätzlichen Stress für den Körper zu erzeugen.
 
 
 ## Zusätzliche Strategien zur Cortisolsenkung
 
 ### Schlaf und Ruhe priorisieren
 
-Schlaf ist das mächtigste Werkzeug zur Cortisolregulation. Sieben bis neun Stunden qualitativ hochwertiger Schlaf pro Nacht sind nicht optional - sie sind essentiell. Ein regelmässiger Schlaf-Wach-Rhythmus hilft dem Körper, natürliche Cortisolmuster beizubehalten.
+Schlaf ist das mächtigste Werkzeug zur Cortisolregulation. Sieben bis neun Stunden qualitativ hochwertiger Schlaf pro Nacht sind nicht optional - sie sind essentiell. Ein regelmäßiger Schlaf-Wach-Rhythmus hilft dem Körper, natürliche Cortisolmuster beizubehalten.
 
 ### Ernährung optimieren
 
@@ -75,11 +75,11 @@ Vermeiden Sie zuckerhaltige und stark verarbeitete Lebensmittel, die Blutzuckers
 
 ### Soziale Verbindungen stärken
 
-Positive soziale Interaktionen senken Cortisol nachweislich. Zeit mit Menschen zu verbringen, die Ihnen guttun, ist kein Luxus, sondern eine wichtige Gesundheitsmassnahme.
+Positive soziale Interaktionen senken Cortisol nachweislich. Zeit mit Menschen zu verbringen, die Ihnen guttun, ist kein Luxus, sondern eine wichtige Gesundheitsmaßnahme.
 
 ### Natürliche Entspannungspraktiken
 
-Meditation, leichte Dehnübungen, Spaziergänge in der Natur oder andere Aktivitäten, die Ihnen Freude bereiten, sind wirksame Cortisolsenker. Suchen Sie sich etwas, das Sie regelmässig praktizieren können.
+Meditation, leichte Dehnübungen, Spaziergänge in der Natur oder andere Aktivitäten, die Ihnen Freude bereiten, sind wirksame Cortisolsenker. Suchen Sie sich etwas, das Sie regelmäßig praktizieren können.
 
 
 ## Warum BellyOff speziell für diese Herausforderung entwickelt wurde
@@ -95,7 +95,7 @@ Cortisol sollte morgens höher sein und abends sinken. Ein normaler Morgenwert l
 
 ### Kann ich Bauchfett nur durch Stressabbau verlieren?
 
-Stressabbau ist notwendig, aber nicht ausreichend. Sie brauchen auch regelmässige Bewegung, eine ausgewogene Ernährung und ausreichend Schlaf. BellyOff kombiniert diese Faktoren in einem ganzheitlichen Ansatz, der speziell auf Bauchfettreduktion ausgerichtet ist.
+Stressabbau ist notwendig, aber nicht ausreichend. Sie brauchen auch regelmäßige Bewegung, eine ausgewogene Ernährung und ausreichend Schlaf. BellyOff kombiniert diese Faktoren in einem ganzheitlichen Ansatz, der speziell auf Bauchfettreduktion ausgerichtet ist.
 
 ### Wie lange dauert es, bis ich Ergebnisse sehe?
 
@@ -103,7 +103,7 @@ Die meisten Menschen bemerken innerhalb von zwei bis drei Wochen Unterschiede in
 
 ### Ist BellyOff für absolute Anfänger geeignet?
 
-Ja, absolut. Das Programm wurde speziell für Menschen über 40 ohne Trainungserfahrung entwickelt. Alle Bewegungen können angepasst werden, und Sie beginnen in Ihrem eigenen Tempo. Die 10-Minuten-Format ist bewusst kurz gewählt, um Überforderung zu vermeiden.
+Ja, absolut. Das Programm wurde speziell für Menschen über 40 ohne Trainingserfahrung entwickelt. Alle Bewegungen können angepasst werden, und Sie beginnen in Ihrem eigenen Tempo. Das 10-Minuten-Format ist bewusst kurz gewählt, um Überforderung zu vermeiden.
 
 
 ## Fazit: Ihr neuer Start mit kortisolbewusstem Training

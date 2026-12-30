@@ -32,7 +32,7 @@ Las mujeres en transición menopáusica también pueden experimentar cambios en 
 
 ### El mecanismo biomecánico
 
-Cuando la pelvis se inclina hacia adelante, el espacio abdominal se reorganiza. Los órganos internos, que normalmente están contenidos por una postura neutral, se desplazan hacia el frente del abdomen. Es como si alguien empujara suavemente los órganos hacia adelante: el vientre se sobresale aunque no haya exceso de grasa.
+Cuando la pelvis se inclina hacia adelante, el espacio abdominal se reorganiza. Los órganos internos, que normalmente están contenidos por una postura neutral, se desplazan hacia el frente del abdomen. Es como si alguien empujara suavemente los órganos hacia adelante: el vientre sobresale aunque no haya exceso de grasa.
 
 Además, los músculos abdominales se estiran y se vuelven menos efectivos cuando están en esta posición alargada. Pierden la capacidad de contener y mantener los órganos en su lugar. El rectus abdominis (los músculos del "six-pack") no puede contraerse completamente porque la geometría del cuerpo ha cambiado.
 

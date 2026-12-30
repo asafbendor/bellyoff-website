@@ -52,7 +52,7 @@ Dormez 7 à 8 heures par nuit et pratiquez des techniques de relaxation comme la
 
 ## Adapter votre pratique au fil du temps
 
-Votre corps s'adapte et progresse. C'est un phénomène naturel appelé adaptation. Tous les 4 à 6 semaines, évaluez vos résultats et ajustez votre routine si nécessaire. Les mesures de tour de taille, les photos avant-après ou simplement comment vous vous sentez peuvent guider ces ajustements.
+Votre corps s'adapte et progresse. C'est un phénomène naturel appelé adaptation. Toutes les 4 à 6 semaines, évaluez vos résultats et ajustez votre routine si nécessaire. Les mesures de tour de taille, les photos avant-après ou simplement comment vous vous sentez peuvent guider ces ajustements.
 
 Augmentez graduellement la difficulté ou modifiez votre approche nutritionnelle si vous remarquez une stagnation. La variété dans l'entraînement et la nutrition prévient l'ennui et optimise les résultats à long terme.
 

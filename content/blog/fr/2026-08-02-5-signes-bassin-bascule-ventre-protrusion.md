@@ -1,5 +1,5 @@
 ---
-title: "Comment savoir si votre bassin basculé provoque votre ventre qui s'arrondit ?"
+title: "Comment savoir si votre bassin basculé provoque l'arrondissement de votre ventre ?"
 date: "2026-08-02"
 lang: "fr"
 category: "posture"
@@ -10,7 +10,7 @@ image_alt: "bascule du bassin symptômes: une femme de profil près d'une fenêt
 image_caption: "Les symptômes de la bascule du bassin se voient dans le miroir avant de se sentir comme une douleur."
 ---
 
-## Comment savoir si votre bassin basculé provoque votre ventre qui s'arrondit ?
+## Comment savoir si votre bassin basculé provoque l'arrondissement de votre ventre ?
 
 Un bassin basculé vers l'avant, appelé antéversion pelvienne, peut être la raison principale de votre silhouette arrondie. Après 40 ans, les changements posturaux deviennent plus courants en raison de la perte de flexibilité et de la sédentarité. Ce basculement exagère naturellement l'apparence du ventre en poussant les organes vers l'avant. Même avec une alimentation saine et de l'exercice régulier, un bassin mal aligné sabote vos efforts. Heureusement, en reconnaissant les signes avant-coureurs et en corrigeant votre posture, vous pouvez retrouver une silhouette plus tonique et équilibrée.
 
@@ -22,7 +22,7 @@ Un bassin bien aligné maintient vos organes à l'intérieur, crée une meilleur
 
 ## Signe 1 : Votre dos s'arque excessivement en bas du dos
 
-Un des signes les plus évidents d'un bassin basculé est une courbe excessive dans le bas du dos, appelée lordose. Vous remarquerez peut-être que votre colonne lombaire crée une "creux" très prononcé.
+Un des signes les plus évidents d'un bassin basculé est une courbe excessive dans le bas du dos, appelée lordose. Vous remarquerez peut-être que votre colonne lombaire crée un "creux" très prononcé.
 
 Pour vérifier cela, allongez-vous sur le dos et glissez votre main sous le bas de votre dos. Si vous pouvez passer toute votre paume facilement sous cette courbe, c'est un indicateur que votre bassin est trop basculé. Ce manque d'alignement force vos abdominaux à rester relâchés, ce qui crée l'illusion d'un ventre plus proéminent.
 
@@ -48,7 +48,7 @@ Cet excès apparent de ventre n'est pas toujours dû à la graisse : c'est souve
 
 Un bassin mal aligné rend presque impossible d'activer correctement vos abdominaux profonds. Essayez ceci : allongez-vous, rentrez votre ventre, et maintenez la contraction. Si c'est difficile ou impossible, votre bassin basculé empêche ces muscles de fonctionner.
 
-Les abdominaux ne peuvent se contracter efficacement que si le bassin est neutre. C'est pourquoi la Phase A respiration de BellyOff commence par enseigner comment activer ces muscles à partir d'une position correcte. Une fois le bassin réaligne, ces muscles deviennent plus forts et plus visibles.
+Les abdominaux ne peuvent se contracter efficacement que si le bassin est neutre. C'est pourquoi la Phase A respiration de BellyOff commence par enseigner comment activer ces muscles à partir d'une position correcte. Une fois le bassin réaligné, ces muscles deviennent plus forts et plus visibles.
 
 ## Comment corriger un basculement pelvien
 
@@ -70,9 +70,9 @@ La correction posturale est un processus progressif. Beaucoup de personnes remar
 
 ### Est-ce que corriger mon bassin réduira vraiment mon ventre ?
 
-Oui, souvent considérablement. Un bassin réaligne peut réduire l'apparence de votre ventre de 2 à 5 centimètres selon votre cas. Cela ne vient pas de perdre de la graisse, mais de replacer les organes à l'intérieur et de resserrer les muscles abdominaux. C'est un changement posologique rapide et visible.
+Oui, souvent considérablement. Un bassin réaligné peut réduire l'apparence de votre ventre de 2 à 5 centimètres selon votre cas. Cela ne vient pas de perdre de la graisse, mais de replacer les organes à l'intérieur et de resserrer les muscles abdominaux. C'est un changement postural rapide et visible.
 
-### Puis-je corriger mon bassin moi-meme ou ai-je besoin d'un professionnel ?
+### Puis-je corriger mon bassin moi-même ou ai-je besoin d'un professionnel ?
 
 Vous pouvez commencer seul-e avec des exercices ciblés. Cependant, un professionnel (kinésithérapeute, coach en posture) peut identifier votre problème spécifique plus rapidement. BellyOff offre un guide structuré qui vous aide à corriger votre bassin à votre rythme, chez vous, en seulement 10 minutes par jour.
 

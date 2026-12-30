@@ -69,7 +69,7 @@ Lie on your back with knees bent, feet flat on the floor. Inhale, then exhale wh
 
 This foundational exercise teaches your brain and TVA to communicate. It's safe, requires no equipment, and works in any location.
 
-### The Seated Marching
+### Seated Marching
 
 Sit upright in a firm chair. Engage your core using the breathing technique from Phase A. Slowly lift one knee 2-3 inches, then lower. Alternate legs for 30 seconds. Rest, then repeat 3 times.
 
@@ -110,7 +110,7 @@ Most people notice improved posture and less belly protrusion within 2-3 weeks o
 
 ### Can I activate my TVA while sitting at a desk all day?
 
-Yes. Once you learn the breathing technique, you can practice it discreetly throughout your workday. Set hourly reminders to perform 5-10 intentional breaths. Even desk-based posture correction activates your TVA, so sitting upright with engaged core matters as much as formal exercise.
+Yes. Once you learn the breathing technique, you can practice it discreetly throughout your workday. Set hourly reminders to perform 5-10 intentional breaths. Even desk-based posture correction activates your TVA, so sitting upright with an engaged core matters as much as formal exercise.
 
 ### Is TVA activation safe if I have lower back pain?
 

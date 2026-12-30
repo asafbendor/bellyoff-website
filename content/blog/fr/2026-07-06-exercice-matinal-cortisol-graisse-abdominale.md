@@ -48,23 +48,23 @@ Vous constaterez une amélioration de votre humeur dès la première semaine, ce
 
 ### La structure idéale pour débuter
 
-BellyOff propose une approche progressive en 10 minutes qui s'adapte parfaitement à une routine matinale. Le programme repose sur la méthode 3-phases : Phase A breathing pour activer le système parasympathique et stabiliser le cortisol, Phase B posture pour renforcer la sangle abdominale, et Phase C movement pour brûler les calories et tonifier.
+BellyOff propose une approche progressive en 10 minutes qui s'adapte parfaitement à une routine matinale. Le programme repose sur la méthode en 3 phases : Phase A respiration pour activer le système parasympathique et stabiliser le cortisol, Phase B posture pour renforcer la sangle abdominale, et Phase C mouvement pour brûler les calories et tonifier.
 
-Cette structure scientifique garantit que chaque minute compte. Les exercices sont conçus pour les adultes 40 ans et plus, tenant compte des capacités articulaires et musculaires de cette tranche d'âge.
+Cette structure scientifique garantit que chaque minute compte. Les exercices sont conçus pour les adultes de 40 ans et plus, tenant compte des capacités articulaires et musculaires de cette tranche d'âge.
 
 ### Intégrer l'exercice matinal dans votre routine
 
 Commencez par une séance BellyOff dès votre réveil, avant le petit-déjeuner si possible. Dix minutes seulement suffisent pour déclencher tous les bénéfices hormonaux mentionnés ci-dessus. L'avantage : c'est fait avant que le stress quotidien ne s'accumule.
 
-Installez un rappel sur votre téléphone pour les trois premiers jours, puis cela devient une habitude naturelle. Nombreux utilisateurs de BellyOff rapportent qu'ils ne commencent pas leur journée sans leur séance.
+Installez un rappel sur votre téléphone pour les trois premiers jours, puis cela devient une habitude naturelle. De nombreux utilisateurs de BellyOff rapportent qu'ils ne commencent pas leur journée sans leur séance.
 
 ## Conseils pratiques pour réussir
 
 ### Préparation et environnement
 
-Préparez le jour précédent : tenue de sport près du lit, espace dégagé, bouteille d'eau remplie. Un environnement prêt réduit les frictions et rend le démarrage plus facile.
+Préparez tout la veille : tenue de sport près du lit, espace dégagé, bouteille d'eau remplie. Un environnement prêt réduit les frictions et rend le démarrage plus facile.
 
-Pas besoin de salle de gym. Une pièce tranquille, un tapis et votre téléphone suffisent. L'obscurité matinale ne doit pas être un obstacle : certains préfèrent exercer avant le lever du soleil, autres juste après.
+Pas besoin de salle de gym. Une pièce tranquille, un tapis et votre téléphone suffisent. L'obscurité matinale ne doit pas être un obstacle : certains préfèrent s'exercer avant le lever du soleil, d'autres juste après.
 
 ### Hydratation et nutrition
 
@@ -90,14 +90,14 @@ La régulation du cortisol débute après deux semaines de routine matinale rég
 
 ### Puis-je faire BellyOff même si je n'ai pas fait de sport depuis longtemps ?
 
-Absolument. BellyOff est spécialement conçu pour les adultes 40 ans et plus, même sans expérience sportive. La progression est graduelle et chaque séance adapte l'intensité à votre niveau.
+Absolument. BellyOff est spécialement conçu pour les adultes de 40 ans et plus, même sans expérience sportive. La progression est graduelle et chaque séance adapte l'intensité à votre niveau.
 
 ### L'exercice matinal convient-il à tous les horaires de travail ?
 
-Si vous travaillez très tôt, une séance 15 minutes avant de partir suffit. Si vous êtes couche-tard, même 10 minutes entre 8 et 10 heures offrent des bénéfices significatifs. La flexibilité est possible tant qu'il y a cohérence.
+Si vous travaillez très tôt, une séance 15 minutes avant de partir suffit. Si vous êtes couche-tard, même 10 minutes entre 8 et 10 heures offrent des bénéfices significatifs. La flexibilité est possible tant qu'il y a régularité.
 
 ## Conclusion
 
 L'exercice matinal est l'outil le plus puissant pour réguler le cortisol et transformer votre silhouette après 40 ans. En synchronisant votre activité avec votre rythme circadien naturel, vous créez les conditions optimales pour réduire la graisse abdominale et vous sentir mieux.
 
-Vous n'avez pas besoin d'une heure de gym ni d'équipements coûteux. Dix minutes chaque matin, avec une approche structurée comme celle de BellyOff, changent tout. Téléchargez l'application BellyOff gratuitement et découvrez comment trois phases simples, Phase A breathing, Phase B posture et Phase C movement, transforment votre corps et votre énergie. Votre cortisol vous remerciera.
+Vous n'avez pas besoin d'une heure de gym ni d'équipements coûteux. Dix minutes chaque matin, avec une approche structurée comme celle de BellyOff, changent tout. Téléchargez l'application BellyOff gratuitement et découvrez comment trois phases simples, Phase A respiration, Phase B posture et Phase C mouvement, transforment votre corps et votre énergie. Votre cortisol vous remerciera.

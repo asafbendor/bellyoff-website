@@ -12,7 +12,7 @@ image_caption: "Los ejercicios en el suelo permiten que el cuerpo aprenda postur
 
 ## ¿Cuáles son los mejores ejercicios de postura en el piso seguros para mayores de 40?
 
-Los ejercicios de postura en el piso ofrecen una forma segura y accesible para mejorar la alineación corporal después de los 40 años. Estos movimientos protegen las articulaciones al eliminar el impacto del suelo, permiten control total del movimiento y fortalecen los músculos profundos del core que sostienen la columna vertebral. La práctica regular reduce dolor de espalda, mejora la respiración y favorece una postura más erguida en la vida cotidiana. Los ejercicios basados en piso también integran bien con el enfoque de fases de BellyOff: comenzando con conciencia respiratoria (Fase A), avanzando hacia control postural (Fase B) y finalizando con movimientos funcionales (Fase C).
+Los ejercicios de postura en el piso ofrecen una forma segura y accesible para mejorar la alineación corporal después de los 40 años. Estos movimientos protegen las articulaciones al eliminar el impacto del suelo, permiten control total del movimiento y fortalecen los músculos profundos del core que sostienen la columna vertebral. La práctica regular reduce dolor de espalda, mejora la respiración y favorece una postura más erguida en la vida cotidiana. Los ejercicios basados en piso también se integran bien con el enfoque de fases de BellyOff: comenzando con conciencia respiratoria (Fase A), avanzando hacia control postural (Fase B) y finalizando con movimientos funcionales (Fase C).
 
 ## Por qué la postura importa después de los 40
 
@@ -36,7 +36,7 @@ Los ejercicios en el piso son ideales para personas mayores de 40 porque:
 
 ### El puente glúteo modificado
 
-El puente glúteo es excelente para activar los glúteos y el core inferior, músculos esenciales para una postura erguida. Acostúmbrate boca arriba con las rodillas dobladas y los pies apoyados en el piso, separados al ancho de las caderas. Levanta las caderas lentamente mientras contraes los glúteos, mantén la posición durante 2-3 segundos y baja controladamente. Realiza 12-15 repeticiones con descanso entre series. Este ejercicio también complementa la Fase C de movimiento en BellyOff, donde integras fuerza con coordinación.
+El puente glúteo es excelente para activar los glúteos y el core inferior, músculos esenciales para una postura erguida. Acuéstate boca arriba con las rodillas dobladas y los pies apoyados en el piso, separados al ancho de las caderas. Levanta las caderas lentamente mientras contraes los glúteos, mantén la posición durante 2-3 segundos y baja controladamente. Realiza 12-15 repeticiones con descanso entre series. Este ejercicio también complementa la Fase C de movimiento en BellyOff, donde integras fuerza con coordinación.
 
 ### Superman modificado (o cobra baja)
 
@@ -48,7 +48,7 @@ Este movimiento dinámico mejora la movilidad espinal y enseña la alineación n
 
 ### Plancha baja con apoyo
 
-La plancha fortalece todo el core, pero requiere modificaciones seguras después de los 40. En lugar de una plancha completa, apóyate en los antebrazos y rodillas. Mantén una línea recta desde las rodillas hasta la cabeza. Respira profundamente durante 20-30 segundos. Descansa y repite. Esta posición es más segura que la plancha tradicional y igualmente efectiva para la estabilidad postural.
+La plancha fortalece todo el core, pero requiere modificaciones seguras después de los 40. En lugar de una plancha completa, apóyate en los antebrazos y rodillas. Mantén una línea recta desde las rodillas hasta la cabeza. Respira profundamente durante 20-30 segundos. Descansa y repite. Esta posición es más segura que la plancha tradicional e igualmente efectiva para la estabilidad postural.
 
 ## Secuencia segura paso a paso
 
@@ -58,7 +58,7 @@ Antes de cualquier ejercicio en el piso, dedica 2-3 minutos a movimientos suaves
 
 ### Orden recomendado de ejercicios
 
-Comienza siempre con movimientos más suaves, como el gato-vaca, que preparan el cuerpo. Continúa con ejercicios de fortalecimiento como el puente glúteo y el superman modificado. Finaliza con la plancha baja, que requiere mayor esfuerzo. Esta progresión refleja las tres fases de BellyOff: respiración y mobilidad, postura y estabilidad, movimiento integrado.
+Comienza siempre con movimientos más suaves, como el gato-vaca, que preparan el cuerpo. Continúa con ejercicios de fortalecimiento como el puente glúteo y el superman modificado. Finaliza con la plancha baja, que requiere mayor esfuerzo. Esta progresión refleja las tres fases de BellyOff: respiración y movilidad, postura y estabilidad, movimiento integrado.
 
 ### Duración y frecuencia
 
@@ -70,15 +70,15 @@ Una sesión de 10 minutos diarios es suficiente para ver resultados en 4-6 seman
 
 Existe diferencia entre molestia muscular natural y dolor articular peligroso. Los músculos deberían sentir trabajo o ligera fatiga, pero las articulaciones no deberían doler. Si experimentas dolor agudo, detén el ejercicio inmediatamente.
 
-### Aseguración adecuada
+### Amortiguación adecuada
 
-Usa una colchoneta o toalla gruesa para proteger la espalda y las rodillas del piso duro. Un colchón yoga estándar es ideal. El apoyo adecuado reduce la tensión en articulaciones sensibles.
+Usa una colchoneta o toalla gruesa para proteger la espalda y las rodillas del piso duro. Un colchón de yoga estándar es ideal. El apoyo adecuado reduce la tensión en articulaciones sensibles.
 
 ### Respiración constante
 
 Nunca contengas la respiración durante ejercicios. Respira lentamente y profundamente, exhalando durante el esfuerzo. La respiración consciente es la base de la Fase A que integra BellyOff en su programa.
 
-### Progresan gradualmente
+### Progresa gradualmente
 
 Aumenta la dificultad semana a semana. Comienza con menos repeticiones y agrega más conforme ganas fuerza. Avanzar demasiado rápido causa lesiones y desánimo.
 
@@ -96,7 +96,7 @@ Complementa estos ejercicios con caminatas diarias, estiramiento y actividades d
 
 ### ¿Es normal sentir dolor al comenzar estos ejercicios?
 
-Cierta molestia muscular es normal cuando comienza un nuevo programa de ejercicio. Sin embargo, dolor articular agudo no lo es. Si sientes dolor persistente, consulta a un profesional de salud antes de continuar. La diferencia entre molestia productiva y lesión es importante a esta edad.
+Cierta molestia muscular es normal cuando comienzas un nuevo programa de ejercicio. Sin embargo, dolor articular agudo no lo es. Si sientes dolor persistente, consulta a un profesional de salud antes de continuar. La diferencia entre molestia productiva y lesión es importante a esta edad.
 
 ### ¿Cuánto tiempo tardaré en notar cambios en mi postura?
 

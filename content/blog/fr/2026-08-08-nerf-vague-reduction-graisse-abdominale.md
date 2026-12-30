@@ -45,7 +45,7 @@ Les exercices recommandés incluent la respiration abdominale et la respiration 
 
 ### Phase B : la posture et l'alignement du corps
 
-Une bonne posture améliore la fonction du nerf vague. Quand on se tient droit, les organes digestifs ont plus d'espace, et le nerf vague peut transmettre ses signaux sans entrave. La posture affaissée, au contraire, comprime les organes et affaiblit la tonalité vagale.
+Une bonne posture améliore la fonction du nerf vague. Quand on se tient droit, les organes digestifs ont plus d'espace, et le nerf vague peut transmettre ses signaux sans entrave. La posture affaissée, au contraire, comprime les organes et affaiblit le tonus vagal.
 
 La Phase B de BellyOff travaille l'alignement du bassin, de la colonne vertébrale et des épaules pour optimiser cette fonction. Une posture améliorée augmente aussi la capacité pulmonaire et facilite une respiration plus profonde.
 
@@ -63,7 +63,7 @@ Le nerf vague contrôle le réflexe inflammatoire cholinergique - un mécanisme 
 
 L'inflammation chronique au niveau abdominal pousse le corps à accumuler de la graisse viscérale comme "protection". En réduisant cette inflammation par l'activation vagale, on crée les conditions idéales pour la perte de poids.
 
-### Variatilité de la fréquence cardiaque et santé métabolique
+### Variabilité de la fréquence cardiaque et santé métabolique
 
 La variabilité de la fréquence cardiaque (HRV) est une mesure du tonus vagal et de la flexibilité du système nerveux autonome. Une HRV élevée est associée à un meilleur métabolisme et à une distribution plus saine de la graisse corporelle.
 
@@ -96,7 +96,7 @@ Les premiers bénéfices sur la digestion et le stress peuvent se sentir après 
 
 ### Puis-je pratiquer la stimulation du nerf vague si j'ai des problèmes cardiaques ?
 
-Oui, mais avec précaution et sous supervision médicale. Les exercices de respiration et les mouvements doux de BellyOff sont généralement sûrs, mais consultez votre médecin avant de commencer, surtout si vous avez des conditions cardiaques préexistantes ou si vous prenez des médicaments pour le cœur.
+Oui, mais avec précaution et sous supervision médicale. Les exercices de respiration et les mouvements doux de BellyOff sont généralement sûrs, mais consultez votre médecin avant de commencer, surtout si vous avez des problèmes cardiaques préexistants ou si vous prenez des médicaments pour le cœur.
 
 ### Le nerf vague est-il le seul facteur important pour perdre la graisse du ventre ?
 
@@ -104,7 +104,7 @@ Non, le nerf vague est une pièce importante du puzzle, mais la perte de graisse
 
 ### Puis-je utiliser BellyOff même si je suis très occupé ?
 
-Absolument. BellyOff est conçu spécifiquement pour les emplois du temps chargés avec des séances de seulement 10 minutes par jour. Ces séances courtes mais efficaces s'adaptent facilement à votre routine quotidienne, que vous les fassiez le matin, midi ou soir.
+Absolument. BellyOff est conçu spécifiquement pour les emplois du temps chargés avec des séances de seulement 10 minutes par jour. Ces séances courtes mais efficaces s'adaptent facilement à votre routine quotidienne, que vous les fassiez le matin, le midi ou le soir.
 
 ## Commencez votre parcours de réduction abdominale dès aujourd'hui
 

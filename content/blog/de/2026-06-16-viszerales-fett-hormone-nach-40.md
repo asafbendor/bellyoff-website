@@ -28,7 +28,7 @@ Im Gegensatz zu subkutanem Fett wird viszerales Fett direkt mit ernsten Gesundhe
 - Störungen des Hormonhaushalts
 - Erhöhte Leberfettansammlung
 
-Nach dem 40. Lebensjahr neigt der Körper dazu, proportional mehr viszerales Fett einzulagern, besonders um die Mittellinie herum. Dies ist einer der Hauptgründe, warum viele Menschen in diesem Alter plötzlich ein "Bäuchlein" entwickeln.
+Nach dem 40. Lebensjahr neigt der Körper dazu, proportional mehr viszerales Fett einzulagern, besonders um die Körpermitte herum. Dies ist einer der Hauptgründe, warum viele Menschen in diesem Alter plötzlich ein "Bäuchlein" entwickeln.
 
 ## Der hormonelle Wandel nach 40
 
@@ -62,7 +62,7 @@ Die 3-Phasen-Methode arbeitet folgendermaßen:
 
 **Phase A - Atemtechnik**: Durch gezielte Atemarbeit aktivieren Sie den Parasympathikus (den "Rest-and-Digest"-Modus) und senken Kortisol. Dies reduziert die Stressreaktion, die Bauchfett fördert.
 
-**Phase B - Haltung**: Richtige Körperhaltung engagiert die tiefe Rumpfmuskulatur. Dies verbessert nicht nur die Optik, sondern stabilisiert auch den Rücken und verbessert die Stoffwechseleffizienz.
+**Phase B - Haltung**: Richtige Körperhaltung aktiviert die tiefe Rumpfmuskulatur. Dies verbessert nicht nur die Optik, sondern stabilisiert auch den Rücken und verbessert die Stoffwechseleffizienz.
 
 **Phase C - Bewegung**: Dynamische, altersgerechte Bewegungen fördern Muskelaufbau und Ausdauer ohne extreme Belastung. Dies steigert den Grundumsatz und verbessert die Insulinsensitivität.
 
@@ -70,20 +70,20 @@ Nur 10 Minuten täglich mit BellyOff können diese biologischen Prozesse langfri
 
 ## Was Sie selbst tun können
 
-Neben regelmassigem Training helfen diese Massnahmen:
+Neben regelmäßigem Training helfen diese Maßnahmen:
 
 - Ausreichend Wasser trinken und den Alkoholkonsum reduzieren
 - Proteinzufuhr erhöhen, um Muskelmasse zu erhalten
 - Zucker und verarbeitete Kohlenhydrate begrenzen
 - Mindestens 7-8 Stunden Schlaf pro Nacht anstreben
 - Stressabbau durch Atemtechniken oder Meditation
-- Konsistenz wahren: regelmässiges Training ist wichtiger als Intensität
+- Konsistenz wahren: Regelmäßiges Training ist wichtiger als Intensität
 
 ## FAQ
 
 ### Kann man mit 50 oder 60 noch viszerales Fett abbauen?
 
-Ja, definitiv. Der Körper bleibt lebenslang anpassungsfähig. Regelmässiges Training und Ernährungsanpassungen können noch in hohem Alter signifikante Verbesserungen bringen. Studien zeigen, dass selbst Menschen über 60 durch Training Bauchfett verlieren und die Hormongesundheit verbessern können.
+Ja, definitiv. Der Körper bleibt lebenslang anpassungsfähig. Regelmäßiges Training und Ernährungsanpassungen können noch in hohem Alter signifikante Verbesserungen bringen. Studien zeigen, dass selbst Menschen über 60 durch Training Bauchfett verlieren und die Hormongesundheit verbessern können.
 
 ### Ist Bauchfett wirklich gefährlicher als anderes Körperfett?
 
@@ -95,10 +95,10 @@ Erste Veränderungen in Energielevel und Wohlbefinden können Sie oft nach 2-3 W
 
 ### Ist BellyOff auch für Anfänger geeignet?
 
-Ja. BellyOff wurde explizit für Erwachsene über 40 entwickelt, unabhängig vom Fitnesslevel. Die 3-Phasen-Methode (Phase A Atemtechnik, Phase B Haltung, Phase C Bewegung) kann individuell angepasst werden und belastet Gelenke nicht übermässig.
+Ja. BellyOff wurde explizit für Erwachsene über 40 entwickelt, unabhängig vom Fitnesslevel. Die 3-Phasen-Methode (Phase A Atemtechnik, Phase B Haltung, Phase C Bewegung) kann individuell angepasst werden und belastet Gelenke nicht übermäßig.
 
 ## Nächste Schritte
 
-Jetzt, da Sie verstehen, warum Bauchfett nach 40 Jahren zunimmt, können Sie aktiv dagegen vorgehen. Der Schlüssel ist regelmässiges, altersgerechtes Training kombiniert mit bewussten Lebensgewohnheiten.
+Jetzt, da Sie verstehen, warum Bauchfett nach 40 Jahren zunimmt, können Sie aktiv dagegen vorgehen. Der Schlüssel ist regelmäßiges, altersgerechtes Training kombiniert mit bewussten Lebensgewohnheiten.
 
 BellyOff bietet eine wissenschaftliche, einfache Lösung: nur 10 Minuten täglich, speziell designt für Ihren Körper nach 40. Laden Sie die App kostenlos herunter und beginnen Sie heute. Ihr zukünftiges Ich wird es Ihnen danken.

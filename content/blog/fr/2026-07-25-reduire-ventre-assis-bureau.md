@@ -43,8 +43,8 @@ Cette pratique simple, inspirée de la Phase A du programme BellyOff, réveille 
 
 Une bonne position de siège est fondamentale. Ajustez votre chaise de sorte que :
 
-- Vos pieds reposent à plat sur le sol, jambes à angle de 90 degrés
-- Vos genoux sont légèrement plus bas que vos hanches
+- Vos pieds reposent à plat sur le sol, jambes à un angle de 90 degrés
+- Vos genoux soient légèrement plus bas que vos hanches
 - Votre dos bénéficie d'un soutien lombaire adéquat
 - Votre écran se situe à hauteur des yeux
 
@@ -66,7 +66,7 @@ La Phase B du programme BellyOff se concentre précisément sur cette activation
 Levez-vous brièvement pour bouger :
 
 - Faites quelques pas autour de votre bureau
-- Étirezvous légèrement vers l'arrière pour ouvrir votre poitrine
+- Étirez-vous légèrement vers l'arrière pour ouvrir votre poitrine
 - Engagez vos abdominaux en position debout
 
 Ce simple changement de position aide à prévenir l'affaissement progressif et maintient votre vigilance posturale.
@@ -116,7 +116,7 @@ Boire régulièrement de l'eau vous rappelle de vous lever pour remplir votre ve
 
 La clé du succès réside dans la régularité. Pratiquez ces ajustements chaque jour de travail. Les résultats ne sont pas immédiats, mais après 4 à 6 semaines d'une pratique quotidienne, vous remarquerez une réduction notable de la protrusion abdominale et une sensation générale d'amélioration posturale.
 
-BellyOff rend cette progression simple et surmontable avec des sessions de 10 minutes par jour, pensées spécifiquement pour les adultes occupés de 40 ans et plus.
+BellyOff rend cette progression simple et accessible avec des sessions de 10 minutes par jour, pensées spécifiquement pour les adultes occupés de 40 ans et plus.
 
 ## FAQ
 
@@ -140,4 +140,4 @@ Le stress chronique, le sommeil insuffisant, une mauvaise alimentation et l'inac
 
 La protrusion abdominale n'est pas une fatalité du travail de bureau. En intégrant ces ajustements posturaux et exercices simples à votre journée, vous prendrez le contrôle de votre silhouette. BellyOff offre un programme structuré en trois phases - respiration, posture et mouvement - spécialement conçu pour vous.
 
-Téléchargez BellyOff gratuitement dès aujourd'hui et commencez avec les sessions de 10 minutes. Votre futur vous remerciera.
+Téléchargez BellyOff gratuitement dès aujourd'hui et commencez avec les sessions de 10 minutes. Votre moi futur vous remerciera.

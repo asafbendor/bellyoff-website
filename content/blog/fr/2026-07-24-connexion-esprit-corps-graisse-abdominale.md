@@ -17,7 +17,7 @@ La réponse est simple mais puissante : votre état mental contrôle directement
 
 ## Comprendre le rôle du cortisol et du stress
 
-### Qu'est-ce que le cortisol et pourquoi s'accumule-t-il au ventre ?
+### Qu'est-ce que le cortisol et pourquoi fait-il accumuler les graisses au ventre ?
 
 Le cortisol est l'hormone du stress, produite par les glandes surrénales. Lorsque vous êtes constamment stressé, anxieux ou préoccupé, votre corps maintient des niveaux de cortisol élevés. Cette hormone ordonne à votre organisme de stocker les réserves énergétiques "pour la survie", et le ventre est la zone privilégiée pour ce stockage de sécurité.
 
@@ -25,7 +25,7 @@ C'est particulièrement vrai après 40 ans, quand les hormones sexuelles (œstro
 
 ### Stress chronique et métabolisme
 
-Le stress chronique ralentit aussi votre métabolisme global. Votre corps entre en "mode survie" : il dépense moins d'énergie, accumule plus de graisses, et résiste même aux efforts de perte de poids. C'est un cycle vicieux qui explique pourquoi beaucoup de personnes de 40 ans et plus ont du mal à maigrir du ventre malgré des efforts sincères.
+Le stress chronique ralentit aussi votre métabolisme global. Votre corps entre en "mode survie" : il dépense moins d'énergie, accumule plus de graisses, et résiste même aux efforts de perte de poids. C'est un cercle vicieux qui explique pourquoi beaucoup de personnes de 40 ans et plus ont du mal à maigrir du ventre malgré des efforts sincères.
 
 
 ## Le rôle des pensées négatives et des croyances
@@ -40,16 +40,16 @@ Vos pensées ne sont pas juste abstraites : elles créent des états émotionnel
 
 Beaucoup de personnes après 40 ans ont intériorisé des messages autocritiques : "Je suis trop vieux pour changer", "Mon ventre c'est définitif", "J'ai échoué trop de fois". Ces croyances limitantes bloquent le changement à un niveau profond. Elles maintiennent l'anxiété élevée, ce qui perpétue le cycle du stockage de graisses.
 
-La solution n'est pas une willpower accrue, mais une transformation des croyances fondamentales. Cela passe par l'auto-compassion, l'acceptation du processus, et la construction d'une identité nouvelle : celle d'une personne capable, consciente et en transformation.
+La solution n'est pas une volonté accrue, mais une transformation des croyances fondamentales. Cela passe par l'auto-compassion, l'acceptation du processus, et la construction d'une identité nouvelle : celle d'une personne capable, consciente et en transformation.
 
 
 ## La respiration : première clé de la réinitialisation
 
-### Phase A breathing de BellyOff
+### Phase A respiration de BellyOff
 
 La respiration est le pont le plus direct entre l'esprit et le corps. Lorsque vous respirez profondément et lentement, vous signalez au système nerveux que le danger a disparu. Votre corps baisse le cortisol, régule l'insuline, et se prépare à la digestion et à la réparation.
 
-BellyOff intègre la Phase A breathing - des exercices de respiration guidée de 10 minutes - pour démarrer ce processus. Ces techniques ne demandent aucun équipement, juste votre attention. En pratiquant chaque jour, vous créez un nouvel état de base : moins de stress, moins de cortisol, moins de stockage abdominal.
+BellyOff intègre la Phase A respiration - des exercices de respiration guidée de 10 minutes - pour démarrer ce processus. Ces techniques ne demandent aucun équipement, juste votre attention. En pratiquant chaque jour, vous créez un nouvel état de base : moins de stress, moins de cortisol, moins de stockage abdominal.
 
 ### La respiration abdominale comme outil de pleine conscience
 
@@ -71,9 +71,9 @@ Prendre conscience de votre posture tout au long de la journée est une forme de
 
 ## Le mouvement conscient et la Phase C
 
-### Phase C movement : exercer le contrôle mental par le mouvement
+### Phase C mouvement : exercer le contrôle mental par le mouvement
 
-Les 10 minutes de mouvement quotidien de BellyOff ne visent pas juste à brûler des calories. La Phase C movement est conçue pour être une expérience de contrôle conscient. Chaque mouvement est intentionnel, ciblé sur le cœur et l'abdomen, ce qui crée une connexion mentale puissante : vous voyez votre corps répondre à votre volonté.
+Les 10 minutes de mouvement quotidien de BellyOff ne visent pas juste à brûler des calories. La Phase C mouvement est conçue pour être une expérience de contrôle conscient. Chaque mouvement est intentionnel, ciblé sur le tronc et l'abdomen, ce qui crée une connexion mentale puissante : vous voyez votre corps répondre à votre volonté.
 
 Cette expérience quotidienne de contrôle renforce votre croyance en votre capacité à changer. Au fil du temps, cela diminue l'anxiété, stabilise le cortisol, et permet à votre corps d'abandonner progressivement les graisses abdominales.
 
@@ -88,7 +88,7 @@ Cette expérience quotidienne de contrôle renforce votre croyance en votre capa
 - Pratiquez l'autocompassion : parlez-vous comme vous parleriez à un ami bienveillant
 - Notez un geste de fierté chaque soir (vous l'avez fait, vous continuez, c'est suffisant)
 
-### Créer un environnement mental supportant
+### Créer un environnement mental bienveillant
 
 Votre environnement influence aussi votre stress. Limitez les sources d'anxiété inutiles (réseaux sociaux excessifs, comparaisons), entourez-vous de soutien, et soyez patient avec vous-même. Le changement prend du temps, surtout après 40 ans, car les anciens patterns sont profondément ancrés.
 
@@ -97,7 +97,7 @@ Votre environnement influence aussi votre stress. Limitez les sources d'anxiét�
 
 ### Combien de temps avant de voir des résultats en travaillant sur la connexion esprit-corps ?
 
-Les changements mentaux (moins d'anxiété, plus de calme) peuvent survenir en quelques jours. Les changements hormonaux (réduction du cortisol) prennent généralement 2-3 semaines de pratique régulière. Les changements visibles au niveau du ventre demandent 6-8 semaines de cohérence, associés aux exercices de BellyOff et à une nutrition saine.
+Les changements mentaux (moins d'anxiété, plus de calme) peuvent survenir en quelques jours. Les changements hormonaux (réduction du cortisol) prennent généralement 2-3 semaines de pratique régulière. Les changements visibles au niveau du ventre demandent 6-8 semaines de constance, associés aux exercices de BellyOff et à une nutrition saine.
 
 ### La méditation peut-elle vraiment réduire les graisses abdominales ?
 
@@ -105,7 +105,7 @@ Oui, indirectement mais puissamment. La méditation réduit le cortisol et l'anx
 
 ### Que faire si je suis trop stressé pour commencer une routine ?
 
-Commencez par les plus petites marches. Une seule respiration consciente est meilleure que rien. Deux minutes de Phase A breathing sont suffisantes pour amorcer un changement. BellyOff est conçu pour être accessible même quand vous êtes occupé ou stressé.
+Commencez par les plus petites marches. Une seule respiration consciente est meilleure que rien. Deux minutes de Phase A respiration sont suffisantes pour amorcer un changement. BellyOff est conçu pour être accessible même quand vous êtes occupé ou stressé.
 
 ### Le stress revient-il après 40 ans, même avec une pratique régulière ?
 

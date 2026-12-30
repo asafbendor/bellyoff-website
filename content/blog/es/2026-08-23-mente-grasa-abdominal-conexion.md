@@ -91,7 +91,7 @@ Practicar autocompasión y hablarte con amabilidad, como lo harías con una amig
 
 El sueño insuficiente amplifica tanto la producción de cortisol como el deseo de alimentos poco saludables. Cuando duermes poco, tu cuerpo busca energía rápida, lo que te lleva a elegir carbohidratos refinados.
 
-Mejorar la calidad del sueño es tanto un beneficio del manejo del estrés como una herramienta para hacerlo. Crear una rutina relajante antes de dormir, incluyendo movimiento gentil y respiración consciente, cierra un círculo virtuoso de bienestar.
+Mejorar la calidad del sueño es tanto un beneficio del manejo del estrés como una herramienta para hacerlo. Crear una rutina relajante antes de dormir, incluyendo movimiento suave y respiración consciente, cierra un círculo virtuoso de bienestar.
 
 ## Implementar cambios sostenibles
 
@@ -122,7 +122,7 @@ El estrés crónico aumenta la tendencia a almacenar grasa visceral (abdominal) 
 
 ### ¿Qué pasa si no puedo meditar o no me funciona la meditación?
 
-No todos responden igual a la meditación sentada. Por eso BellyOff ofrece respiración consciente y movimiento integrado en lugar de meditación pura. Encontrar la práctica que resuena contigo es más importante que seguir lo que funciona para otros. Experimenta con respiración consciente, caminatas llentas o movimiento gentil.
+No todos responden igual a la meditación sentada. Por eso BellyOff ofrece respiración consciente y movimiento integrado en lugar de meditación pura. Encontrar la práctica que resuena contigo es más importante que seguir lo que funciona para otros. Experimenta con respiración consciente, caminatas lentas o movimiento suave.
 
 ---
 

@@ -20,7 +20,7 @@ El caminar somático combina la conciencia corporal deliberada con el movimiento
 
 ### El papel de la conciencia corporal
 
-La somatización es la capacidad de percibir sensaciones internas mientras se mueve. Cuando llevas atención consciente a tu cuerpo durante el caminar, activas las neuronas sensoriales que se conectan directamente con los músculos profundos. Estos músculos profundos, especialmente el transverso abdominal, son los principales responsables de mantener la cintura definida y proteger la espalda baja.
+La conciencia somática es la capacidad de percibir sensaciones internas mientras te mueves. Cuando llevas atención consciente a tu cuerpo durante el caminar, activas las neuronas sensoriales que se conectan directamente con los músculos profundos. Estos músculos profundos, especialmente el transverso abdominal, son los principales responsables de mantener la cintura definida y proteger la espalda baja.
 
 A los 40 años, muchas personas han pasado décadas caminando en "piloto automático", sin conectar realmente con sus músculos abdominales. Esta desconexión permite que la grasa se acumule sin resistencia. El caminar somático invierte este patrón.
 
@@ -83,7 +83,7 @@ No necesitas una caminata larga. Un paseo somático de 10 minutos al día es má
 
 Divide tu tiempo así:
 
-- Minutos 1-2: Fase A (respiración y tierra)
+- Minutos 1-2: Fase A (respiración y conexión con el suelo)
 - Minutos 3-7: Fase B (postura y alineación)
 - Minutos 8-10: Fase C (movimiento dinámico)
 
@@ -102,7 +102,7 @@ La respiración profunda de Fase A prepara los músculos para el trabajo intenso
 El caminar somático no solo reduce grasa abdominal. Otros beneficios incluyen:
 
 - Alivio del dolor de espalda baja debido a mejor estabilización central
-- Mejora del equilibrio y la coordinación (crucial para evitar caídas después de 40)
+- Mejora del equilibrio y la coordinación (crucial para evitar caídas después de los 40)
 - Reducción de ansiedad mediante la práctica meditativa del movimiento consciente
 - Mayor energía a lo largo del día
 - Mejor digestión cuando el abdomen no está comprimido por mala postura

@@ -43,11 +43,11 @@ Nach drei Wochen können Sie die Dauer erhöhen und mit mehr Intention trainiere
 
 Die BellyOff-Methode basiert auf drei aufeinander aufbauenden Phasen:
 
-- **Phase A (Breathing)**: Sie lernen, bewusst zu atmen und den Fokus zu halten. Dies schafft mentale Klarheit und Bodily Awareness.
+- **Phase A (Breathing)**: Sie lernen, bewusst zu atmen und den Fokus zu halten. Dies schafft mentale Klarheit und Körperbewusstsein.
 - **Phase B (Posture)**: Sie verbessern Ihre Körperhaltung, was nicht nur für die Bauchmuskulatur wichtig ist, sondern auch Rückenschmerzen lindert.
 - **Phase C (Movement)**: Sie führen aktive Bewegungen durch, die gezielt auf Bauchstraffung abzielen.
 
-Diese Struktur bedeutet, dass Sie nicht willkürlich trainieren, sondern einem bewährten Plan folgen. Das reduziert Entscheidungsfatigue und erhöht die Erfolgsquote erheblich.
+Diese Struktur bedeutet, dass Sie nicht willkürlich trainieren, sondern einem bewährten Plan folgen. Das reduziert Entscheidungsmüdigkeit und erhöht die Erfolgsquote erheblich.
 
 ---
 
@@ -58,7 +58,7 @@ Nach 6-8 Wochen haben die meisten Menschen eine echte Gewohnheit aufgebaut. Jetz
 Wichtige Strategien für Langfristigkeit:
 
 - **Tracken Sie Ihre Tage**: Markieren Sie jeden Tag, an dem Sie trainiert haben. Eine ununterbrochene Kette zu sehen, ist psychologisch motivierend.
-- **Variieren Sie, aber bleiben Sie konsistent**: Machen Sie immer zur gleichen Zeit, aber variieren Sie die Übungen, um Langeweile zu vermeiden.
+- **Variieren Sie, aber bleiben Sie konsistent**: Trainieren Sie immer zur gleichen Zeit, aber variieren Sie die Übungen, um Langeweile zu vermeiden.
 - **Verbinden Sie es mit etwas Angenehmem**: Trainieren Sie vor einer Aktivität, die Sie lieben (Kaffee, Dusche, eine bestimmte Serie).
 - **Seien Sie nachsichtig mit sich**: Wenn Sie einen Tag auslassen, trainieren Sie einfach am nächsten Tag weiter - nicht doppelt, nicht mit Schuldgefühlen.
 
@@ -112,6 +112,6 @@ Dies ist normal und keine Schwäche. Zu diesem Punkt ist die Gewohnheit bereits 
 
 Eine nachhaltige Bewegungspraxis ist kein Geheimnis, sondern das Ergebnis von wiederholten, kleinen Entscheidungen. Beginnen Sie winzig, strukturieren Sie mit bewährten Methoden wie der BellyOff 3-Phasen-Methode, und bleiben Sie bei Hindernissen flexibel statt rigide.
 
-Das Beste: 10 Minuten täglich ist ausreichend. Sie brauchen kein Fitnessstudio, keine spezielle Ausrüstung und nicht viel Zeit. Sie brauchen nur die Bereitschaft, heute anzufangen und morgen weiterzumachen.
+Das Beste: 10 Minuten täglich sind ausreichend. Sie brauchen kein Fitnessstudio, keine spezielle Ausrüstung und nicht viel Zeit. Sie brauchen nur die Bereitschaft, heute anzufangen und morgen weiterzumachen.
 
 Laden Sie BellyOff kostenlos herunter und probieren Sie es selbst aus. Die erste Woche entscheidet nicht über Erfolg oder Misserfolg - die nächsten acht Wochen tun es. Viel Erfolg!

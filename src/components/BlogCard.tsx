@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import type { BlogPostMeta } from '@/lib/blog';
 import { Lang, t } from '@/i18n/translations';
-import { categoryImage } from '@/lib/blogImages';
+import { categoryImage, categoryLabel } from '@/lib/blogImages';
 
 const CATEGORY_COLORS: Record<string, string> = {
   breathing: 'bg-[#EEEDFE] text-[#534AB7]',
@@ -36,7 +36,7 @@ export default function BlogCard({ post, lang }: { post: BlogPostMeta; lang: Lan
       <div className="p-5">
         <div className="flex items-center gap-2 mb-2">
           <span className={`text-[10px] font-semibold px-2 py-0.5 rounded-full uppercase tracking-wide ${colorClass}`}>
-            {post.category}
+            {categoryLabel(post.category, lang)}
           </span>
           <span className="text-[11px] text-gray-400">{post.date} · {post.readingMinutes} {tr.blog_min}</span>
         </div>

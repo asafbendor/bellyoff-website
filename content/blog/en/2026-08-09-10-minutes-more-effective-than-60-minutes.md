@@ -56,7 +56,7 @@ Diaphragmatic breathing activates your core and calms your nervous system. This 
 
 ### Phase B: Posture
 
-Poor posture after 40 pulls your rib cage down and your belly out. Spending 3-4 minutes on targeted posture work restores alignment and engages deep abdominal muscles that longer workouts often miss. This isn't stretching; it's structural reset.
+Poor posture after 40 pulls your rib cage down and your belly out. Spending 3-4 minutes on targeted posture work restores alignment and engages deep abdominal muscles that longer workouts often miss. This isn't stretching; it's a structural reset.
 
 ### Phase C: Movement
 

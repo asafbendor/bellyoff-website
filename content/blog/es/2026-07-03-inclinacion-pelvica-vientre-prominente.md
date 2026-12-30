@@ -12,7 +12,7 @@ image_caption: "Los síntomas de anteversión pélvica se ven en el espejo antes
 
 ## ¿Cómo identificar si tu inclinación pélvica causa protuberancia abdominal?
 
-La inclinación pélvica anterior es una postura donde la pelvis se inclina hacia adelante, provocando que los músculos abdominales se distienden y el vientre se vea más prominente. Este problema es especialmente común en personas mayores de 40 años, quienes pasan muchas horas sentadas o de pie con una alineación corporal deficiente.
+La inclinación pélvica anterior es una postura donde la pelvis se inclina hacia adelante, provocando que los músculos abdominales se distiendan y el vientre se vea más prominente. Este problema es especialmente común en personas mayores de 40 años, quienes pasan muchas horas sentadas o de pie con una alineación corporal deficiente.
 
 La buena noticia es que esta condición es reversible. Al identificar los cinco signos principales, podrás tomar medidas correctivas inmediatas. Con ejercicios de postura enfocados, respiración consciente y movimiento intencional, es posible recuperar la alineación natural de tu cuerpo y reducir visiblemente la protuberancia abdominal.
 
@@ -54,7 +54,7 @@ Este desplazamiento es especialmente notorio cuando usas ropa ajustada o cuando 
 
 ## Signo 5: Tu ropa te queda diferente en la zona abdominal
 
-Aquí hay una prueba práctica: tus pantalones o cinturas se sienten más apretadas en el frente aunque el resto del cuerpo se vea proporcionado. Esto sucede porque la inclinación pélvica empuja específicamente el vientre hacia adelante.
+Aquí hay una prueba práctica: tus pantalones o cinturas se sienten más apretados en el frente aunque el resto del cuerpo se vea proporcionado. Esto sucede porque la inclinación pélvica empuja específicamente el vientre hacia adelante.
 
 Cuando corriges tu postura, muchas personas reportan que su ropa se ajusta mejor inmediatamente, incluso antes de perder peso. Esto demuestra que gran parte de la protuberancia es causada por la alineación, no necesariamente por exceso de grasa.
 
@@ -74,7 +74,7 @@ Trabaja en los músculos que mantienen tu pelvis en posición neutral. Esto incl
 
 ### Paso 3: Movimiento integrado
 
-Una vez hayas mejorado tu postura estática, practicalizar el movimiento es crucial. La Fase C de BellyOff integra estos cambios en actividades diarias, haciendo que la buena postura sea automática.
+Una vez hayas mejorado tu postura estática, practicar el movimiento es crucial. La Fase C de BellyOff integra estos cambios en actividades diarias, haciendo que la buena postura sea automática.
 
 ## FAQ
 

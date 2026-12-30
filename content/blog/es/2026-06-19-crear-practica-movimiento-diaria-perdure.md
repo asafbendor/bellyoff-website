@@ -12,7 +12,7 @@ image_caption: "Un hábito de ejercicio diario se mantiene cuando es corto, en e
 
 ## ¿Cómo crear una práctica diaria de movimiento que perdure?
 
-La clave para mantener una práctica diaria de movimiento es comenzar pequeño, elegir un horario consistente y conectar el ejercicio con una recompensa inmediata que disfrutes. A los 40 años y más, el cuerpo responde mejor cuando el movimiento se integra naturalmente en la rutina, sin presión extrema. La mayoría de las personas abandona sus propósitos de ejercicio no porque carezcan de disciplina, sino porque eligen metas demasiado ambiciosas o no encuentran placer en la actividad. Con una estrategia de mindset correcta y un enfoque gradual, cualquiera puede construir un hábito que permanezca toda la vida.
+La clave para mantener una práctica diaria de movimiento es comenzar pequeño, elegir un horario consistente y conectar el ejercicio con una recompensa inmediata que disfrutes. A los 40 años y más, el cuerpo responde mejor cuando el movimiento se integra naturalmente en la rutina, sin presión extrema. La mayoría de las personas abandona sus propósitos de ejercicio no porque carezcan de disciplina, sino porque eligen metas demasiado ambiciosas o no encuentran placer en la actividad. Con una mentalidad correcta y un enfoque gradual, cualquiera puede construir un hábito que permanezca toda la vida.
 
 ## Por qué los hábitos tradicionales no funcionan después de los 40
 
@@ -26,7 +26,7 @@ Antes de cambiar tu cuerpo, debes cambiar tu forma de pensar sobre el movimiento
 
 Redefine el movimiento como algo que disfruta tu cuerpo, no como una obligación. Cuando te mueves, tu energía aumenta, tu postura mejora y tu confianza crece. Estos cambios ocurren mucho antes de ver resultados visibles en el espejo.
 
-Con aplicaciones como BellyOff, que ofrece sesiones de solo 10 minutos, puedes experimentar ese placer sin invertir horas. Los resultados vienen del consistencia, no del tiempo invertido.
+Con aplicaciones como BellyOff, que ofrece sesiones de solo 10 minutos, puedes experimentar ese placer sin invertir horas. Los resultados vienen de la consistencia, no del tiempo invertido.
 
 ## El método de los tres pasos integrados
 
@@ -34,7 +34,7 @@ BellyOff utiliza un enfoque de tres fases que facilita el progreso natural: Fase
 
 Comenzar con la respiración consciente en la Fase A permite que tu sistema nervioso se prepare sin esfuerzo extremo. Luego, la Fase B se enfoca en la postura, que es fundamental a los 40 años o más. Finalmente, la Fase C introduce movimiento controlado. Este progreso gradual reduce el riesgo de lesiones y aumenta la adherencia.
 
-## Establece una ancla temporal
+## Establece un ancla temporal
 
 Un ancla temporal es un momento del día asociado con algo que ya haces. Por ejemplo, después de tu café matutino, durante tu pausa de mediodía o justo antes de cenar.
 
@@ -71,7 +71,7 @@ A los 40 años y más, la consistencia es tu superpoder. Tres meses de 10 minuto
 
 ## Maneja los obstáculos con compasión
 
-Habrá días en que no quieras moverte. Habrá semanas complicadas, viajes o estrés. Aquí es donde el mindset correcto marca la diferencia.
+Habrá días en que no quieras moverte. Habrá semanas complicadas, viajes o estrés. Aquí es donde la mentalidad correcta marca la diferencia.
 
 En lugar de abandonar por completo, reduce la expectativa ese día. Si no puedes hacer 10 minutos, haz 5. Si solo tienes energía para la respiración de la Fase A, perfecto. Una sesión incompleta es mejor que ninguna, y mantiene intacto el hábito.
 
@@ -81,7 +81,7 @@ La perfección es el enemigo de la constancia. Las personas que duran años con 
 
 Compartir tu objetivo con alguien de confianza aumenta significativamente tu probabilidad de éxito. No necesitas un entrenador personal: puede ser un amigo, un miembro de la familia o una comunidad en línea.
 
-Algunos descargados de BellyOff reportan mayor consistencia simplemente porque contaron a su pareja o mejor amigo sobre su plan. La responsabilidad suave es poderosa.
+Algunos usuarios de BellyOff reportan mayor consistencia simplemente porque contaron a su pareja o mejor amigo sobre su plan. La responsabilidad suave es poderosa.
 
 ## FAQ
 
@@ -91,7 +91,7 @@ La mayoría de expertos sugieren entre 21 y 66 días, dependiendo de la persona.
 
 ### ¿Qué hago si tengo una lesión o no puedo hacer la rutina?
 
-Siempre consulta a un profesional médico primero. Dicho esto, BellyOff está diseñado para ser modificable: puedes enfocarte solo en la Fase A (respiración) o Fase B (postura) sin movimiento intenso mientras recuperas.
+Siempre consulta a un profesional médico primero. Dicho esto, BellyOff está diseñado para ser modificable: puedes enfocarte solo en la Fase A (respiración) o Fase B (postura) sin movimiento intenso mientras te recuperas.
 
 ### ¿Es posible cambiar el horario de mi práctica diaria?
 
@@ -99,7 +99,7 @@ Sí, pero es mejor mantenerlo estable durante al menos 2 semanas antes de cambia
 
 ### ¿Debo hacer ejercicio aunque no vea resultados inmediatos?
 
-Absolutamente. Los cambios internos, como mejor energía y claridad mental, ocurren dentro de días. Los cambios visibles en composición corporal toman más tiempo, pero vienen después de meses de consistencia. La práctica diaria es la brújula; los resultados son el destino.
+Absolutamente. Los cambios internos, como mejor energía y claridad mental, ocurren en cuestión de días. Los cambios visibles en composición corporal toman más tiempo, pero vienen después de meses de consistencia. La práctica diaria es la brújula; los resultados son el destino.
 
 ---
 

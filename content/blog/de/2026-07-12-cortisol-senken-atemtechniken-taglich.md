@@ -21,7 +21,7 @@ Die wissenschaftliche Grundlage ist klar: Wenn Sie länger ausatmen als einatmen
 
 ### Was ist Cortisol wirklich?
 
-Cortisol ist ein natürliches Hormon, das Ihr Körper bei Stress ausschüttet. In kurzen Mengen ist es hilfreich: Es weckt Sie auf und gibt Energie bei Herausforderungen. Das Problem entsteht, wenn Cortisol chronisch erhöht bleibt - durch beruflichen Stress, schlechten Schlaf oder ständige Anspannung.
+Cortisol ist ein natürliches Hormon, das Ihr Körper bei Stress ausschüttet. In kleinen Mengen ist es hilfreich: Es weckt Sie auf und gibt Energie bei Herausforderungen. Das Problem entsteht, wenn Cortisol chronisch erhöht bleibt - durch beruflichen Stress, schlechten Schlaf oder ständige Anspannung.
 
 ### Der Zusammenhang mit Bauchfett
 
@@ -30,7 +30,7 @@ Erhöhtes Cortisol fördert die Einlagerung von Fett besonders im Bauchbereich. 
 
 ## Die drei Atemtechniken für tagsüber
 
-### Phase A: Die 4-7-8 Atemtechnik (Einführung)
+### Phase A: Die 4-7-8-Atemtechnik (Einführung)
 
 Diese Technik ist einfach und sofort wirksam. Sie halten das Atemmuster ein: 4 Sekunden einatmen, 7 Sekunden anhalten, 8 Sekunden ausatmen. Die längere Ausatmungsphase ist das Geheimnis - sie aktiviert direkt Ihr parasympathisches Nervensystem.
 
@@ -53,7 +53,7 @@ Beispiel: Vier Schritte einatmen, vier Schritte ausatmen. Dies synchronisiert K�
 
 ### Atemtechniken in der Arbeit
 
-Stress im Beruf treibt den Cortisol-Spiegel in die Höhe. Nutzen Sie kurze Atempausen: Alle 2-3 Stunden für 3 Minuten die 4-7-8 Technik machen. Das braucht weniger Zeit als eine Kaffeepause und wirkt stärker. Sie werden konzentrierter und weniger erschöpft.
+Stress im Beruf treibt den Cortisol-Spiegel in die Höhe. Nutzen Sie kurze Atempausen: Alle 2-3 Stunden für 3 Minuten die 4-7-8-Technik machen. Das braucht weniger Zeit als eine Kaffeepause und wirkt stärker. Sie werden konzentrierter und weniger erschöpft.
 
 ### Morgenroutine mit Atemarbeit
 
@@ -61,17 +61,17 @@ Beginnen Sie den Tag mit 5 Minuten bewusster Atmung. Dies setzt einen positiven 
 
 ### Vor dem Schlafengehen
 
-Abends hilft die 4-7-8 Atemtechnik bei Ein- und Durchschlafproblemen. Ein besserer Schlaf ist entscheidend für einen stabilen Cortisol-Spiegel und Bauchfett-Reduktion. Machen Sie dies 10 Minuten vor dem Zu-Bett-Gehen.
+Abends hilft die 4-7-8-Atemtechnik bei Ein- und Durchschlafproblemen. Ein besserer Schlaf ist entscheidend für einen stabilen Cortisol-Spiegel und Bauchfett-Reduktion. Machen Sie dies 10 Minuten vor dem Zu-Bett-Gehen.
 
 ### Integration mit Bewegung
 
-Die BellyOff-App verbindet Atemtechniken bewusst mit den 10-Minuten-Workouts. Diese Kombination aus Phase A (Atmung), Phase B (Postur) und Phase C (Bewegung) ist besonders effektiv. Sie verstärken sich gegenseitig und führen zu schnelleren Ergebnissen bei der Bauchfett-Reduktion.
+Die BellyOff-App verbindet Atemtechniken bewusst mit den 10-Minuten-Workouts. Diese Kombination aus Phase A (Atmung), Phase B (Haltung) und Phase C (Bewegung) ist besonders effektiv. Sie verstärken sich gegenseitig und führen zu schnelleren Ergebnissen bei der Bauchfett-Reduktion.
 
 
 ## Häufige Anfängerfehler vermeiden
 
-- Zu schnelle Atemzüge: Dies verstärkt statt zu reduzieren den Stress. Arbeiten Sie bewusst langsam.
-- Zu lange Haltephase: Manche Menschen fühlen sich bei 7 Sekunden Atemstillstand angespannt. Beginnen Sie mit 3-4 Sekunden Pause.
+- Zu schnelle Atemzüge: Dies verstärkt den Stress, statt ihn zu reduzieren. Arbeiten Sie bewusst langsam.
+- Zu lange Haltephase: Manche Menschen fühlen sich bei 7 Sekunden Atemanhalten angespannt. Beginnen Sie mit 3-4 Sekunden Pause.
 - Unregelmäßigkeit: Eine Atemtechnik einmal wöchentlich bringt nichts. Konsequenz ist wichtig. Schaffen Sie feste Zeiten.
 - Falsche Erwartung: Atmung funktioniert, aber nicht als Wundermittel allein. Mit regelmäßiger Bewegung (wie BellyOff) und guter Ernährung multipliziert sich der Effekt.
 
@@ -89,15 +89,15 @@ Bei regelmäßiger Anwendung mehrmals täglich können Sie bereits nach 3-5 Tage
 
 ### Kann ich Atemtechniken zusammen mit BellyOff-Workouts machen?
 
-Ja, das ist sogar ideal. Die App ist speziell dafür konzipiert, Atemtechniken mit kurzen Workouts zu verbinden. Dadurch sinkt Cortisol schneller und die Trainingseffektivität steigt. Beginnen Sie mit Phase A Atemübungen, kombinieren Sie es mit Phase B Haltungsarbeit, und integrieren Sie Phase C Bewegung.
+Ja, das ist sogar ideal. Die App ist speziell dafür konzipiert, Atemtechniken mit kurzen Workouts zu verbinden. Dadurch sinkt Cortisol schneller und die Trainingseffektivität steigt. Beginnen Sie mit Phase A Atemübungen, kombinieren Sie sie mit Phase B Haltungsarbeit, und integrieren Sie Phase C Bewegung.
 
 ### Welche Technik ist am besten für Anfänger?
 
-Starten Sie mit der einfachen Zwerchfellatmung. Dies ist am natürlichsten und erfordert keine Zeitmessung. Sobald dies komfortabel ist, probieren Sie die 4-7-8 Technik. Rhythmische Atmung kommt dann später.
+Starten Sie mit der einfachen Zwerchfellatmung. Dies ist am natürlichsten und erfordert keine Zeitmessung. Sobald dies komfortabel ist, probieren Sie die 4-7-8-Technik. Rhythmische Atmung kommt dann später.
 
 ### Gibt es Menschen, für die Atemtechniken nicht geeignet sind?
 
-Menschen mit Angststörungen oder Atemproblemen sollten mit einem Arzt klären, bevor sie neue Atemtechniken ausprobieren. Bei normaler Gesundheit ab 40 Jahren sind die beschriebenen Techniken sehr sicher und haben keine Nebenwirkungen.
+Menschen mit Angststörungen oder Atemproblemen sollten dies mit einem Arzt abklären, bevor sie neue Atemtechniken ausprobieren. Bei normaler Gesundheit ab 40 Jahren sind die beschriebenen Techniken sehr sicher und haben keine Nebenwirkungen.
 
 
 ## Fazit und nächste Schritte

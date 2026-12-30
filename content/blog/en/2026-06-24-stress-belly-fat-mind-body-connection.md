@@ -70,7 +70,7 @@ Prioritizing 7-9 hours of quality sleep is not a luxury - it's a cornerstone of 
 
 ### Sleep Hygiene and the Mind-Body Connection
 
-Creating a sleep-supportive routine is itself a mind-body practice. Dim lights, cool temperatures, limited screens, and consistent bedtime all signal safety to your nervous system. When your brain receives these signals, it produces melatonin and allows cortisol to drop naturally through the night.
+Creating a sleep-supportive routine is itself a mind-body practice. Dim lights, cool temperatures, limited screens, and a consistent bedtime all signal safety to your nervous system. When your brain receives these signals, it produces melatonin and allows cortisol to drop naturally through the night.
 
 ## Mindfulness and Awareness
 

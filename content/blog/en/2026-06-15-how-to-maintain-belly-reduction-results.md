@@ -73,7 +73,7 @@ You don't need to diet, but maintaining awareness of your eating patterns preven
 
 ### Seasonal Resets
 
-Many people find success with seasonal intensity resets. Every 12 weeks, return to your full 5-6 day weekly practice for 2-3 weeks. This re-strengthens your core, prevents adaptation plateau, and renews your motivation. Then return to your maintenance schedule.
+Many people find success with seasonal intensity resets. Every 12 weeks, return to your full 5-6 day weekly practice for 2-3 weeks. This re-strengthens your core, prevents an adaptation plateau, and renews your motivation. Then return to your maintenance schedule.
 
 Think of it like getting a software update - everything still works on the old version, but the update keeps it running optimally.
 

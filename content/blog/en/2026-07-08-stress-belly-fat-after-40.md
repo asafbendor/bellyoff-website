@@ -86,7 +86,7 @@ Prioritize 7-9 hours of quality sleep. Without it, even perfect exercise and bre
 
 ### What's the difference between stress-related belly fat and regular belly fat?
 
-Stress-related belly fat tends to accumulate deeper (visceral fat) and is particularly resistant to spot reduction. It's hormonal rather than purely caloric, which means diet and exercise targeting alone won't address the root cause. Stress management is essential.
+Stress-related belly fat tends to accumulate deeper (visceral fat) and is particularly resistant to spot reduction. It's hormonal rather than purely caloric, which means diet and targeted exercise alone won't address the root cause. Stress management is essential.
 
 ### Can I lose belly fat if I'm still stressed?
 

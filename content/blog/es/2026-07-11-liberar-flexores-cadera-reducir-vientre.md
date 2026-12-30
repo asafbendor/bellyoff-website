@@ -12,13 +12,13 @@ image_caption: "El estiramiento de los flexores de cadera deja que la pelvis vue
 
 ## ¿Cómo liberar los flexores de cadera para reducir el vientre?
 
-La liberación de los flexores de cadera es un paso fundamental para quienes buscan reducir la grasa abdominal después de los 40 años. Los flexores de cadera tensos tiran de la pelvis hacia adelante, lo que causa una postura encorvada y hace que el vientre se proyecte más. Al liberar estos músculos a través de estiramientos y movimientos específicos, corriges tu alineación postural, activas los músculos abdominales profundos y mejoras la circulación en la zona central del cuerpo. Esta liberación es especialmente importante en la Phase B posture del método de tres fases, donde el enfoque es corregir la postura para lograr resultados duraderos.
+La liberación de los flexores de cadera es un paso fundamental para quienes buscan reducir la grasa abdominal después de los 40 años. Los flexores de cadera tensos tiran de la pelvis hacia adelante, lo que causa una postura encorvada y hace que el vientre se proyecte más. Al liberar estos músculos a través de estiramientos y movimientos específicos, corriges tu alineación postural, activas los músculos abdominales profundos y mejoras la circulación en la zona central del cuerpo. Esta liberación es especialmente importante en la Fase B de postura del método de tres fases, donde el enfoque es corregir la postura para lograr resultados duraderos.
 
 ## Por qué los flexores de cadera tensos afectan tu vientre
 
-A medida que envejecemos, tendemos a pasar más tiempo sentados. Esto acorta continuamente los flexores de cadera, los músculos que conectan el muslo con la pelvis. Cuando estos músculos están tensos, tiran la pelvis hacia adelante y arquean la parte baja de la espalda.
+A medida que envejecemos, tendemos a pasar más tiempo sentados. Esto acorta continuamente los flexores de cadera, los músculos que conectan el muslo con la pelvis. Cuando estos músculos están tensos, tiran de la pelvis hacia adelante y arquean la parte baja de la espalda.
 
-Este patrón postural crea un efecto visual donde el vientre sobresale más de lo que realmente está. Además, una pelvis anterior (inclinada hacia adelante) reduce la activación de los músculos del core, lo que significa que tu abdomen trabaja menos durante el día.
+Este patrón postural crea un efecto visual donde el vientre parece más grande de lo que realmente es. Además, una pelvis anterior (inclinada hacia adelante) reduce la activación de los músculos del core, lo que significa que tu abdomen trabaja menos durante el día.
 
 - Los flexores de cadera tensos limitan tu rango de movimiento
 - Una postura encorvada reduce la quema calórica del abdomen
@@ -29,15 +29,15 @@ Al liberar estos músculos, permites que tu pelvis vuelva a su posición neutral
 
 ## Los tres pasos para liberar los flexores de cadera
 
-La liberación de flexores de cadera funciona mejor cuando se integra en un enfoque estructurado. BellyOff utiliza un método de tres fases que incluye esta técnica como parte de Phase B posture.
+La liberación de flexores de cadera funciona mejor cuando se integra en un enfoque estructurado. BellyOff utiliza un método de tres fases que incluye esta técnica como parte de la Fase B de postura.
 
 ### Paso 1: Estiramiento del flexor de cadera en posición de estocada
 
 Este es el estiramiento más efectivo para liberar los flexores de cadera. Puedes hacerlo en menos de dos minutos.
 
-Colócate en posición de estocada baja con una rodilla en el suelo. La rodilla delante debe estar directamente sobre el tobillo. Inclina el torso hacia adelante levemente manteniendo la espalda recta. Deberías sentir un estiramiento profundo en el muslo delantero y la cadera de la pierna trasera.
+Colócate en posición de estocada baja con una rodilla en el suelo. La rodilla delantera debe estar directamente sobre el tobillo. Inclina el torso hacia adelante levemente manteniendo la espalda recta. Deberías sentir un estiramiento profundo en el muslo delantero y la cadera de la pierna trasera.
 
-Mantén el estiramiento durante 30 segundos en cada lado. Respira profundamente: inhala por la nariz durante 4 segundos, exhala durante 4 segundos. Este trabajo respiratorio es parte de Phase A breathing, que prepara el cuerpo para los estiramientos.
+Mantén el estiramiento durante 30 segundos en cada lado. Respira profundamente: inhala por la nariz durante 4 segundos, exhala durante 4 segundos. Este trabajo respiratorio es parte de la Fase A de respiración, que prepara el cuerpo para los estiramientos.
 
 ### Paso 2: Liberación con movimiento de cadera
 
@@ -49,7 +49,7 @@ Realiza círculos lentos con la cadera hacia un lado durante 10 repeticiones, lu
 
 La liberación del flexor de cadera tiene poco valor si no la integras en tu postura diaria. Después del estiramiento, practica la posición de "pelvis neutral".
 
-De pie o sentado, imagina que tu pelvis es una taza de agua. Tu objetivo es mantenerla ni demasiado inclinada hacia adelante ni hacia atrás, sino perfectamente nivelada. Esta posición neutral es el enfoque central de Phase B posture en BellyOff.
+De pie o sentado, imagina que tu pelvis es una taza de agua. Tu objetivo es mantenerla ni demasiado inclinada hacia adelante ni hacia atrás, sino perfectamente nivelada. Esta posición neutral es el enfoque central de la Fase B de postura en BellyOff.
 
 ## Ejercicios diarios que puedes hacer en 10 minutos
 
@@ -68,7 +68,7 @@ Muchas personas cometen errores al trabajar con los flexores de cadera. Conocer 
 
 - No forzar el estiramiento: debe sentirse incómodo pero no doloroso
 - No sostener la respiración: la respiración profunda es esencial durante la liberación
-- No olvidar ambos lados: los flexores tensos suelen ser más severos en un lado
+- No olvidar ambos lados: los flexores suelen estar más tensos en un lado
 - No esperar cambios inmediatos: la liberación consistente toma entre 2 y 3 semanas
 
 ## Cómo esta práctica apoya la reducción del vientre
@@ -83,9 +83,9 @@ Tu postura mejora, lo que permite que tu abdomen se contraiga naturalmente. Los 
 
 Lo ideal es hacer este trabajo 5 a 6 días por semana, preferentemente cada día. Una sesión de 10 minutos diaria es mucho más efectiva que una sesión larga una vez a la semana. La consistencia es lo que genera cambios duraderos en tu postura y en la reducción del vientre.
 
-### ¿Cuánto tiempo tardará en ver resultados?
+### ¿Cuánto tiempo tardaré en ver resultados?
 
-La mayoría de las personas comienzan a notar una mejora en la postura entre 2 a 3 semanas. Los cambios visuales en la zona del vientre pueden tomar 4 a 6 semanas cuando se combinan con la respiración adecuada (Phase A) y el movimiento (Phase C). Cada cuerpo es diferente, pero la consistencia siempre genera resultados.
+La mayoría de las personas comienzan a notar una mejora en la postura entre 2 y 3 semanas. Los cambios visuales en la zona del vientre pueden tomar 4 a 6 semanas cuando se combinan con la respiración adecuada (Fase A) y el movimiento (Fase C). Cada cuerpo es diferente, pero la consistencia siempre genera resultados.
 
 ### ¿Puedo hacer esto si tengo dolor de espalda?
 
@@ -93,7 +93,7 @@ Si tienes dolor de espalda crónico, consulta a un profesional de salud antes de
 
 ### ¿La liberación de flexores de cadera sola reduce el vientre?
 
-La liberación es una parte importante pero no es suficiente sola. Para resultados óptimos, combínala con respiración profunda (Phase A) y movimiento consciente (Phase C). BellyOff integra todas estas fases en sesiones de 10 minutos diseñadas específicamente para adultos mayores de 40 años.
+La liberación es una parte importante pero no es suficiente sola. Para resultados óptimos, combínala con respiración profunda (Fase A) y movimiento consciente (Fase C). BellyOff integra todas estas fases en sesiones de 10 minutos diseñadas específicamente para adultos mayores de 40 años.
 
 ## Próximos pasos
 

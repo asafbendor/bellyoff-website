@@ -25,7 +25,7 @@ Durante estos días, el enfoque principal es la familiarización. Trabajarás co
 
 ### Cambios internos
 
-Aunque no los veas en el espejo, cosas importantes están sucediendo internamente. Tu digestión comienza a regularizarse, especialmente si combinan el ejercicio con una hidratación adecuada. Muchas personas notan menos hinchazón abdominal ya en los primeros cinco días.
+Aunque no los veas en el espejo, cosas importantes están sucediendo internamente. Tu digestión comienza a regularizarse, especialmente si combinas el ejercicio con una hidratación adecuada. Muchas personas notan menos hinchazón abdominal ya en los primeros cinco días.
 
 La inflamación leve es común durante esta primera semana. Esto es temporal y refleja que tu cuerpo se está adaptando. Sigue adelante: es parte del proceso natural.
 
@@ -69,7 +69,7 @@ Ahora accedes a la Fase C (movimiento), donde integras toda la respiración y po
 
 ### Cambios en la capacidad física
 
-Tu capacidad cardiovascular ha mejorado. Tareas diarias como subir escaleras o caminar se sienten más fáciles. Completar los 10 minutos diarios de BellyOff ya no es un desafío: ahora puedes enfocarte en la calidad del movimiento en lugar de solo sobrevivir los ejercicios.
+Tu capacidad cardiovascular ha mejorado. Tareas diarias como subir escaleras o caminar se sienten más fáciles. Completar los 10 minutos diarios de BellyOff ya no es un desafío: ahora puedes enfocarte en la calidad del movimiento en lugar de solo sobrevivir a los ejercicios.
 
 ### Cambios emocionales
 
@@ -97,7 +97,7 @@ Después de 30 días, el hábito está establecido. El ejercicio matutino se ha 
 
 ### Preparación para lo siguiente
 
-Ahora que has completado 30 días, tienes opciones. Muchos usuarios continúan con BellyOff para profundizar los resultados, mientras que otros usan este momentum para explorar ejercicio adicional. De cualquier forma, has establecido una base sólida.
+Ahora que has completado 30 días, tienes opciones. Muchos usuarios continúan con BellyOff para profundizar los resultados, mientras que otros usan este impulso para explorar ejercicio adicional. De cualquier forma, has establecido una base sólida.
 
 ### Lo que habrás logrado
 
@@ -114,7 +114,7 @@ No todos experimentan cambios al mismo ritmo, y eso es completamente normal. Tu 
 
 La consistencia es más importante que la perfección. Diez minutos diarios durante 30 días supera a dos sesiones intensas de una hora. BellyOff está diseñado para esta consistencia sostenible.
 
-El estrés y los niveles de cortisol también influyen en la retención de grasa abdominal. Si durante estas cuatro semanas puedes reducir estrés a través del movimiento mindful, verás mejores resultados.
+El estrés y los niveles de cortisol también influyen en la retención de grasa abdominal. Si durante estas cuatro semanas puedes reducir estrés a través del movimiento consciente, verás mejores resultados.
 
 
 ## FAQ

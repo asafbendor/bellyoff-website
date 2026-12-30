@@ -32,7 +32,7 @@ The visceral fat that accumulates around your organs is particularly responsive 
 
 ### Your Cortisol Rhythm
 
-Your body follows a daily cortisol pattern called the ultradian rhythm. Cortisol naturally peaks 30-45 minutes after waking and gradually declines throughout the day, reaching its lowest point around midnight. This is by design: the morning surge gives you alertness and energy to start your day.
+Your body follows a daily cortisol pattern called the circadian rhythm. Cortisol naturally peaks 30-45 minutes after waking and gradually declines throughout the day, reaching its lowest point around midnight. This is by design: the morning surge gives you alertness and energy to start your day.
 
 The problem arises when additional stressors pile on top of this natural peak. If you're already stressed, sleep-deprived, or sedentary, that morning spike gets higher and stays elevated longer. Over weeks and months, this pattern solidifies, and your body starts storing belly fat as though you're in constant survival mode.
 

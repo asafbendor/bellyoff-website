@@ -7,7 +7,7 @@ excerpt: "For adults over 40, somatic movement and high-intensity exercise offer
 slug: "somatic-movement-vs-hiit-belly-reduction"
 image: "/blog/somatic-exercise-vs-hiit-2.jpg"
 image_alt: "somatic exercises: a woman doing a slow, gentle floor movement on a mat in a living room, relaxed, daylight"
-image_caption: "Somatic exercises build the belly down without the cortisol spike of a hard workout."
+image_caption: "Somatic exercises bring the belly down without the cortisol spike of a hard workout."
 ---
 
 ## Which Is Better: Somatic Movement or High-Intensity Exercise for Belly Reduction?
@@ -112,7 +112,7 @@ The beauty of a structured app is that you don't have to figure out the balance 
 
 ### Can I do somatic movement and high-intensity exercise on the same day?
 
-Yes, and it's often ideal. Do somatic warm-up first to activate your core and improve movement quality, then add high-intensity work. This sequence prevents injury and makes your intense effort more effective. Follow with gentle somatic stretching to cool down.
+Yes, and it's often ideal. Do a somatic warm-up first to activate your core and improve movement quality, then add high-intensity work. This sequence prevents injury and makes your intense effort more effective. Follow with gentle somatic stretching to cool down.
 
 ### How long does it take to see belly reduction results?
 
@@ -120,7 +120,7 @@ Most people notice changes in posture and how clothes fit within 2-3 weeks of co
 
 ### Is somatic movement alone enough for belly fat loss?
 
-Somatic movement improves posture, activates deep core muscles, and supports better breathing and digestion. These benefits contribute to belly reduction. However, adding some higher-intensity work or cardio activity accelerates fat loss. The combination of both approaches gives fastest, most sustainable results.
+Somatic movement improves posture, activates deep core muscles, and supports better breathing and digestion. These benefits contribute to belly reduction. However, adding some higher-intensity work or cardio activity accelerates fat loss. The combination of both approaches gives the fastest, most sustainable results.
 
 ### Can I do BellyOff if I have joint problems?
 

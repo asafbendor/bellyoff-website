@@ -55,7 +55,7 @@ Une mauvaise posture désactive complètement le transverse abdominal. Si vous v
 ### La position neutre de la colonne vertébrale
 
 Trouvez la position neutre en:
-- Tenant-vous debout, pieds écartés de la largeur des hanches
+- Vous tenant debout, pieds écartés de la largeur des hanches
 - Regardant droit devant sans pencher la tête
 - Relâchant les épaules vers le bas et l'arrière
 - Gardant une légère courbe au bas du dos (pas aplati, pas cambré)

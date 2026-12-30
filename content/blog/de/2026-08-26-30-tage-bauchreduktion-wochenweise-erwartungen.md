@@ -20,12 +20,12 @@ Das Wichtigste: Konsistenz schlägt Intensität. Zehn Minuten täglich sind wirk
 
 ### Was passiert in Woche 1
 
-Die erste Woche konzentriert sich auf Phase A, die Atemarbeit und Aktivierungsbasis. Sie lernen, Ihre tiefsten Bauchmuskeln, insbesondere das Zwerchfell und die Transversus abdominis, zu spüren und zu aktivieren. Dies ist die Grundlage für alle folgenden Trainingswochen.
+Die erste Woche konzentriert sich auf Phase A, die Atemarbeit und Aktivierungsbasis. Sie lernen, Ihre tiefsten Bauchmuskeln, insbesondere das Zwerchfell und den Transversus abdominis, zu spüren und zu aktivieren. Dies ist die Grundlage für alle folgenden Trainingswochen.
 
 Viele Menschen über 40 atmen oberflächlich und nutzen ihre Bauchmuskulatur beim Atmen nicht aktiv. BellyOff nutzt diese erste Woche, um alte Muster zu korrigieren. Sie werden:
 
 - Merklich entspannter wirken durch tiefere Atmung
-- Bessere Körperbewusstsein entwickeln
+- Besseres Körperbewusstsein entwickeln
 - Erste subtile Aktivierungen der Kernmuskulatur spüren
 - Weniger Verspannungen im Nacken und in den Schultern erleben
 
@@ -35,12 +35,12 @@ Messbare Zeichen: Sie bemerken, dass Sie aufrechter sitzen und stehen. Ihre Klei
 
 ### Posturelle Veränderungen
 
-In Woche 2 baut BellyOff auf der Atemarbeit auf und führt bewusstere Haltungskorrektionen ein. Phase B konzentriert sich auf Ihre Körperposition: Wie stehen Sie? Wie sitzen Sie? Diese Details sind entscheidend für die Bauchreduktion.
+In Woche 2 baut BellyOff auf der Atemarbeit auf und führt bewusstere Haltungskorrekturen ein. Phase B konzentriert sich auf Ihre Körperposition: Wie stehen Sie? Wie sitzen Sie? Diese Details sind entscheidend für die Bauchreduktion.
 
 Eine verbesserte Haltung hat mehrere Effekte:
 
 - Ihr Bauch sieht sofort flacher aus, weil Ihre Muskulatur aktiv arbeitet
-- Ihre inneren Organe optimieren ihre Position, was Bloating reduziert
+- Ihre inneren Organe optimieren ihre Position, was Blähungen reduziert
 - Ihr Energielevel steigt, weil Sie weniger gegen die Schwerkraft arbeiten
 - Sie fühlen sich selbstbewusster
 
@@ -68,7 +68,7 @@ In dieser Phase:
 Nach einem vollständigen 30-Tage-Programm können Sie erwarten:
 
 - Umfangsreduktion: 2 bis 5 cm Taillenumfang (abhängig von Ausgangsposition und Ernährung)
-- Sichtbar flacherer Bauch durch Muskeltonus und reduziertes Bloating
+- Sichtbar flacherer Bauch durch Muskeltonus und weniger Blähungen
 - Deutlich verbesserte Körperhaltung, die anhaltend ist
 - Mehr Kraft im Rumpf, merkbar bei alltäglichen Aufgaben
 - Größeres Körperbewusstsein und bessere Körperwahrnehmung
@@ -96,7 +96,7 @@ Jeder Körper ist anders. Manche Menschen sehen Veränderungen früher, andere s
 ## Tipps für maximale Erfolge
 
 - Messen Sie Ihren Taillenumfang vor Beginn und wöchentlich, nicht täglich
-- Machen Sie Fotos vor und nach, um subtile Veränderungen zu sehen
+- Machen Sie Vorher-Nachher-Fotos, um subtile Veränderungen zu sehen
 - Bleiben Sie nach Tag 30 bei BellyOff: Viele sehen die besten Ergebnisse nach 60 Tagen
 - Trinken Sie ausreichend Wasser, besonders nach dem Training
 - Kombinieren Sie BellyOff mit leichten Spaziergängen oder Alltagsbewegung
@@ -105,19 +105,19 @@ Jeder Körper ist anders. Manche Menschen sehen Veränderungen früher, andere s
 
 ### Warum ist 10 Minuten täglich wirksamer als längere Trainingseinheiten?
 
-Mit zunehmendem Alter wird der Körper effizienter durch konsistente, moderate Reize als durch intensive, seltene Trainingseinheiten. 10 Minuten täglich ermöglichen vollständige Erholung und neuromuskular Anpassung. Dies führt zu besseren Langzeitergebnissen ohne Übertraining.
+Mit zunehmendem Alter wird der Körper effizienter durch konsistente, moderate Reize als durch intensive, seltene Trainingseinheiten. 10 Minuten täglich ermöglichen vollständige Erholung und neuromuskuläre Anpassung. Dies führt zu besseren Langzeitergebnissen ohne Übertraining.
 
 ### Muss ich meine Ernährung ändern, um Bauchreduktion zu sehen?
 
-Nicht zwingend für Veränderungen sichtbar zu werden. Verbesserte Körperhaltung und Muskelaktivierung (Phase A bis C) führen bereits zu einem flacheren Aussehen. Allerdings führen bewusstere Ernährungsgewohnheiten zu schnelleren und sichtbareren Ergebnissen.
+Nicht zwingend, damit Veränderungen sichtbar werden. Verbesserte Körperhaltung und Muskelaktivierung (Phase A bis C) führen bereits zu einem flacheren Aussehen. Allerdings führen bewusstere Ernährungsgewohnheiten zu schnelleren und sichtbareren Ergebnissen.
 
-### Was passiert, wenn ich einen Tag trainiere?
+### Was passiert, wenn ich einen Tag nicht trainiere?
 
 Ein einzelner verpasster Tag ist nicht problematisch. Ihre Ergebnisse hängen von der Konsistenz über den gesamten Monat ab. Versuchen Sie, maximal einen Tag pro Woche auszulassen, um Kontinuität zu wahren. Wenn Sie einen Tag verpassen, trainieren Sie einfach am nächsten Tag weiter.
 
 ### Halten die Ergebnisse nach den 30 Tagen an?
 
-Ja, wenn Sie BellyOff weiternutzen oder alternative Bauchtraining durchführen. Muskeln, die Sie aufbauen, bleiben für Wochen aktiv. Die verbesserte Körperhaltung und das Atemverständnis bleiben sogar länger. Nach 30 Tagen können Sie zu einem 4- bis 5-Tage-Rhythmus wechseln, um die Ergebnisse zu halten.
+Ja, wenn Sie BellyOff weiternutzen oder alternatives Bauchtraining durchführen. Muskeln, die Sie aufbauen, bleiben für Wochen aktiv. Die verbesserte Körperhaltung und das Atemverständnis bleiben sogar länger. Nach 30 Tagen können Sie zu einem 4- bis 5-Tage-Rhythmus wechseln, um die Ergebnisse zu halten.
 
 ## Starten Sie Ihre 30-Tage-Reise heute
 

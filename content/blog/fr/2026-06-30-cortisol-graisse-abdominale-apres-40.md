@@ -61,7 +61,7 @@ Créez une routine du soir : évitez les écrans une heure avant le coucher, gar
 
 L'exercice régulier réduit le cortisol et renforce la masse musculaire. Cependant, l'intensité compte. Un exercice trop intense et prolongé sans récupération peut augmenter le cortisol.
 
-Les séances courtes et ciblées, comme celles proposées par BellyOff, offrent l'équilibre idéal : 10 minutes quotidiennes qui respectent votre corps tout en donnant des résultats visibles. L'app utilise une approche progressive en trois phases : la Phase A (respiration) pour calmer le système nerveux, la Phase B (posture) pour renforcer le noyau profond, et la Phase C (mouvement) pour mobiliser les muscles abdominaux.
+Les séances courtes et ciblées, comme celles proposées par BellyOff, offrent l'équilibre idéal : 10 minutes quotidiennes qui respectent votre corps tout en donnant des résultats visibles. L'app utilise une approche progressive en trois phases : la Phase A (respiration) pour calmer le système nerveux, la Phase B (posture) pour renforcer le core profond, et la Phase C (mouvement) pour mobiliser les muscles abdominaux.
 
 ### Nutrition intelligente
 
@@ -71,7 +71,7 @@ Limitez la caféine en excès, l'alcool et les sucres rapides, qui maintiennent 
 
 ## Le rôle de l'activité physique douce mais cohérente
 
-Les séances longues et épuisantes peuvent créer un cortisol encore plus élevé. À la place, privilégiez la cohérence : mieux vaut 10 minutes chaque jour qu'une heure une fois par semaine.
+Les séances longues et épuisantes peuvent créer un cortisol encore plus élevé. À la place, privilégiez la régularité : mieux vaut 10 minutes chaque jour qu'une heure une fois par semaine.
 
 BellyOff a été conçu précisément pour ce besoin. Chaque session cible les défis spécifiques après 40 ans : vous travaillez votre sangle abdominale sans surcharger votre système nerveux. Cette approche respectueuse permet à votre cortisol de baisser progressivement tout en renforçant vos muscles profonds.
 
@@ -93,7 +93,7 @@ Oui, après 40 ans, les changements hormonaux affectent chaque personne différe
 
 ### Puis-je combiner BellyOff avec d'autres exercices ?
 
-Absolument. BellyOff pose une base de 10 minutes non fatigante. Vous pouvez ajouter de la marche, du yoga ou d'autres activités sans risque de surcharge cortisol. L'important est d'écouter votre corps et de maintenir un équilibre.
+Absolument. BellyOff pose une base de 10 minutes non fatigante. Vous pouvez ajouter de la marche, du yoga ou d'autres activités sans risque de surcharge en cortisol. L'important est d'écouter votre corps et de maintenir un équilibre.
 
 ### Le régime seul peut-il résoudre le problème de graisse abdominale liée au cortisol ?
 

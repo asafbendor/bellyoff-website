@@ -49,7 +49,7 @@ Die Lösung liegt nicht in Willenskraft allein, sondern in der Umgestaltung dies
 
 Wussten Sie, dass Ihre Körperhaltung Ihre Gedanken beeinflusst? Das funktioniert auch umgekehrt. Wer sich selbst kritisiert, neigt zu einer zusammengesunkenen Haltung - und dies verstärkt wiederum negative Gedanken. Diese schlechte Haltung behindert auch die Atmung und schwächt die Bauchmuskulatur.
 
-Hier setzt die Phase B (Postur) von BellyOff an: Durch bewusste Körperhaltungskorrektur kann die Geist-Körper-Verbindung direkt verbessert werden.
+Hier setzt die Phase B (Haltung) von BellyOff an: Durch bewusste Körperhaltungskorrektur kann die Geist-Körper-Verbindung direkt verbessert werden.
 
 ---
 
@@ -59,13 +59,13 @@ Hier setzt die Phase B (Postur) von BellyOff an: Durch bewusste Körperhaltungsk
 
 Die Atmung ist die Brücke zwischen unbewusstem und bewusstem Denken. Tiefe, langsame Atmung senkt Cortisol und aktiviert das Parasympathikus-Nervensystem (Entspannung). Schon 10 Minuten tägliche Atemarbeit kann den Cortisolspiegel um bis zu 25% senken.
 
-BellyOff nutzt in Phase A spezielle Atemtechniken, die nicht nur den Bauch aktivieren, sondern auch Ihren mentalen Zustand sofort beruhigen. Dies ist kein Zufall - es ist neuroendokrinologie.
+BellyOff nutzt in Phase A spezielle Atemtechniken, die nicht nur den Bauch aktivieren, sondern auch Ihren mentalen Zustand sofort beruhigen. Dies ist kein Zufall - es ist Neuroendokrinologie.
 
-### Phase B: Postur als mentaler Anker
+### Phase B: Haltung als mentaler Anker
 
 Aufrechte Körperhaltung ist mehr als nur äußerlich sauberes Aussehen. Sie aktiviert das Selbstvertrauens-System des Gehirns. Wer aufrecht sitzt, denkt positiver und hat weniger Bauchfett. Studien zeigen, dass bessere Haltung auch die Stoffwechselrate um etwa 10% erhöht.
 
-In Phase B von BellyOff konzentrieren Sie sich auf kleine, bewusste Posturkorrektionen, die sich langfristig zu großen Veränderungen addieren.
+In Phase B von BellyOff konzentrieren Sie sich auf kleine, bewusste Haltungskorrekturen, die sich langfristig zu großen Veränderungen addieren.
 
 ### Phase C: Zielgerichtete Bewegung als Affirmation
 
@@ -98,7 +98,7 @@ Essen Sie bewusst. Setzen Sie sich hin, kauen Sie langsam, und genießen Sie. Di
 
 BellyOff wurde speziell für Menschen ab 40 entwickelt, die verstehen, dass bloße Sit-ups nicht ausreichen. Die App integriert alle drei Phasen in nur 10 Minuten täglich und verbindet Atem, Haltung und Bewegung in einem psychologisch abgestimmten Programm.
 
-Die tägliche Praxis schafft neue neuronale Wege. Sie trainieren nicht nur Ihre Bauchmuskeln, sondern auch Ihr Gehirn, um Stress anders zu reagieren.
+Die tägliche Praxis schafft neue neuronale Wege. Sie trainieren nicht nur Ihre Bauchmuskeln, sondern auch Ihr Gehirn, auf Stress anders zu reagieren.
 
 ---
 

@@ -12,13 +12,13 @@ image_caption: "Un défi 30 jours fonctionne quand chaque semaine demande un peu
 
 # Que se passe-t-il pendant 30 jours de réduction du ventre : à quoi s'attendre chaque semaine
 
-Pendant 30 jours de réduction du ventre, votre corps traverse une transformation progressive et mesurable. La première semaine apporte des améliorations respiratoires et de la conscience corporelle. La deuxième semaine renforce votre posture et votre engagement abdominal. La troisième semaine intensifie vos mouvements et votre endurance. La quatrième semaine révèle les résultats visibles : une silhouette plus fine, plus de tonus et une meilleure confiance. Avec une approche structurée comme celle de BellyOff, ces progrès suivent un pattern prévisible basé sur la 3-phase method, permettant à chacun de 40 ans et plus de constater son évolution semaine après semaine.
+Pendant 30 jours de réduction du ventre, votre corps traverse une transformation progressive et mesurable. La première semaine apporte des améliorations respiratoires et de la conscience corporelle. La deuxième semaine renforce votre posture et votre engagement abdominal. La troisième semaine intensifie vos mouvements et votre endurance. La quatrième semaine révèle les résultats visibles : une silhouette plus fine, plus de tonus et une meilleure confiance. Avec une approche structurée comme celle de BellyOff, ces progrès suivent un pattern prévisible basé sur la méthode en 3 phases, permettant à chacun de 40 ans et plus de constater son évolution semaine après semaine.
 
 ## Semaine 1 : Fondations et prise de conscience
 
 ### La respiration : votre première victoire
 
-La première semaine se concentre sur la Phase A breathing, qui établit les fondations. Vous apprendrez à respirer profondément, ce qui augmente l'oxygénation et calme votre système nerveux. Cette respiration consciente active naturellement les muscles abdominaux profonds sans effort excessif.
+La première semaine se concentre sur la Phase A (respiration), qui établit les fondations. Vous apprendrez à respirer profondément, ce qui augmente l'oxygénation et calme votre système nerveux. Cette respiration consciente active naturellement les muscles abdominaux profonds sans effort excessif.
 
 Attendez-vous à :
 
@@ -50,9 +50,9 @@ Cette phase vous enseignera à vous ancrer au sol, ce qui transfère le contrôl
 
 ## Semaine 3 : Intensification du mouvement
 
-### Phase C movement : activation musculaire
+### Phase C (mouvement) : activation musculaire
 
-À la troisième semaine, BellyOff introduit la Phase C movement, qui combine respiration et posture avec des mouvements dynamiques ciblés. Ces exercices sont conçus pour les adultes 40 et plus, respectant vos articulations tout en activant votre zone abdominale efficacement.
+À la troisième semaine, BellyOff introduit la Phase C (mouvement), qui combine respiration et posture avec des mouvements dynamiques ciblés. Ces exercices sont conçus pour les adultes de 40 ans et plus, respectant vos articulations tout en activant votre zone abdominale efficacement.
 
 Attendez-vous à :
 
@@ -86,7 +86,7 @@ Le plus important : vous êtes maintenant équipé des outils pour continuer. Be
 
 ### Cohérence plutôt que perfection
 
-Les résultats les plus rapides viennent de la pratique quotidienne. Même si vous sautez un jour, recommencez simplement le lendemain. L'accumulation des jours cohérents crée la transformation.
+Les résultats les plus rapides viennent de la pratique quotidienne. Même si vous sautez un jour, recommencez simplement le lendemain. L'accumulation de jours réguliers crée la transformation.
 
 ### Alimentation et mode de vie
 
@@ -118,7 +118,7 @@ BellyOff se concentre sur la tonification et la réduction du ventre plutôt que
 
 ### Les 10 minutes quotidiennes suffisent-elles pour voir des changements réels ?
 
-Oui. Les 10 minutes de BellyOff sont concentrées et efficaces, conçues spécifiquement pour les adultes 40 et plus. La qualité du mouvement prime sur la durée. La cohérence quotidienne produit davantage que des séances longues et irrégulières.
+Oui. Les 10 minutes de BellyOff sont concentrées et efficaces, conçues spécifiquement pour les adultes de 40 ans et plus. La qualité du mouvement prime sur la durée. La cohérence quotidienne produit davantage que des séances longues et irrégulières.
 
 ### Puis-je continuer après 30 jours ou dois-je prendre une pause ?
 
@@ -126,7 +126,7 @@ Continuez sans pause. Après 30 jours, vous pouvez explorer de nouveaux défis o
 
 ### Existe-t-il des exercices que je dois éviter si j'ai une blessure au dos ?
 
-La 3-phase method de BellyOff est conçue pour renforcer et protéger votre dos, pas le stresser. Si vous avez une blessure ou une condition médicale, consultez votre médecin avant de commencer. BellyOff s'adapte à de nombreux niveaux de fitness et de capacités.
+La méthode en 3 phases de BellyOff est conçue pour renforcer et protéger votre dos, pas le stresser. Si vous avez une blessure ou une condition médicale, consultez votre médecin avant de commencer. BellyOff s'adapte à de nombreux niveaux de fitness et de capacités.
 
 ## Commencez votre transformation
 

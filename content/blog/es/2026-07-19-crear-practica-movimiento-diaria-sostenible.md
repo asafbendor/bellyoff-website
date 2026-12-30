@@ -40,7 +40,7 @@ Escribe tu razón principal y colócala donde la veas a menudo. Este recordatori
 
 No necesitas una hora en el gimnasio para ver resultados. Estudios recientes demuestran que 10 minutos de movimiento consistente generan cambios positivos en el cuerpo y la mente. BellyOff aprovecha este conocimiento, ofreciendo sesiones breves que se ajustan a vidas ocupadas.
 
-La ventaja psicológica es enorme: 10 minutos parece alcanzable, por lo que es más probable que lo hagas incluso en días ajetreados. Esto construye momento y confianza.
+La ventaja psicológica es enorme: 10 minutos parece alcanzable, por lo que es más probable que lo hagas incluso en días ajetreados. Esto construye impulso y confianza.
 
 ### Elige un horario fijo
 
@@ -64,7 +64,7 @@ Dedica los primeros minutos a conexiones respiratorias profundas. Esta fase esta
 
 ### Fase B: Conciencia postural
 
-Una buena postura no es solo sobre verse bien; es sobre funcionar bien. Después de los 40, muchas personas han pasado años sentadas, lo que afecta la alineación espinal y la salud general.
+Una buena postura no se trata solo de verse bien; se trata de funcionar bien. Después de los 40, muchas personas han pasado años sentadas, lo que afecta la alineación espinal y la salud general.
 
 La Fase B de BellyOff te enseña a reconocer y corregir patrones posturales, lo que prepara tu cuerpo para movimientos más desafiantes sin riesgo de lesión.
 
@@ -84,13 +84,13 @@ Considera usar una simple aplicación de rastreo o un calendario marcado: ver un
 
 ### Celebra las pequeñas victorias
 
-No esperes a resultados dramáticos para sentirte bien. Celebra cada semana completada, cómo te sientes después de moverte y cambios sutiles como mejor sueño o más energía.
+No esperes a ver resultados dramáticos para sentirte bien. Celebra cada semana completada, cómo te sientes después de moverte y cambios sutiles como mejor sueño o más energía.
 
 Estos pequeños reconocimientos refuerzan la identidad de alguien que practica movimiento diario, no alguien que "intenta" hacerlo.
 
 ### Ajusta cuando sea necesario
 
-La vida cambia, y tu práctica también debería cambiar ocasionalmente. Si 10 minutos se siente demasiado un día, haz 5. Si quieres más desafío, agrega otro ciclo.
+La vida cambia, y tu práctica también debería cambiar ocasionalmente. Si 10 minutos te parecen demasiado un día, haz 5. Si quieres más desafío, agrega otro ciclo.
 
 La flexibilidad dentro de la consistencia es lo que hace que los hábitos perduren.
 
@@ -104,7 +104,7 @@ La perfección no existe. Si pierdes un día, simplemente regresa al día siguie
 
 No. Un espacio abierto y tu propio cuerpo son suficientes para empezar. A medida que avances, una colchoneta de yoga es útil, pero no es imprescindible.
 
-### ¿Cuánto tiempo antes de ver resultados?
+### ¿Cuánto tiempo pasa antes de ver resultados?
 
 La mayoría de las personas notan cambios en la energía y el humor dentro de una semana. Los cambios físicos visibles generalmente toman de 4 a 8 semanas de consistencia, dependiendo de tu punto de partida y otros factores de estilo de vida.
 

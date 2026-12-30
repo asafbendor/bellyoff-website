@@ -46,7 +46,7 @@ Menschen mit viel Organfett haben ein deutlich höheres Risiko für metabolische
 
 ### Warum es mit dem Alter zunimmt
 
-Nach 40 sinkt der Hormonspiegel (Östrogen bei Frauen, Testosteron bei Männern und allen Geschlechtern), und der Stoffwechsel verlangsamt sich natürlicherweise. Der Körper neigt dazu, Fett eher im Bauchraum einzulagern. Gleichzeitig verlieren Sie ohne gezieltes Training täglich etwa 0,5 bis 1 Prozent Muskelmasse. Weniger Muskel bedeutet einen langsameren Grundumsatz und mehr Gewichtszunahme.
+Nach 40 sinkt der Hormonspiegel (Östrogen bei Frauen, Testosteron bei Männern und allen Geschlechtern), und der Stoffwechsel verlangsamt sich natürlicherweise. Der Körper neigt dazu, Fett eher im Bauchraum einzulagern. Gleichzeitig verlieren Sie ohne gezieltes Training täglich etwa 0,5 bis 1 Prozent Muskelmasse. Weniger Muskelmasse bedeutet einen langsameren Grundumsatz und mehr Gewichtszunahme.
 
 
 ## Wie Sie die beiden Fettarten unterscheiden
@@ -72,7 +72,7 @@ Kurze, intensive Bewegung ist am wirksamsten gegen viszerales Fett. Studien zeig
 
 ### Ernährung anpassen
 
-Reduzieren Sie verarbeitete Lebensmittel, Zucker und Alkohol, die direkt zur Fetteinlagerung im Bauch beitragen. Erhöhen Sie Ihren Proteinkonsum, um Muskelmasse zu erhalten. Ballaststoffe und fermentierten Lebensmittel unterstützen die Darmgesundheit und den Stoffwechsel.
+Reduzieren Sie verarbeitete Lebensmittel, Zucker und Alkohol, die direkt zur Fetteinlagerung im Bauch beitragen. Erhöhen Sie Ihren Proteinkonsum, um Muskelmasse zu erhalten. Ballaststoffe und fermentierte Lebensmittel unterstützen die Darmgesundheit und den Stoffwechsel.
 
 ### Schlaf und Stressabbau
 
@@ -107,4 +107,4 @@ Diät hilft, aber Bewegung ist der Hauptfaktor. Die Kombination aus leichtem Kal
 
 Jetzt verstehen Sie, warum nicht nur das sichtbare Bauchfett ein Problem ist. Das Organfett birgt echte Gesundheitsrisiken, die Sie gezielt reduzieren können. Mit nur 10 Minuten täglich ist es möglich, viszerales Fett abzubauen und Ihre Gesundheit zu verbessern.
 
-Laden Sie BellyOff kostenlos herunter und beginnen Sie mit der Phase A Atemübungen. Viele Nutzer berichten bereits nach zwei Wochen von spürbaren Verbesserungen und einem flacheren Bauch. Ihre Gesundheit dankt es Ihnen.
+Laden Sie BellyOff kostenlos herunter und beginnen Sie mit den Phase-A-Atemübungen. Viele Nutzer berichten bereits nach zwei Wochen von spürbaren Verbesserungen und einem flacheren Bauch. Ihre Gesundheit dankt es Ihnen.

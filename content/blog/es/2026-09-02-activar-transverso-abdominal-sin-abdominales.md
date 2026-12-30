@@ -12,7 +12,7 @@ image_caption: "Los ejercicios de transverso abdominal empiezan con una mano en 
 
 ## ¿Cómo activar el transverso abdominal sin hacer abdominales?
 
-El transverso abdominal es el músculo más profundo de tu zona central, y la buena noticia es que no necesitas hacer crunches para activarlo. En realidad, los ejercicios tradicionales de abdominales suelen trabajar músculos más superficiales. La clave está en la respiración consciente, la postura correcta y movimientos específicos que comprometen este músculo profundo de forma aislada. Con técnicas simples que puedes hacer en casa durante solo 10 minutos diarios, puedes fortalecer el transverso abdominal y notar cambios reales en tu cintura. Este enfoque es especialmente efectivo para personas mayores de 40 años, ya que respeta la biomecánica de tu cuerpo y evita la tensión innecesaria en el cuello y la espalda.
+El transverso abdominal es el músculo más profundo de tu zona central, y la buena noticia es que no necesitas hacer crunches para activarlo. En realidad, los ejercicios tradicionales de abdominales suelen trabajar músculos más superficiales. La clave está en la respiración consciente, la postura correcta y movimientos específicos que activan este músculo profundo de forma aislada. Con técnicas simples que puedes hacer en casa durante solo 10 minutos diarios, puedes fortalecer el transverso abdominal y notar cambios reales en tu cintura. Este enfoque es especialmente efectivo para personas mayores de 40 años, ya que respeta la biomecánica de tu cuerpo y evita la tensión innecesaria en el cuello y la espalda.
 
 ## ¿Por qué es importante el transverso abdominal?
 
@@ -45,17 +45,17 @@ Esta es la base de la Fase A de nuestro método en BellyOff: la respiración int
 
 ## Fase B: Postura para mantener la activación
 
-La postura es tu aliada invisible. Cuando corriges tu alineación, tu transverso abdominal trabaja constantemente sin que tengas que pensar en ello. Muchas personas mayores de 40 se desmoralizan hacia adelante, lo que debilita el núcleo.
+La postura es tu aliada invisible. Cuando corriges tu alineación, tu transverso abdominal trabaja constantemente sin que tengas que pensar en ello. Muchas personas mayores de 40 se encorvan hacia adelante, lo que debilita el núcleo.
 
 ### Alineación de la cabeza y los hombros
 
-Imagina que una cuerda invisible tira de la parte superior de tu cabeza hacia el techo. Tus hombros deben estar relajados hacia atrás y hacia abajo, no elevados hacia las orejas. Tu barbilla debe estar paralela al suelo. Esta posición aactiva automáticamente tu transverso abdominal porque el cuerpo busca estabilidad.
+Imagina que una cuerda invisible tira de la parte superior de tu cabeza hacia el techo. Tus hombros deben estar relajados hacia atrás y hacia abajo, no elevados hacia las orejas. Tu barbilla debe estar paralela al suelo. Esta posición activa automáticamente tu transverso abdominal porque el cuerpo busca estabilidad.
 
 ### Posición neutra de la pelvis
 
 Tu pelvis debe estar en una posición neutral, no inclinada hacia adelante ni hacia atrás. Colócate de pie contra una pared con los talones a 15 centímetros de la pared. Debe haber un espacio pequeño entre tu espalda baja y la pared (no plano, no excesivamente arqueado). Mantén esta alineación durante tus actividades diarias.
 
-La Fase B en BellyOff se enfoca precisamente en esto: entrenar tu cuerpo a mantener la postura correcta para una activación transversal continua.
+La Fase B en BellyOff se enfoca precisamente en esto: entrenar tu cuerpo a mantener la postura correcta para una activación continua del transverso.
 
 ## Fase C: Movimientos suaves para fortalecer
 
@@ -67,7 +67,7 @@ De pie con buena postura, levanta lentamente una rodilla hacia el pecho mientras
 
 ### Planchas modificadas
 
-Si los crunches son incómodos, las planchas son tu mejor opción. Apoya los antebrazos en el suelo con los codos directamente bajo los hombros. Mantén tu cuerpo en línea recta desde la cabeza hasta los talones. Contrae tu núcleo con la técnica de respiración que aprendiste. Mantén la posición durante 15-30 segundos. Descanso y repite 3 veces. No necesitas aguantar largos períodos: la calidad importa más que la cantidad.
+Si los crunches son incómodos, las planchas son tu mejor opción. Apoya los antebrazos en el suelo con los codos directamente bajo los hombros. Mantén tu cuerpo en línea recta desde la cabeza hasta los talones. Contrae tu núcleo con la técnica de respiración que aprendiste. Mantén la posición durante 15-30 segundos. Descansa y repite 3 veces. No necesitas aguantar largos períodos: la calidad importa más que la cantidad.
 
 ### Elevaciones de pelvis
 
@@ -81,13 +81,13 @@ Dedica 2-3 minutos a la respiración diafragmática consciente, 2-3 minutos a ma
 
 ## FAQ
 
-### ¿Cuánto tiempo antes de ver resultados?
+### ¿Cuánto tiempo pasa antes de ver resultados?
 
 La mayoría de las personas notan cambios en su postura y cómo se sienten en 2-3 semanas de práctica diaria. Los cambios visibles en la cintura suelen aparecer entre 4-8 semanas, dependiendo de tu punto de partida y consistencia. Lo importante es que el cambio comienza inmediatamente a nivel muscular, incluso si no es visible de inmediato.
 
 ### ¿Es seguro para personas con problemas de espalda?
 
-Sí, activar el transverso abdominal es una de las mejores cosas que puedes hacer para la salud de la espalda. De hecho, muchos fisioterapeutas recomiendan exactamente estas técnicas. Si tienes una condición específica, consulta con tu médico, pero la respiración consciante y la postura correcta raramente causan problemas.
+Sí, activar el transverso abdominal es una de las mejores cosas que puedes hacer para la salud de la espalda. De hecho, muchos fisioterapeutas recomiendan exactamente estas técnicas. Si tienes una condición específica, consulta con tu médico, pero la respiración consciente y la postura correcta raramente causan problemas.
 
 ### ¿Necesito equipo especial?
 

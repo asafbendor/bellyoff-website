@@ -20,7 +20,7 @@ The hormonal shifts of midlife amplify this effect. Estrogen and testosterone le
 
 ### What Cortisol Does to Your Body
 
-Cortisol serves an important purpose when you face a genuine threat: it energizes your muscles and sharpens your mind. However, chronic stress keeps cortisol elevated throughout the day, which leads to several problematic changes. Your metabolism slows, your hunger hormones become unbalanced, and your body actively preferentially stores fat in the abdominal region.
+Cortisol serves an important purpose when you face a genuine threat: it energizes your muscles and sharpens your mind. However, chronic stress keeps cortisol elevated throughout the day, which leads to several problematic changes. Your metabolism slows, your hunger hormones become unbalanced, and your body actively and preferentially stores fat in the abdominal region.
 
 The belly is particularly sensitive to cortisol because fat cells there have more cortisol receptors than elsewhere on your body. Think of it as your abdomen being a magnet for stress-related weight gain. Over months and years, this compounds into visible, stubborn belly fat.
 

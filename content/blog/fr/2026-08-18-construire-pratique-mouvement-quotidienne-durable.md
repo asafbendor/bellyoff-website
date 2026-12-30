@@ -78,7 +78,7 @@ Il y aura des jours où vous n'aurez vraiment pas envie de bouger. C'est normal 
 
 ## Comment rester motivé sur la durée
 
-La motivation initiale diminue naturellement après quelques semaines. C'est pourquoi vous avez besoin d'une raison plus profonde que "avoir un ventre plat". Posez-vous : pourquoi faites-vous cela ? Pour avoir plus d'énergie ? Pour vous sentir plus confiant ? Pour rester actif et indépendant en vieillissant ?
+La motivation initiale diminue naturellement après quelques semaines. C'est pourquoi vous avez besoin d'une raison plus profonde que "avoir un ventre plat". Posez-vous la question : pourquoi faites-vous cela ? Pour avoir plus d'énergie ? Pour vous sentir plus confiant ? Pour rester actif et indépendant en vieillissant ?
 
 Reliez votre pratique quotidienne à vos valeurs personnelles. Quand vous savez pourquoi vous le faites, les 10 minutes quotidiennes deviennent un acte d'amour envers vous-même, pas une corvée.
 

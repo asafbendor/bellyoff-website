@@ -7,7 +7,7 @@ excerpt: "El nervio vago controla funciones digestivas y metabólicas clave. Act
 slug: "nervio-vago-grasa-abdominal"
 image: "/blog/vagus-nerve-belly-fat-2.jpg"
 image_alt: "nervio vago: una mujer sentada con las piernas cruzadas en el sofá, ojos cerrados, una mano sobre la parte alta del pecho"
-image_caption: "El nervio vago es el interruptor que una exhalación larga pasa de estrés a recuperación."
+image_caption: "El nervio vago es el interruptor que una exhalación larga activa para pasar de estrés a recuperación."
 ---
 
 ## ¿Cómo activa el nervio vago la reducción de grasa abdominal?
@@ -38,7 +38,7 @@ Cuando el nervio vago funciona óptimamente, estas funciones se sincronizan para
 
 ### Respiración diafragmática profunda
 
-La respiración diafragmática es la técnica más directa para activar el nervio vago. Al respirar profundamente desde el diafragma (el músculo debajo de los pulmones), estiras el nervio vago, activando directamente la respuesta parasimpática. Esta técnica es la base de la Fase A Breathing en el método de tres fases que utiliza BellyOff para optimizar la reducción de grasa abdominal.
+La respiración diafragmática es la técnica más directa para activar el nervio vago. Al respirar profundamente desde el diafragma (el músculo debajo de los pulmones), estiras el nervio vago, activando directamente la respuesta parasimpática. Esta técnica es la base de la Fase A (respiración) en el método de tres fases que utiliza BellyOff para optimizar la reducción de grasa abdominal.
 
 Practica inhalando lentamente durante 4 segundos, reteniendo el aire 2 segundos, y exhalando durante 6 segundos. Esta proporción (4-2-6) es especialmente efectiva porque la exhalación prolongada amplifica la activación del nervio vago. Realiza esto durante 5 a 10 minutos al día, preferiblemente por la mañana para preparar tu metabolismo para el día.
 
@@ -50,7 +50,7 @@ La respiración en caja implica inhalar, retener, exhalar y retener nuevamente, 
 
 ### Fase B: Postura alineada
 
-Además de la respiración, la postura juega un papel crucial en la estimulación del nervio vago. Cuando te sientas o pararse con la espalda recta y el pecho abierto, activas naturalmente el nervio vago de manera más eficiente. Una postura encorvada, común en personas que trabajan sentadas, comprime los órganos abdominales y obstaculiza tanto la digestión como la función óptima del nervio vago.
+Además de la respiración, la postura juega un papel crucial en la estimulación del nervio vago. Cuando te sientas o te paras con la espalda recta y el pecho abierto, activas naturalmente el nervio vago de manera más eficiente. Una postura encorvada, común en personas que trabajan sentadas, comprime los órganos abdominales y obstaculiza tanto la digestión como la función óptima del nervio vago.
 
 ### Fase C: Movimiento consciente
 
@@ -74,7 +74,7 @@ Después de 4 a 6 semanas de práctica consistente, notarás cambios en tu diges
 
 ## FAQ
 
-### ¿Cuánto tiempo tarda en verse resultados activando el nervio vago?
+### ¿Cuánto tiempo tardan en verse resultadoss activando el nervio vago?
 
 Los primeros cambios en la digestión y el estrés pueden notarse en 1 a 2 semanas. Sin embargo, los cambios visibles en la reducción de grasa abdominal generalmente aparecen después de 4 a 6 semanas de práctica diaria consistente, especialmente cuando se combinan técnicas de respiración, postura y movimiento como en el programa de BellyOff.
 

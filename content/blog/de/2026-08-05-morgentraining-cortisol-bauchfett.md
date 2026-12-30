@@ -42,11 +42,11 @@ Ein kurzes Morgentraining aktiviert den Metabolismus für den ganzen Tag. Der K�
 
 Abendliches Training kann dagegen den Cortisolspiegel zu spät erhöhen und damit den natürlichen Abfall in der Nacht stören. Das führt zu schlechterem Schlaf und einem höheren Cortisolspiegel am nächsten Morgen - ein Teufelskreis.
 
-### Die Rolle der Zirkadianrhythmen
+### Die Rolle der zirkadianen Rhythmen
 
 Der menschliche Körper folgt biologischen Rhythmen, die von der inneren Uhr gesteuert werden. Cortisol sollte morgens hoch sein und abends fallen. Wer regelmäßig morgens trainiert, verstärkt diese natürliche Kurve und unterstützt damit gleichzeitig den Schlaf-Wach-Rhythmus.
 
-Bei Menschen ab 40 Jahren werden diese Rhythmen often unregelmäßiger. Morgentraining wirkt wie ein "Neustarten" der biologischen Uhr und hilft, den Hormonhaushalt zu stabilisieren.
+Bei Menschen ab 40 Jahren werden diese Rhythmen oft unregelmäßiger. Morgentraining wirkt wie ein "Neustarten" der biologischen Uhr und hilft, den Hormonhaushalt zu stabilisieren.
 
 ## BellyOff: Gezieltes Morgentraining für Bauchfettreduktion
 
@@ -60,7 +60,7 @@ Die BellyOff-App nutzt ein bewährtes 3-Phasen-System, das speziell für schnell
 
 ### 10 Minuten: Die ideale Trainingslänge
 
-Studien zeigen, dass 10 Minuten intensives Training morgens genauso wirksam ist wie 30 Minuten gemäßigtes Training abends. Der Grund: Die frühe Tageszeit und die kurze, fokussierte Intensität führen zu optimalen Hormonreaktionen. BellyOff nutzt genau diese Zeitfenster, um maximale Ergebnisse mit minimalem Aufwand zu erreichen.
+Studien zeigen, dass 10 Minuten intensives Training morgens genauso wirksam sind wie 30 Minuten gemäßigtes Training abends. Der Grund: Die frühe Tageszeit und die kurze, fokussierte Intensität führen zu optimalen Hormonreaktionen. BellyOff nutzt genau diese Zeitfenster, um maximale Ergebnisse mit minimalem Aufwand zu erreichen.
 
 Menschen ab 40 Jahren profitieren besonders von dieser Effizienz, da längere Trainingseinheiten oft zu Übertraining und erhöhtem Cortisolspiegel führen können.
 
@@ -68,7 +68,7 @@ Menschen ab 40 Jahren profitieren besonders von dieser Effizienz, da längere Tr
 
 ### Die erste Woche: Gewöhnung
 
-Beginnen Sie sanft. Die erste Woche ist mehr eine Anpassungsphase für deinen Körper. Trainieren Sie direkt nach dem Aufwachen, bevor der Tag stressig wird. Das signalisiert dem Körper kontrollierte Aktivität statt Notfall-Stress.
+Beginnen Sie sanft. Die erste Woche ist mehr eine Anpassungsphase für Ihren Körper. Trainieren Sie direkt nach dem Aufwachen, bevor der Tag stressig wird. Das signalisiert dem Körper kontrollierte Aktivität statt Notfall-Stress.
 
 ### Konsistenz schlägt Intensität
 
@@ -90,11 +90,11 @@ Für Nachtschichtarbeiter verschiebt sich der Cortisolrhythmus. Idealer wäre da
 
 ### Wie lange dauert es, bis sich der Cortisolspiegel stabilisiert?
 
-Die erste Woche zeigt erste Effekte auf Schlaf und Energie. Nach 3-4 Wochen sieht man messbare Veränderungen beim Stresslevel. Sichtbare Bauchfettreduktion tritt usually nach 6-8 Wochen regelmäßigen Trainings auf.
+Die erste Woche zeigt erste Effekte auf Schlaf und Energie. Nach 3-4 Wochen sieht man messbare Veränderungen beim Stresslevel. Sichtbare Bauchfettreduktion tritt normalerweise nach 6-8 Wochen regelmäßigen Trainings auf.
 
 ### Ist Morgentraining auch für Anfänger geeignet?
 
-Ja, absolut. BellyOff wurde speziell für Menschen ab 40 Jahren entwickelt, auch ohne Trainungserfahrung. Die Phase-A-Atmung ist besonders für Anfänger zugänglich und sorgt schon für erste positive Cortisoleffekte.
+Ja, absolut. BellyOff wurde speziell für Menschen ab 40 Jahren entwickelt, auch ohne Trainingserfahrung. Die Phase-A-Atmung ist besonders für Anfänger zugänglich und sorgt schon für erste positive Cortisoleffekte.
 
 ## Fazit: Der erste Schritt zur Cortisolkontrolle
 

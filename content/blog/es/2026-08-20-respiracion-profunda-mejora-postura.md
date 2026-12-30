@@ -50,7 +50,7 @@ En la Fase C, combinas la respiración profunda con movimientos ligeros que toni
 
 - Reducción de la tensión en cuello y hombros
 - Mejor flujo sanguíneo y oxigenación de los órganos
-- Aparencia más esbelta y segura
+- Apariencia más esbelta y segura
 - Menor dolor de espalda baja
 - Aumento de la confianza y la energía
 - Mejor digestión y movimiento intestinal
@@ -62,7 +62,7 @@ Una postura correcta también mejora tu presencia en reuniones de trabajo, conve
 
 No necesitas equipo especial ni mucho tiempo. Simplemente encuentra un lugar tranquilo, siéntate en una silla con la espalda apoyada y practica la respiración diafragmática durante 5 minutos. Enfócate en sentir cómo tu abdomen se expande y se contrae, no en lograr la "postura perfecta".
 
-Muchas personas descubren que la app BellyOff facilita este proceso con guías de audio que te acompañan a través de la respiración y movimientos suave. La mayoría de usuarios reportan cambios visibles en su postura dentro de las primeras dos semanas de uso consistente.
+Muchas personas descubren que la app BellyOff facilita este proceso con guías de audio que te acompañan a través de la respiración y movimientos suaves. La mayoría de usuarios reportan cambios visibles en su postura dentro de las primeras dos semanas de uso consistente.
 
 La clave es la consistencia, no la intensidad. Diez minutos cada mañana son suficientes para transformar tu postura y tu confianza.
 

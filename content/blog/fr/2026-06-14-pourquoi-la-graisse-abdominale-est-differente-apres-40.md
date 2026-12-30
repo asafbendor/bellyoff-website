@@ -24,7 +24,7 @@ L'exercice à haute intensité - paradoxalement - aggrave les choses. L'entraîn
 
 L'antéversion du bassin est une rotation vers l'avant du bassin causée par la position assise prolongée, des fessiers faibles et des fléchisseurs de hanche tendus. Elle crée une lordose lombaire qui pousse le ventre vers l'avant.
 
-Les études suggèrent que corriger l'antéversion du bassin seul peut réduire visuellement la protrusion abdominale de 2 à 4 cm sans aucune perte de graisse.
+Les études suggèrent que corriger l'antéversion du bassin peut à lui seul réduire visuellement la protrusion abdominale de 2 à 4 cm sans aucune perte de graisse.
 
 ### 3. Muscles profonds du tronc désactivés
 
@@ -38,7 +38,7 @@ Les abdominaux et crunchs n'activent pas le TVA - ils travaillent le droit de l'
 2. **Correction posturale** - libère les fléchisseurs de hanche et remet le bassin en position
 3. **Mouvement somatique** - mouvement à faible intensité qui construit des habitudes posturales sans élever le cortisol
 
-Dix minutes de cela quotidiennement produit des changements visibles et mesurables en 4 à 6 semaines.
+Dix minutes de cela quotidiennement produisent des changements visibles et mesurables en 4 à 6 semaines.
 
 ## Questions fréquentes
 
@@ -48,5 +48,5 @@ R: L'alimentation est importante, mais l'approche décrite ici traite la protrus
 **Q: Combien de temps avant de voir des résultats?**
 R: Les améliorations posturales apparaissent généralement dans les 2 à 3 semaines. La réduction abdominale visible devient généralement perceptible après 4 à 6 semaines de pratique quotidienne.
 
-**Q: Est-ce sûr pour les personnes souffrant de douleurs dorsales?**
+**Q: Est-ce sûr pour les personnes souffrant de douleurs dorsales ?**
 R: Oui. L'approche évite spécifiquement la compression vertébrale. La correction posturale en Phase B réduit souvent les douleurs lombaires comme effet secondaire.

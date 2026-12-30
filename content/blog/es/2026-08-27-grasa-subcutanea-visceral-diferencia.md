@@ -32,7 +32,7 @@ Mientras que el exceso de grasa subcutánea puede afectar la movilidad y la conf
 
 ### ¿Dónde se ubica?
 
-La grasa visceral se encuentra en lo profundo del abdomen, envolviendo órganos como el hígado, páncreas, intestinos y corazón. Esta grasa no es visible externamente, incluso en personas delgadas. Es por eso que alguien puede verse "esbelta" pero tener niveles altos de grasa visceral, una condición a veces llamada "flacidez metabólica".
+La grasa visceral se encuentra en lo profundo del abdomen, envolviendo órganos como el hígado, páncreas, intestinos y corazón. Esta grasa no es visible externamente, incluso en personas delgadas. Es por eso que alguien puede verse "esbelto" pero tener niveles altos de grasa visceral, una condición a veces llamada "flacidez metabólica".
 
 ### Características principales
 
@@ -72,7 +72,7 @@ Una dieta rica en proteínas magras, fibra, grasas saludables y baja en azúcare
 
 ### Actividad física regular
 
-El ejercicio aeróbico es particularmente efectivo para reducir grasa visceral. Incluso 30 minutos de caminata rápida diaria puede marcar una diferencia significativa. El entrenamiento de resistencia también ayuda a preservar la masa muscular mientras reduces grasa.
+El ejercicio aeróbico es particularmente efectivo para reducir grasa visceral. Incluso 30 minutos de caminata rápida diaria pueden marcar una diferencia significativa. El entrenamiento de resistencia también ayuda a preservar la masa muscular mientras reduces grasa.
 
 ### Ejercicios dirigidos con BellyOff
 

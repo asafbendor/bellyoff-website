@@ -42,7 +42,7 @@ Die diaphragmale Atmung - also tiefes Atmen mit dem Zwerchfell - ist eine der wi
 
 ### Körperhaltung und Spannung (Phase B)
 
-Eine schlechte Körperhaltung komprimiert die Bauchorgane und behindert den Lymphfluss. Eine aufrechte Haltung öffnet den Brustkorb und ermöglicht tiefere Atmung. Phase B von BellyOff konzentriert sich auf Posturkorrekturen, die nicht nur das Aussehen verbessern, sondern auch die Organfunktion unterstützen. Regelmäßiges Aufspannen der Rumpfmuskulatur fördert außerdem die Lymphdrainage.
+Eine schlechte Körperhaltung komprimiert die Bauchorgane und behindert den Lymphfluss. Eine aufrechte Haltung öffnet den Brustkorb und ermöglicht tiefere Atmung. Phase B von BellyOff konzentriert sich auf Haltungskorrekturen, die nicht nur das Aussehen verbessern, sondern auch die Organfunktion unterstützen. Regelmäßiges Aufspannen der Rumpfmuskulatur fördert außerdem die Lymphdrainage.
 
 ### Bewegung und gezieltes Training (Phase C)
 
@@ -55,7 +55,7 @@ Sanfte, rhythmische Bewegungen sind ideal für die Lymphstimulation. Phase C von
 - Trinken Sie ausreichend Wasser, um die Lymphflüssigkeit optimal zu halten
 - Gehen Sie täglich spazieren, mindestens 20-30 Minuten
 - Dehnen Sie sich morgens und abends
-- Vermeiden Sie zu lange, ununterbrochenes Sitzen
+- Vermeiden Sie zu langes, ununterbrochenes Sitzen
 - Nutzen Sie BellyOff täglich für 10 Minuten zur Lymphstimulation
 
 ### Ernährung und Lymphgesundheit
@@ -68,7 +68,7 @@ Chronischer Stress blockiert den Lymphfluss. Meditation, tiefe Atmung und regelm
 
 ## Wie schnell sehen Sie Ergebnisse?
 
-Die meisten Menschen bemerken innerhalb von 2-3 Wochen erste Veränderungen: weniger Bauchaufblähung, mehr Energie und besseres Wohlbefinden. Sichtbares Bauchfettabbau braucht länger, aber wenn Sie konsequent trainieren und die Lymphzirkulation verbessern, können Sie nach 6-8 Wochen deutliche Unterschiede erwarten. Konstanz ist wichtiger als Intensität - 10 Minuten täglich schlägt drei intensive Trainingseinheiten pro Woche.
+Die meisten Menschen bemerken innerhalb von 2-3 Wochen erste Veränderungen: weniger Bauchaufblähung, mehr Energie und besseres Wohlbefinden. Sichtbarer Bauchfettabbau braucht länger, aber wenn Sie konsequent trainieren und die Lymphzirkulation verbessern, können Sie nach 6-8 Wochen deutliche Unterschiede erwarten. Konstanz ist wichtiger als Intensität - 10 Minuten täglich schlägt drei intensive Trainingseinheiten pro Woche.
 
 ## FAQ
 
@@ -80,7 +80,7 @@ Obwohl Bewegung am wichtigsten ist, helfen auch andere Methoden: intensive Atema
 
 Täglich 10 Minuten ist ideal und realistisch für die meisten Menschen. Dies stimuliert die Lymphzirkulation konsequent und verhindert, dass das System in seinen trägen Zustand zurückfällt. Es ist effektiver als sporadisches, intensives Training.
 
-### Ist das Lymphsystem der Grund für meinen Bauchfett nach 40?
+### Ist das Lymphsystem der Grund für mein Bauchfett nach 40?
 
 Das Lymphsystem ist einer von mehreren Faktoren: sinkende Hormonspiegel, weniger Muskelgewebe, Stress und Ernährungsgewohnheiten spielen ebenfalls eine Rolle. Eine verbesserte Lymphzirkulation ist jedoch ein wichtiger Teil der Lösung.
 

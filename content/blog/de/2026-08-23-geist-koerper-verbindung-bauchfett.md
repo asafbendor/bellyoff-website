@@ -36,7 +36,7 @@ Emotionales Essen verstärkt den Teufelskreis: Stress führt zu Überkonsum, was
 
 ### Schlafmangel als Bauchfett-Auslöser
 
-Unzureichender Schlaf ist einer der unterschätztesten Faktoren bei der Bauchfetteinlagerung. Wenn wir zu wenig schlafen, steigen nicht nur Cortisol, sondern auch Ghrelin (das Hungerhormon) und Leptin-Resistenz tritt auf. Dies führt zu gesteigertem Appetit und schlechteren Entscheidungen bei der Ernährung.
+Unzureichender Schlaf ist einer der unterschätztesten Faktoren bei der Bauchfetteinlagerung. Wenn wir zu wenig schlafen, steigt nicht nur Cortisol, sondern auch Ghrelin (das Hungerhormon) und Leptin-Resistenz tritt auf. Dies führt zu gesteigertem Appetit und schlechteren Entscheidungen bei der Ernährung.
 
 Erwachsene über 40 benötigen sieben bis neun Stunden Schlaf pro Nacht. Jede Stunde weniger verdoppelt das Risiko für Bauchfettansammlung. Eine bessere Schlafhygiene ist daher genauso wichtig wie Bewegung.
 
@@ -54,7 +54,7 @@ Der Vagusnerv ist wie eine Autobahn zwischen Gehirn und Körper. Wenn dieser Ner
 
 Durch regelmäßige Aktivierung des parasympathischen Nervensystems - zum Beispiel durch Atemübungen oder sanfte Bewegung - können Sie diesen Zustand wieder normalisieren. BellyOff nutzt diesen wissenschaftlichen Ansatz in seinen drei Phasen: Atmung, Haltung und Bewegung.
 
-### Körperhaltung und mentale Zustand
+### Körperhaltung und mentaler Zustand
 
 Die Körperhaltung spiegelt den mentalen Zustand wider und beeinflusst ihn gleichzeitig. Eine nach vorne gebeugte, zusammengesunkene Haltung verstärkt Angst und Stress. Eine aufrechte, offene Haltung aktiviert das Selbstvertrauen und reduziert Cortisol.
 
@@ -64,7 +64,7 @@ Dies ist kein Zufall: In Phase B des BellyOff-Programms werden Sie gezielt angel
 
 ### Tägliche Atemübungen
 
-Bewusste Atmung ist das schnellste Werkzeug zur Stressabbau. Durch tiefe, langsame Ausatmung signalisieren Sie dem Nervensystem, dass Sie sicher sind. Dies reduziert Cortisol innerhalb von Minuten.
+Bewusste Atmung ist das schnellste Werkzeug zum Stressabbau. Durch tiefe, langsame Ausatmung signalisieren Sie dem Nervensystem, dass Sie sicher sind. Dies reduziert Cortisol innerhalb von Minuten.
 
 - Probieren Sie 4-7-8 Atmung: 4 Sekunden einatmen, 7 Sekunden halten, 8 Sekunden ausatmen
 - Wiederholen Sie dies fünf bis zehnmal täglich
@@ -74,11 +74,11 @@ Bewusste Atmung ist das schnellste Werkzeug zur Stressabbau. Durch tiefe, langsa
 
 Bewegung ist nicht nur für den Körper wichtig, sondern auch für die psychische Gesundheit. Leichte, regelmäßige Bewegung reduziert Angst, verbessert den Schlaf und normalisiert Hormonlevels. Dies ist besonders effektiv, wenn die Übungen gezielt auf die Bauchmuskulatur abzielen und den Geist beruhigen.
 
-Ein 10-minütiges tägliches Programm wie BellyOff kombiniert Bewegung mit Atemung und Haltungsarbeit - exakt das, was Ihr Geist und Körper brauchen.
+Ein 10-minütiges tägliches Programm wie BellyOff kombiniert Bewegung mit Atmung und Haltungsarbeit - exakt das, was Ihr Geist und Körper brauchen.
 
 ### Achtsamkeit und Ernährung
 
-Essen Sie nicht nur das Richtige, sondern essen Sie es auch bewusst. Achtsamkeit beim Essen verlangsamt den Eat-Prozess, verbessert die Verdauung und reduziert emotionales Überessen. Nehmen Sie sich Zeit, schmecken Sie jedes Bissen und schenken Sie der Erfahrung volle Aufmerksamkeit.
+Essen Sie nicht nur das Richtige, sondern essen Sie es auch bewusst. Achtsamkeit beim Essen verlangsamt den Essprozess, verbessert die Verdauung und reduziert emotionales Überessen. Nehmen Sie sich Zeit, schmecken Sie jeden Bissen und schenken Sie der Erfahrung volle Aufmerksamkeit.
 
 ## FAQ
 

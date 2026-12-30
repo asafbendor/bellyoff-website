@@ -12,7 +12,7 @@ image_caption: "Spazierengehen gegen Bauchfett wirkt, weil es Cortisol senkt sta
 
 ## Wie funktioniert somatisches Gehen zur Bauchfettreduktion?
 
-Somatisches Gehen kombiniert achtsame Körperwahrnehmung mit zielgerichteter Bewegung und hilft, tiefe Bauchmuskulatur zu aktivieren und Stoffwechsel zu steigern. Im Gegensatz zu gewöhnlichem Spazieren verbindet diese Technik bewusste Atmung, aufrechte Körperhaltung und langsame, kontrollierte Schritte, um Bauchspannung aufzubauen. Menschen über 40 profitieren besonders davon, da diese Methode sanft auf Gelenke wirkt und gleichzeitig das viszerale Fett anspricht, das sich im Bauchbereich ansammelt. Sie benötigen dafür keine spezielle Ausrüstung oder Fitnessstudio - nur 10 Minuten täglich und die richtige Technik.
+Somatisches Gehen kombiniert achtsame Körperwahrnehmung mit zielgerichteter Bewegung und hilft, tiefe Bauchmuskulatur zu aktivieren und den Stoffwechsel zu steigern. Im Gegensatz zu gewöhnlichem Spazieren verbindet diese Technik bewusste Atmung, aufrechte Körperhaltung und langsame, kontrollierte Schritte, um Bauchspannung aufzubauen. Menschen über 40 profitieren besonders davon, da diese Methode sanft auf Gelenke wirkt und gleichzeitig das viszerale Fett anspricht, das sich im Bauchbereich ansammelt. Sie benötigen dafür keine spezielle Ausrüstung und kein Fitnessstudio - nur 10 Minuten täglich und die richtige Technik.
 
 
 ## Warum somatisches Gehen für Menschen über 40 besonders wirksam ist
@@ -28,9 +28,9 @@ Dies ist besonders wichtig, wenn Sie bereits Knie-, Hüft- oder Rückenbeschwerd
 Tiefe Bauchatmung aktiviert das Zwerchfell und den transversalen Bauchmuskel - genau die Muskeln, die viszerales Fett reduzieren. Somatisches Gehen verbindet diese bewusste Atmung mit jedem Schritt, was den Prozess beschleunigt.
 
 
-## Die 3-Phase-Methode: Von Atmung zur Bewegung
+## Die 3-Phasen-Methode: Von Atmung zur Bewegung
 
-Wenn Sie BellyOff nutzen, werden Sie die 3-Phase-Methode kennenlernen, die auch beim somatischen Gehen zugrundeliegt.
+Wenn Sie BellyOff nutzen, werden Sie die 3-Phasen-Methode kennenlernen, die auch beim somatischen Gehen zugrundeliegt.
 
 ### Phase A: Atmung - Das Fundament
 
@@ -64,7 +64,7 @@ Jetzt kombinieren Sie Atmung und Haltung mit dem Gehen. Mit jedem Schritt:
 Dies ist nicht schnelles Gehen. Es ist bewusstes Gehen. Die Intensität kommt aus der Muskelaktivierung, nicht aus der Geschwindigkeit.
 
 
-## Schritt-für-Schritt Anleitung zum Einstieg
+## Schritt-für-Schritt-Anleitung zum Einstieg
 
 ### Vorbereitung (2 Minuten)
 
@@ -72,7 +72,7 @@ Finden Sie einen ruhigen Ort - einen Park, eine Straße oder sogar einen Flur. S
 
 ### Das somatische Gehen (10 Minuten)
 
-Beginnen Sie mit langsamen Schritten. Konzentrieren Sie sich auf jeden Schritt, als wäre er ein bewusster Akt. Nach den ersten 2 Minuten werden Sie bemerken, dass sich Ihre Bauchmuskulatur ermüdet - das ist normal und erwünscht.
+Beginnen Sie mit langsamen Schritten. Konzentrieren Sie sich auf jeden Schritt, als wäre er ein bewusster Akt. Nach den ersten 2 Minuten werden Sie bemerken, dass Ihre Bauchmuskulatur ermüdet - das ist normal und erwünscht.
 
 ### Rückkehr zur Ruhe (2 Minuten)
 
@@ -85,7 +85,7 @@ Dies ist ein 10-Minuten-Ritual, das Sie täglich wiederholen können - ähnlich 
 
 ### Fehler 1: Zu schnell gehen
 
-Somatisches Gehen ist nicht Cardio. Wenn Sie außer Atem sind, gehen Sie zu schnell. Verlangsamen Sie bis Sie normal sprechen können.
+Somatisches Gehen ist nicht Cardio. Wenn Sie außer Atem sind, gehen Sie zu schnell. Verlangsamen Sie, bis Sie normal sprechen können.
 
 ### Fehler 2: Die Atmung vergessen
 
@@ -132,7 +132,7 @@ Ja, somatisches Gehen ist gelenkschonend. Wenn Sie starke Schmerzen haben, konsu
 
 ### Wie unterscheidet sich somatisches Gehen von normalem Spazieren?
 
-Normales Spazieren ist passiv und automatisch. Somatisches Gehen ist aktiv und bewusst: Sie konzentrieren sich auf jeden Schritt, die Atmung und die Körperausrichtung. Diese Bewusstseinssteigerung aktiviert tiefere Muskeln und den Energieumsatz.
+Normales Spazieren ist passiv und automatisch. Somatisches Gehen ist aktiv und bewusst: Sie konzentrieren sich auf jeden Schritt, die Atmung und die Körperausrichtung. Diese Bewusstseinssteigerung aktiviert tiefere Muskeln und erhöht den Energieumsatz.
 
 ### Reicht somatisches Gehen allein für Bauchfettabbau aus?
 

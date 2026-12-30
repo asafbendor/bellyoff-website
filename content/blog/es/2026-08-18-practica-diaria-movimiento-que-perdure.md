@@ -12,7 +12,7 @@ image_caption: "Un hábito de ejercicio diario se mantiene cuando es corto, en e
 
 ## ¿Cómo crear una práctica diaria de movimiento que perdure?
 
-La clave para construir una práctica de movimiento sostenible está en tres elementos fundamentales: empezar pequeño, ser consistente y eliminar las barreras que impiden la acción. La mayoría de personas abandona sus rutinas de ejercicio no porque carezcan de disciplina, sino porque intentan cambiar demasiado demasiado rápido. Si dedicamos solo 10 minutos cada día a movimiento intencional, especialmente diseñado para nuestro cuerpo a los 40 años o más, podemos crear un hábito que se mantiene sin necesidad de fuerza de voluntad extrema. La transformación real sucede cuando el movimiento se convierte en parte natural de quién eres, no en algo que "tienes que hacer".
+La clave para construir una práctica de movimiento sostenible está en tres elementos fundamentales: empezar poco a poco, ser consistente y eliminar las barreras que impiden la acción. La mayoría de personas abandona sus rutinas de ejercicio no porque carezcan de disciplina, sino porque intentan cambiar demasiado demasiado rápido. Si dedicamos solo 10 minutos cada día a movimiento intencional, especialmente diseñado para nuestro cuerpo a los 40 años o más, podemos crear un hábito que se mantiene sin necesidad de fuerza de voluntad extrema. La transformación real sucede cuando el movimiento se convierte en parte natural de quién eres, no en algo que "tienes que hacer".
 
 ## El poder del compromiso pequeño
 
@@ -24,15 +24,15 @@ Cuando elegimos una duración realista, nuestro cerebro deja de ver el ejercicio
 
 ### La consistencia supera la intensidad
 
-A los 40 años o más, la consistencia es tu mejor aliada. Un movimiento gentil pero regular transforma más que entrenamientos brutales espaciados por semanas de inactividad.
+A los 40 años o más, la consistencia es tu mejor aliada. Un movimiento suave pero regular transforma más que entrenamientos brutales espaciados por semanas de inactividad.
 
-Piensa en BellyOff como tu estructura de apoyo: ofrece sesiones de 10 minutos diseñadas específicamente para abordar las necesidades del cuerpo adulto. No es sobre esfuerzo máximo, sino sobre intención y regularidad.
+Piensa en BellyOff como tu estructura de apoyo: ofrece sesiones de 10 minutos diseñadas específicamente para abordar las necesidades del cuerpo adulto. No se trata de esfuerzo máximo, sino de intención y regularidad.
 
 ## Preparar el terreno para el éxito
 
 ### Elige una hora no negociable
 
-La mayoría de personas que construyen hábitos duraderos lo hacen anclar su práctica a una hora fija. Podría ser a primera hora de la mañana antes de revisar el teléfono, durante la pausa de almuerzo o después del trabajo.
+La mayoría de personas que construyen hábitos duraderos lo hacen anclando su práctica a una hora fija. Podría ser a primera hora de la mañana antes de revisar el teléfono, durante la pausa de almuerzo o después del trabajo.
 
 Cuando el movimiento ocurre a la misma hora cada día, tu cuerpo lo anticipa y tu mente lo integra como parte de tu rutina automatizada. Esto reduce la necesidad de tomar la decisión cada mañana.
 
@@ -61,7 +61,7 @@ Cuando practicas respiración intencional durante 2-3 minutos cada día, reduces
 
 La postura influye en prácticamente todo: nuestro metabolismo, confianza, nivel de energía y presencia. Una postura mejor no solo te hace ver diferente, sino que te hace sentir diferente.
 
-En esta fase, reaprendemos cómo estar en nuestro cuerpo. Esto es especialmente importante después de años trabajando en escritorio o en patrones de postura pobre. Una buena postura es la base para todo movimiento eficiente.
+En esta fase, reaprendemos cómo estar en nuestro cuerpo. Esto es especialmente importante después de años trabajando en escritorio o en patrones de mala postura. Una buena postura es la base para todo movimiento eficiente.
 
 ### Fase C: Movimiento
 
@@ -85,7 +85,7 @@ Esta mentalidad reduce la presión y hace que el viaje sea más disfrutable. La 
 
 ### Conecta el movimiento con tu "por qué"
 
-¿Por qué querés cambiar tu relación con el movimiento? ¿Es para sentirte más fuerte? ¿Para tener más energía para tus seres queridos? ¿Para dormir mejor?
+¿Por qué quieres cambiar tu relación con el movimiento? ¿Es para sentirte más fuerte? ¿Para tener más energía para tus seres queridos? ¿Para dormir mejor?
 
 Mantén esta razón visible. Escríbela. Léela en los días que la motivación flaquea. Tu "por qué" es más poderoso que cualquier aplicación o plan de entrenamiento.
 
@@ -95,9 +95,9 @@ Mantén esta razón visible. Escríbela. Léela en los días que la motivación 
 
 No es un fracaso. La vida sucede. Lo importante es no convertir un día perdido en una semana perdida o un mes perdido. Simplemente retoma mañana sin culpa. Los investigadores del hábito encontraron que faltar ocasionalmente no interrumpe la formación del hábito, pero la falta de consistencia durante semanas sí lo hace.
 
-### ¿Es realmente suficiente 10 minutos al día?
+### ¿Son realmente suficientes 10 minutos al día?
 
-Sí, si son 10 minutos enfocados. La clave no es la duración sino la intención. Una sesión de 10 minutos donde realmente estés presentes y comprometidos supera 60 minutos donde estés disperso o siguiendo algo mal diseñado para tu cuerpo. BellyOff está específicamente estructurado para maximizar esos 10 minutos.
+Sí, si son 10 minutos enfocados. La clave no es la duración sino la intención. Una sesión de 10 minutos donde realmente estés presente y comprometido supera 60 minutos donde estés disperso o siguiendo algo mal diseñado para tu cuerpo. BellyOff está específicamente estructurado para maximizar esos 10 minutos.
 
 ### ¿Cuándo empezaré a ver cambios?
 
@@ -105,8 +105,8 @@ Algunos cambios son inmediatos: mejor energía, mejor sueño, mejor humor dentro
 
 ### ¿Necesito equipo especial o un espacio especial?
 
-No. El movimiento significativo sucede en el espacio donde eres. Una esquina de tu habitación, tu sala de estar, incluso tu oficina funciona perfectamente. BellyOff está diseñado para funcionar con cero equipo, solo tú y 10 minutos.
+No. El movimiento significativo sucede en el espacio donde estás. Una esquina de tu habitación, tu sala de estar, incluso tu oficina funciona perfectamente. BellyOff está diseñado para funcionar con cero equipo, solo tú y 10 minutos.
 
 ## Tu próximo paso
 
-Construir una práctica de movimiento que perdure no es sobre perfección, es sobre simplicidad y repetición. Comienza hoy, con un solo acto de movimiento intencional. Si necesitas estructura y guidance específicamente diseñada para tu cuerpo a los 40 años o más, descarga BellyOff de forma gratuita. Tu futuro yo te lo agradecerá.
+Construir una práctica de movimiento que perdure no es sobre perfección, es sobre simplicidad y repetición. Comienza hoy, con un solo acto de movimiento intencional. Si necesitas estructura y guía específicamente diseñada para tu cuerpo a los 40 años o más, descarga BellyOff de forma gratuita. Tu futuro yo te lo agradecerá.

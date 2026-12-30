@@ -30,7 +30,7 @@ BellyOff basiert auf einer bewährten 3-Phasen-Methode, die speziell für die Ba
 
 ### Phase A: Atemtechnik für Tiefenentspannung
 
-In Phase A lernen Sie, richtig zu atmen. Tiefe Bauchatmung aktiviert das Zwerchfell und entspannt die gesamte Bauchregion. Wenn die Hüftbeuger verspannt sind, atmen viele Menschen flach und kurzatmig. Durch langsame, bewusste Atemzüge können Sie den ganzen Körper entspannen und die Hüftbeuger vorbereiten, dehnt zu werden.
+In Phase A lernen Sie, richtig zu atmen. Tiefe Bauchatmung aktiviert das Zwerchfell und entspannt die gesamte Bauchregion. Wenn die Hüftbeuger verspannt sind, atmen viele Menschen flach und kurzatmig. Durch langsame, bewusste Atemzüge können Sie den ganzen Körper entspannen und die Hüftbeuger vorbereiten, gedehnt zu werden.
 
 ### Phase B: Haltungskorrektur und Alignment
 
@@ -60,7 +60,7 @@ Wenn die Hüftbeuger entspannt sind, müssen die Bauchmuskeln aktiver werden, um
 
 ## Häufige Fehler beim Dehnen der Hüftbeuger
 
-Viele Menschen dehnen zu aggressiv oder halten zu kurz. Das Ziel ist nicht, Schmerzen zu verursachen, sondern eine angenehme Spannung zu spüren. Dehnen Sie sanft und steady für mindestens 30 Sekunden. Auch Konsistenz ist wichtiger als Intensität. Fünf Minuten tägliches sanftes Dehnen ist besser als einmal pro Woche aggressive Dehnungen.
+Viele Menschen dehnen zu aggressiv oder halten zu kurz. Das Ziel ist nicht, Schmerzen zu verursachen, sondern eine angenehme Spannung zu spüren. Dehnen Sie sanft und gleichmäßig für mindestens 30 Sekunden. Auch Konsistenz ist wichtiger als Intensität. Fünf Minuten tägliches sanftes Dehnen ist besser als einmal pro Woche aggressive Dehnungen.
 
 ## Tipps für Menschen über 40
 
@@ -74,7 +74,7 @@ Idealerweise täglich, mindestens fünf bis zehn Minuten. Mit BellyOff können S
 
 ### Kann ich durch Hüftbeugerlösung wirklich meinen Bauch reduzieren?
 
-Ja, aber es geht nicht um Fettabbau allein. Es geht um Haltung und Beckenpositionnierung. Ein entspannter Hüftbeuger ermöglicht eine aufrechte Körperhaltung, bei der der Bauch natürlich flacher wirkt. Kombiniert mit den anderen Phasen von BellyOff führt dies zu deutlichen sichtbaren Ergebnissen.
+Ja, aber es geht nicht um Fettabbau allein. Es geht um Haltung und Beckenpositionierung. Ein entspannter Hüftbeuger ermöglicht eine aufrechte Körperhaltung, bei der der Bauch natürlich flacher wirkt. Kombiniert mit den anderen Phasen von BellyOff führt dies zu deutlichen sichtbaren Ergebnissen.
 
 ### Wie lange dauert es, bis ich Ergebnisse sehe?
 

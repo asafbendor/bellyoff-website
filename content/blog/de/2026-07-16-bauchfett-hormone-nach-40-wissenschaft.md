@@ -30,13 +30,13 @@ Ein erhöhter Viszeralfettwert erhöht das Risiko für Herzkrankheiten, Typ-2-Di
 Das besonders Tückische: Jemand kann schlank aussehen, aber trotzdem zu viel viszerales Fett haben - ein Zustand, den Ärzte "TOFI" (Thin on the Outside, Fat on the Inside) nennen.
 
 
-## Die Hormonale Umstellung nach 40
+## Die hormonelle Umstellung nach 40
 
-### Östrogen und Progesteronabfall
+### Östrogen- und Progesteronabfall
 
 Bei Menschen mit weiblichen Hormonen beginnt der Östrogenspiegel ab Mitte 30 zu sinken und fällt nach 40 deutlicher ab. Östrogen spielt eine wichtige Rolle bei der Regulierung des Fettverteilungsmusters - es fördert die Speicherung von Fett an Hüften und Oberschenkeln statt am Bauch.
 
-Mit weniger Östrogen verlagert sich die Fettverteilung zum Bauchbereich. Gleichzeitig nimmt Progesterone ab, was zu Wassereinlagerungen und erhöhtem Appetit führen kann.
+Mit weniger Östrogen verlagert sich die Fettverteilung zum Bauchbereich. Gleichzeitig nimmt Progesteron ab, was zu Wassereinlagerungen und erhöhtem Appetit führen kann.
 
 ### Testosteronverlust und Muskelmasse
 
@@ -57,7 +57,7 @@ Der Grundumsatz sinkt, weil weniger Muskelmasse vorhanden ist und die zelluläre
 
 Mitochondrien sind die "Kraftwerke" unserer Zellen. Mit zunehmendem Alter werden diese weniger effizient bei der Energieproduktion. Das bedeutet, dass dieselbe Aktivität weniger Kalorien verbrennt als früher.
 
-Die gute Nachricht: Gezieltes Training kann die Mitochondrienfunktion verbessern. BellyOff nutzt dies durch die 3-Phase-Methode: Phase A mit Atemtechniken zur Kernaktivierung, Phase B mit gezielter Haltungsarbeit und Phase C mit funktionellen Bewegungen.
+Die gute Nachricht: Gezieltes Training kann die Mitochondrienfunktion verbessern. BellyOff nutzt dies durch die 3-Phasen-Methode: Phase A mit Atemtechniken zur Kernaktivierung, Phase B mit gezielter Haltungsarbeit und Phase C mit funktionellen Bewegungen.
 
 ### Muskelabbau (Sarkopenie)
 
@@ -72,7 +72,7 @@ Krafttraining und gezielte Bewegung sind deshalb entscheidend. Selbst kurze, int
 
 Kurze, regelmäßige Trainingseinheiten sind effektiver als seltene lange Sitzungen. Das 10-Minuten-Format von BellyOff ist wissenschaftlich fundiert - es ermöglicht Konsistenz und respektiert die knappere Zeit vieler Menschen über 40.
 
-Die Kombination aus Atemwork, Haltungsverbesserung und gezielten Bewegungen aktiviert den Tiefenbereich des Bauches und hilft dabei, Viszeralfett zu reduzieren.
+Die Kombination aus Atemarbeit, Haltungsverbesserung und gezielten Bewegungen aktiviert den Tiefenbereich des Bauches und hilft dabei, Viszeralfett zu reduzieren.
 
 ### Ernährung und Stoffwechsel
 
@@ -97,13 +97,13 @@ Es gibt keine "Spot-Reduktion", aber gezielte Arbeit am Rumpf kombiniert mit Ges
 
 Bei konsequentem Training sehen viele Menschen nach 4-6 Wochen Veränderungen. Bauchfett beginnt üblicherweise als letztes zu verschwinden, aber innere Organveränderungen sind schneller messbar - Blutdruck, Blutzucker und Leberwerte verbessern sich oft nach 2-3 Wochen.
 
-### Ist 10 Minuten Training wirklich ausreichend?
+### Sind 10 Minuten Training wirklich ausreichend?
 
 Ja, wenn es konsistent und intensiv ist. Kurze, regelmäßige Trainingseinheiten sind effektiver als unregelmäßige lange Sessions. Die Wissenschaft zeigt, dass tägliche 10-Minuten-Workouts den Stoffwechsel genauso ankurbeln können wie 30-Minuten-Sessions dreimal pro Woche.
 
 ### Spielt die Genetik eine Rolle?
 
-Genetik bestimmt teilweise, wo Sie Fett speichern, aber nicht ob. Auch wenn Ihre Familie zu Bauchfett neigt, können Lebensstiländerungen 60-70% der Bauchfettansammlung verhindern oder rückgängig machen.
+Genetik bestimmt teilweise, wo Sie Fett speichern, aber nicht, ob. Auch wenn Ihre Familie zu Bauchfett neigt, können Lebensstiländerungen 60-70% der Bauchfettansammlung verhindern oder rückgängig machen.
 
 
 ## Zusammenfassung und nächste Schritte
@@ -112,4 +112,4 @@ Die Wissenschaft ist klar: Nach 40 arbeitet Ihr Körper anders. Sinkende Hormone
 
 Die Lösung liegt in konsequentem, intelligentem Training kombiniert mit gesunden Gewohnheiten. BellyOff wurde speziell für diese biologische Realität entwickelt: kurz, effizient und respektvoll gegenüber Ihrem Körper nach 40.
 
-Laden Sie BellyOff kostenlos herunter und starten Sie noch heute mit der 3-Phase-Methode. Schon 10 Minuten täglich können bei Ihnen den Unterschied machen.
+Laden Sie BellyOff kostenlos herunter und starten Sie noch heute mit der 3-Phasen-Methode. Schon 10 Minuten täglich können bei Ihnen den Unterschied machen.

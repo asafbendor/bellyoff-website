@@ -18,7 +18,7 @@ Schlechter Schlaf ist einer der verstecktesten Faktoren für Bauchfettansammlung
 
 ### Cortisol und der Stress-Effekt
 
-Wenn Sie schlecht schlafen, produziert Ihr Körper mehr Cortisol. Dieses Stresshormon signalisiert dem Körper, Energie zu speichern, vor allem in Form von Bauchfett. Nach 40 Jahren wird dieser Effekt noch stärker, weil der Hormonspiegel bereits natürlicherweise sinkt und Ihr Körper weniger effizient mit Stress umgeht.
+Wenn Sie schlecht schlafen, produziert Ihr Körper mehr Cortisol. Dieses Stresshormon signalisiert dem Körper, Energie zu speichern, vor allem in Form von Bauchfett. Ab 40 Jahren wird dieser Effekt noch stärker, weil der Hormonspiegel bereits natürlicherweise sinkt und Ihr Körper weniger effizient mit Stress umgeht.
 
 Ein oder zwei schlechte Nächte sind kein großes Problem. Aber chronischer Schlafmangel über Wochen hinweg führt zu erhöhtem Cortisol rund um die Uhr, was die Bauchfetteinlagerung kontinuierlich beschleunigt.
 
@@ -58,13 +58,13 @@ Die Raumtemperatur sollte zwischen 16 und 19 Grad Celsius liegen. Dunkelheit ist
 
 ### Bewegung und Schlaf verbinden
 
-Regelmäßige Bewegung verbessert die Schlafqualität. BellyOff's dreigliedriger Ansatz mit Phase A (Atemtechnik), Phase B (Körperhaltung) und Phase C (Bewegung) hilft nicht nur, Bauchfett zu reduzieren, sondern trainiert auch Ihren Körper in einen besseren Schlaf-Wach-Zyklus.
+Regelmäßige Bewegung verbessert die Schlafqualität. BellyOffs dreigliedriger Ansatz mit Phase A (Atemtechnik), Phase B (Körperhaltung) und Phase C (Bewegung) hilft nicht nur, Bauchfett zu reduzieren, sondern trainiert auch Ihren Körper in einen besseren Schlaf-Wach-Zyklus.
 
 Trainieren Sie aber nicht zu dicht vor dem Schlafengehen, da dies aufputschend wirken kann.
 
 ### Koffein und Alkohol einschränken
 
-Koffein bleibt bis zu 8 Stunden in Ihrem Körper. Nach 14 Uhr sollten Sie stark darauf verzichten. Alkohol mögen Sie anfangs einschläfernd wirken lassen, aber er zerstört die Schlafqualität und führt zu häufigen nächtlichen Wachphasen.
+Koffein bleibt bis zu 8 Stunden in Ihrem Körper. Nach 14 Uhr sollten Sie weitgehend darauf verzichten. Alkohol mag anfangs einschläfernd wirken, aber er zerstört die Schlafqualität und führt zu häufigen nächtlichen Wachphasen.
 
 ## Die Verbindung zu Ihrer Trainingsroutine
 

@@ -55,7 +55,7 @@ Puntos clave de postura:
 - Núcleo ligeramente activado sin tensión excesiva
 - Caderas alineadas con los hombros
 
-La postura no es sobre estar rígido. Es sobre estar consciente. Cuando caminas, trabajas en tu escritorio o cocinas, tu transverso abdominal debe estar levemente contraído. Esto no es un ejercicio intenso: es una forma de vida que refuerza los músculos abdominales durante las actividades diarias.
+La postura no se trata de estar rígido. Se trata de estar consciente. Cuando caminas, trabajas en tu escritorio o cocinas, tu transverso abdominal debe estar levemente contraído. Esto no es un ejercicio intenso: es una forma de vida que refuerza los músculos abdominales durante las actividades diarias.
 
 ### Fase C: Movimiento funcional
 

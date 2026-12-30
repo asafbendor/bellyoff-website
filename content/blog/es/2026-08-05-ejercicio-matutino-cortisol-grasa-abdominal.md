@@ -60,7 +60,7 @@ Los entrenamientos de 10 minutos de intensidad moderada son perfectos para esta 
 
 Los mejores ejercicios matutinos combinan tres elementos: respiración consciente, postura correcta y movimiento controlado. Estos componentes trabajan juntos para regular el sistema nervioso y bajar el cortisol de forma natural.
 
-BellyOff integra esta filosofía en su programa mediante la metodología de tres fases: Phase A enfocada en respiración profunda, Phase B en corrección postural, y Phase C en movimiento dinámico que fortalece el core.
+BellyOff integra esta filosofía en su programa mediante la metodología de tres fases: Fase A enfocada en respiración profunda, Fase B en corrección postural, y Fase C en movimiento dinámico que fortalece el core.
 
 ## Cómo comenzar tu rutina matutina de reducción de grasa abdominal
 
@@ -70,7 +70,7 @@ Tu cuerpo responde mejor a la consistencia. Elige la misma hora cada mañana par
 
 ### Prepárate la noche anterior
 
-Deja tu ropa de ejercicio lista y ten agua cerca de tu cama. Esto reduce las fricción matutina y aumenta la probabilidad de que te mantengas comprometido.
+Deja tu ropa de ejercicio lista y ten agua cerca de tu cama. Esto reduce la fricción matutina y aumenta la probabilidad de que te mantengas comprometido.
 
 ### Empieza pequeño y aumenta gradualmente
 
@@ -98,9 +98,9 @@ Para entrenamientos cortos de 10 minutos, el ayuno es aceptable e incluso benefi
 
 Aunque es posible, los beneficios para el cortisol son máximos por la mañana. Dicho esto, un entrenamiento por la tarde es mejor que no entrenar en absoluto. La consistencia es lo más importante.
 
-### ¿Cuánto tiempo tarda en notar cambios en la grasa abdominal?
+### ¿Cuánto tiempo se tarda en notar cambios en la grasa abdominal?
 
-La mayoría de las personas comienzan a notar cambios entre 3-4 semanas con ejercicio consistente y alimentación equilibrada. La grasa visceral responde más rápidamente que la subcutánea, así que es posible que sientas cambios antes de verlos.
+La mayoría de las personas comienzan a notar cambios entre 3 y 4 semanas con ejercicio consistente y alimentación equilibrada. La grasa visceral responde más rápidamente que la subcutánea, así que es posible que sientas cambios antes de verlos.
 
 ### ¿Necesito equipo especial para ejercitarme en la mañana?
 

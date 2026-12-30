@@ -26,7 +26,7 @@ Bauchfettzellen unterscheiden sich von Fettzellen an anderen Körperstellen. Sie
 
 ### Der Schlafmangel-Cortisol-Kreislauf
 
-Chronischer Stress und Schlafmangel sind im mittleren Alter häufiger. Sowohl Stress als auch schlechter Schlaf treiben den Cortisolspiegel in die Höhe, und erhöhtes Cortisol erschwert wieder den Einschlaf. Menschen über 40, die weniger als 6-7 Stunden schlafen, zeigen nachweislich mehr Bauchfettaufbau.
+Chronischer Stress und Schlafmangel sind im mittleren Alter häufiger. Sowohl Stress als auch schlechter Schlaf treiben den Cortisolspiegel in die Höhe, und erhöhtes Cortisol erschwert wieder das Einschlafen. Menschen über 40, die weniger als 6-7 Stunden schlafen, zeigen nachweislich mehr Bauchfettaufbau.
 
 ## Wie Cortisol Heißhunger und Verhalten beeinflusst
 
@@ -38,11 +38,11 @@ Zudem reduziert erhöhtes Cortisol die Willenskraft und Impulskontrolle. Das mac
 
 ### Gezielte Bewegung nutzen
 
-Nicht jede Bewegung senkt Cortisol gleich. Hochintensive Trainingseinheiten können Cortisol vorübergehend erhöhen. Stattdessen helfen moderate, regelmäßige Übungen - besonders solche, die Atmung und Körperbewusstsein verbessern. Dies ist exakt der Ansatz, den BellyOff verfolgt: 10-minütige tägliche Workouts, die gezielt Bauchbereich ansprechen, ohne den Körper übermäßig zu stressen.
+Nicht jede Bewegung senkt Cortisol gleich. Hochintensive Trainingseinheiten können Cortisol vorübergehend erhöhen. Stattdessen helfen moderate, regelmäßige Übungen - besonders solche, die Atmung und Körperbewusstsein verbessern. Dies ist exakt der Ansatz, den BellyOff verfolgt: 10-minütige tägliche Workouts, die gezielt den Bauchbereich ansprechen, ohne den Körper übermäßig zu stressen.
 
-Die 3-Phase-Methode von BellyOff ist hier wertvoll:
+Die 3-Phasen-Methode von BellyOff ist hier wertvoll:
 
-- Phase A (Atmung): Tiefe, kontrollierte Atmung senkt das Nervensystem und reduziert Cortisol
+- Phase A (Atmung): Tiefe, kontrollierte Atmung beruhigt das Nervensystem und reduziert Cortisol
 - Phase B (Haltung): Aufrechte Körperhaltung signalisiert Sicherheit und Kontrolle, was Cortisolabbau unterstützt
 - Phase C (Bewegung): Sanfte, fokussierte Bewegungen stärken den Kern ohne zusätzliche Stressbelastung
 
@@ -73,7 +73,7 @@ Parallel dazu sollten Sie an Schlaf, Stressabbau und Ernährung arbeiten. Diese 
 
 ### Kann ich Cortisol vollständig eliminieren?
 
-Nein, und das ist gut so. Cortisol ist lebenswichtig - es hilft uns, morgens aufzuwachen und Krisen zu bewältigen. Das Ziel ist nicht Eliminierung, sondern Balance: normale, rhythmische Cortisolspiegel statt chronisch erhöht.
+Nein, und das ist gut so. Cortisol ist lebenswichtig - es hilft uns, morgens aufzuwachen und Krisen zu bewältigen. Das Ziel ist nicht Eliminierung, sondern Balance: normale, rhythmische Cortisolspiegel statt chronisch erhöhter.
 
 ### Wie lange dauert es, bis ich Ergebnisse sehe?
 
@@ -89,4 +89,4 @@ Ja. Menschen in den Wechseljahren oder mit hormonellen Veränderungen sind beson
 
 ## Jetzt starten
 
-Verstehen Sie die Cortisol-Bauchfett-Verbindung und handeln Sie. Die Lösung liegt nicht in extremen Maßnahmen, sondern in konsistenten, moderaten Gewohnheiten. Laden Sie BellyOff herunter und beginnen Sie heute mit Ihrer ersten 10-Minuten-Sitzung - kostenlos und ohne Verpflichtung. Ihr Bauch wird danken.
+Verstehen Sie die Cortisol-Bauchfett-Verbindung und handeln Sie. Die Lösung liegt nicht in extremen Maßnahmen, sondern in konsistenten, moderaten Gewohnheiten. Laden Sie BellyOff herunter und beginnen Sie heute mit Ihrer ersten 10-Minuten-Sitzung - kostenlos und ohne Verpflichtung. Ihr Bauch wird es Ihnen danken.

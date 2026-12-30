@@ -12,7 +12,7 @@ image_caption: "Un exercice de 10 minutes chaque jour vaut mieux qu'une heure qu
 
 ## Pourquoi 10 minutes sont plus efficaces que 60 minutes pour le corps après 40 ans ?
 
-La réponse est simple : après 40 ans, votre métabolisme, votre récupération et vos hormones fonctionnent différemment. Une séance courte et intense de 10 minutes stimule mieux votre système hormonal, préserve votre masse musculaire et cause moins de fatigue articulaire qu'une séance longue. Les recherches montrent que l'intensité et la fréquence régulière surpassent la durée pour la réduction du ventre. De plus, une routine courte encourage la constance: il est facile de tenir 10 minutes chaque jour qu'une heure trois fois par semaine. C'est pourquoi BellyOff a été conçu autour de sessions de 10 minutes - parce que ce qui fonctionne vraiment, c'est ce qu'on fait tous les jours.
+La réponse est simple : après 40 ans, votre métabolisme, votre récupération et vos hormones fonctionnent différemment. Une séance courte et intense de 10 minutes stimule mieux votre système hormonal, préserve votre masse musculaire et cause moins de fatigue articulaire qu'une séance longue. Les recherches montrent que l'intensité et la fréquence régulière surpassent la durée pour la réduction du ventre. De plus, une routine courte encourage la constance: il est plus facile de tenir 10 minutes chaque jour qu'une heure trois fois par semaine. C'est pourquoi BellyOff a été conçu autour de sessions de 10 minutes - parce que ce qui fonctionne vraiment, c'est ce qu'on fait tous les jours.
 
 ## Le métabolisme après 40 ans: pourquoi moins est plus
 
@@ -60,7 +60,7 @@ La phase finale combine le mouvement avec l'intensité. C'est ici que vous brûl
 
 ## Pourquoi la constance surpasse l'intensité brute
 
-### 10 minutes chaque jour bâtit l'habitude
+### 10 minutes chaque jour bâtissent l'habitude
 
 Un des plus grands défis après 40 ans est de maintenir la constance. Une séance de 60 minutes exige une motivation énorme. Les projets de la vie, le travail, la fatigue - tout conspire contre les engagements de longue durée. Mais 10 minutes ? C'est faisable presque tous les jours.
 
@@ -68,7 +68,7 @@ La constance crée des adaptations hormonales et métaboliques que l'intensité 
 
 ### L'adhérence à long terme: où réside le vrai succès
 
-Les études le confirmé: les programmes courts et réguliers ont une adhérence bien supérieure aux programmes longs et irréguliers. Après 6 mois, 70% des gens qui font du fitness intense et sporadique abandonnent. Pour ceux qui font 10 minutes chaque jour ? L'adhérence reste au-dessus de 80%.
+Les études le confirment: les programmes courts et réguliers ont une adhérence bien supérieure aux programmes longs et irréguliers. Après 6 mois, 70% des gens qui font du fitness intense et sporadique abandonnent. Pour ceux qui font 10 minutes chaque jour ? L'adhérence reste au-dessus de 80%.
 
 C'est pourquoi BellyOff se concentre sur cette formule simple: efficacité maximale en temps minimal, pour une adhérence maximale.
 
@@ -79,7 +79,7 @@ Après 2-3 semaines de 10 minutes quotidiennes, vous remarquerez:
 - Une meilleure posture et moins de douleur lombaire
 - Plus d'énergie tout au long de la journée
 - Un port plus confiant
-- Une sensation de tightness au niveau de l'abdomen
+- Une sensation de fermeté au niveau de l'abdomen
 
 Après 6-8 semaines:
 
@@ -100,9 +100,9 @@ La durée n'est pas le facteur critique. L'ordre des phases (respiration, postur
 
 Bien sûr, mais ce n'est généralement pas nécessaire pour voir des résultats. Beaucoup de gens trouvent qu'ajouter une deuxième séance courte en fin de journée est plus efficace qu'une seule séance longue. Écoutez votre corps et votre récupération.
 
-### Est-ce que 10 minutes de BellyOff remplace complètement l'exercice ?
+### Est-ce que 10 minutes de BellyOff remplacent complètement l'exercice ?
 
-BellyOff cible spécifiquement la réduction du ventre et la force du core. Idéalement, combinez-le avec une activité cardiaque douce quelques fois par semaine et une alimentation équilibrée. Mais pour un programme focalisé sur la réduction abdominale, 10 minutes quotidiennes donnent des résultats remarquables.
+BellyOff cible spécifiquement la réduction du ventre et la force du core. Idéalement, combinez-le avec une activité cardiovasculaire douce quelques fois par semaine et une alimentation équilibrée. Mais pour un programme focalisé sur la réduction abdominale, 10 minutes quotidiennes donnent des résultats remarquables.
 
 ### À quel moment de la journée devrais-je faire ma séance de 10 minutes ?
 

@@ -59,7 +59,7 @@ Der Grundumsatz sinkt außerdem um etwa 2-8% pro Dekade nach 40. Das ist normal,
 
 ### Regelmäßige Bewegung mit Fokus auf Bauchfett-Reduktion
 
-Studien zeigen: Gezielte Bauchtraining hilft nicht direkt gegen viszerales Fett. Aber regelmäßige aerobe Bewegung und Krafttraining reduzieren viszerales Fett am wirkungsvollsten.
+Studien zeigen: Gezieltes Bauchtraining hilft nicht direkt gegen viszerales Fett. Aber regelmäßige aerobe Bewegung und Krafttraining reduzieren viszerales Fett am wirkungsvollsten.
 
 Die Lösung ist ein strukturiertes, effizientes Training. Die BellyOff App wurde genau dafür entwickelt: 10 Minuten täglich mit der 3-Phasen-Methode. Phase A konzentriert sich auf bewusste Atmung, um Cortisol zu senken. Phase B verbessert die Körperhaltung und aktiviert die Rumpfmuskulatur. Phase C intensiviert die Bewegung für maximale Stoffwechselaktivität.
 
@@ -99,4 +99,4 @@ Die biologischen Veränderungen nach 40 sind real, aber nicht unvermeidbar. Visz
 
 Der beste Weg ist ein integriertes System: regelmäßige, effiziente Bewegung kombiniert mit Stressabbau und guter Ernährung. Sie müssen keine Stunden im Fitnessstudio verbringen. 10 Minuten täglich, konsistent umgesetzt, verändern Ihren Körper und Ihre Gesundheit nachhaltig.
 
-Probieren Sie BellyOff kostenlos aus. Die App führt Sie durch alle drei Phasen und passt sich Ihrem Fitnesslevel an. Beginnen Sie heute - Ihr zukünftiges Ich wird es danken.
+Probieren Sie BellyOff kostenlos aus. Die App führt Sie durch alle drei Phasen und passt sich Ihrem Fitnesslevel an. Beginnen Sie heute - Ihr zukünftiges Ich wird es Ihnen danken.

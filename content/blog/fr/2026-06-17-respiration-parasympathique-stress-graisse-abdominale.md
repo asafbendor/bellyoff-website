@@ -3,7 +3,7 @@ title: "Comment la respiration parasympathique réduit le stress et la graisse a
 date: "2026-06-17"
 lang: "fr"
 category: "breathing"
-excerpt: "La respiration parasympathique active votre système nerveux calme, réduisant le cortisol et la graisse du ventre. Découvrez comment l'intégrer à votre routine quotidienne."
+excerpt: "La respiration parasympathique active la branche apaisante de votre système nerveux, réduisant le cortisol et la graisse du ventre. Découvrez comment l'intégrer à votre routine quotidienne."
 slug: "respiration-parasympathique-stress-graisse-abdominale"
 image: "/blog/parasympathetic-breathing-stress.jpg"
 image_alt: "système nerveux parasympathique: une femme assise sur un banc de parc, yeux fermés, expire lentement, des arbres flous derrière elle"
@@ -18,7 +18,7 @@ La respiration parasympathique est une technique simple mais puissante qui activ
 
 ### Qu'est-ce que le système parasympathique ?
 
-Votre système nerveux est divisé en deux branches principales : le système sympathique (réaction "combat ou fuite") et le système parasympathique (réaction "repos et digestion"). Le système parasympathique maintient votre cœur, votre digestion et vos niveaux hormonaux en équilibre sain.
+Votre système nerveux est divisé en deux branches principales : le système sympathique (réaction "combat ou fuite") et le système parasympathique (réaction "repos et digestion"). Le système parasympathique maintient votre cœur, votre digestion et vos niveaux hormonaux dans un équilibre sain.
 
 Lorsque vous êtes stressé, votre système sympathique domine, libérant du cortisol et de l'adrénaline. Ce mode d'urgence constant ralentit votre métabolisme, augmente la faim et pousse votre corps à stocker de la graisse abdominale comme réserve d'énergie d'urgence.
 
@@ -96,7 +96,7 @@ Au-delà du physique, activer votre parasympathique réduit l'anxiété, amélio
 
 ## Conseils pratiques pour débuter
 
-- Choisissez un moment constant, idéalement le matin ou une heure avant le coucher
+- Choisissez un moment fixe, idéalement le matin ou une heure avant le coucher
 - Commencez par 5 minutes et progressez graduellement vers 10 minutes
 - Pratiquez dans un endroit calme, confortable et sans distractions
 - Associez la respiration à un geste quotidien : avant le café, après le réveil, avant les repas
@@ -114,7 +114,7 @@ Oui, cette technique est adaptée à tous les niveaux de condition physique et d
 
 ### Dois-je pratiquer à heures précises ou peut-on respirer n'importe quand ?
 
-Vous pouvez respirer parasympathiquement n'importe quand, mais les résultats sont maximaux avec une routine régulière, de préférence matin et soir. Le soir, c'est particulièrement efficace car cela améliore le sommeil et réduit le cortisol nocturne.
+Vous pouvez pratiquer la respiration parasympathique n'importe quand, mais les résultats sont maximaux avec une routine régulière, de préférence matin et soir. Le soir, c'est particulièrement efficace car cela améliore le sommeil et réduit le cortisol nocturne.
 
 ### La respiration parasympathique remplace-t-elle l'exercice physique ?
 
@@ -122,6 +122,6 @@ Non, la respiration est un complément essentiel mais elle fonctionne mieux comb
 
 ## Commencez votre transformation aujourd'hui
 
-La respiration parasympathique est l'un des outils les plus simples et les plus puissants pour réduire le stress et la graisse abdominale. Elle coûte rien, ne prend que 10 minutes par jour, et offre des bénéfices immédiats et durables.
+La respiration parasympathique est l'un des outils les plus simples et les plus puissants pour réduire le stress et la graisse abdominale. Elle ne coûte rien, ne prend que 10 minutes par jour, et offre des bénéfices immédiats et durables.
 
 Prêts à prendre le contrôle de votre santé ? Téléchargez gratuitement BellyOff et découvrez comment nos trois phases - respiration guidée, posture corrigée et mouvement intelligent - transforment votre ventre et votre bien-être en seulement 10 minutes quotidiennes.

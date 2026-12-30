@@ -65,7 +65,7 @@ L'exercice intense peut paradoxalement augmenter le cortisol à court terme. Pr�
 
 ### 3. Dormir suffisamment
 
-Le sommeil est quand le cortisol diminue naturellement. Viser 7 à 9 heures par nuit aide le corps à réguler cette hormone. Évitez les écrans une heure avant de dormir et maintenez une température fraîche dans la chambre.
+C'est pendant le sommeil que le cortisol diminue naturellement. Viser 7 à 9 heures par nuit aide le corps à réguler cette hormone. Évitez les écrans une heure avant de dormir et maintenez une température fraîche dans la chambre.
 
 ### 4. Surveiller l'alimentation
 
@@ -75,9 +75,9 @@ Réduisez la caféine et l'alcool, qui amplifient la réponse au stress. Augment
 
 BellyOff combine les trois phases essentielles : la respiration (Phase A) pour calmer le cortisol, la posture (Phase B) pour renforcer le centre, et le mouvement (Phase C) pour tonifier efficacement. Ces 10 minutes quotidiennes ciblent la graisse abdominale tout en réduisant le stress.
 
-## L'importance de la cohérence
+## L'importance de la régularité
 
-Réduire le cortisol n'est pas une solution rapide. Les changements apparaissent généralement après 2 à 3 semaines de pratique régulière. La clé est la cohérence : mieux vaut 10 minutes chaque jour qu'une heure trois fois par semaine. Cette approche progressive et durable est exactement ce que BellyOff propose, spécialement pour les adultes de 40 ans et plus.
+Réduire le cortisol n'est pas une solution rapide. Les changements apparaissent généralement après 2 à 3 semaines de pratique régulière. La clé est la régularité : mieux vaut 10 minutes chaque jour qu'une heure trois fois par semaine. Cette approche progressive et durable est exactement ce que BellyOff propose, spécialement pour les adultes de 40 ans et plus.
 
 ## FAQ
 

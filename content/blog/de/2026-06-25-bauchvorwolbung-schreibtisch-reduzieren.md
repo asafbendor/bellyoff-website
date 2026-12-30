@@ -18,17 +18,17 @@ Die gute Nachricht: Bauchvorwölbung beim Sitzen lässt sich durch bewusstes Atm
 
 ### Die Rolle der Sitzhaltung
 
-Beim Sitzen verlagert sich Ihr Körpergewicht auf die Wirbelsäule und die Bauchorgane. Eine schlechte Haltung verstärkt diesen Effekt erheblich. Wenn Sie vornübergeneigt sitzen, wird der Bauchbereich nach vorne gedrückt und die tiefe Bauchmuskulatur bleibt unaktiv. Dies führt dazu, dass sich der Bauch stärker nach aussen wölbt, besonders nach längeren Arbeitstagen.
+Beim Sitzen verlagert sich Ihr Körpergewicht auf die Wirbelsäule und die Bauchorgane. Eine schlechte Haltung verstärkt diesen Effekt erheblich. Wenn Sie vornübergeneigt sitzen, wird der Bauchbereich nach vorne gedrückt und die tiefe Bauchmuskulatur bleibt inaktiv. Dies führt dazu, dass sich der Bauch stärker nach aussen wölbt, besonders nach längeren Arbeitstagen.
 
 ### Der Schwächungseffekt
 
-Die Bauchmuskulatur, besonders der Transversus abdominis, braucht Aktivierung, um fest zu bleiben. Wer stundenlang passiv sitzt, trainiert diese Muskeln nicht. Das Ergebnis: Der Bauch wirkt schwächer und weniger straffgespannt. Mit zunehmendem Alter wird dieser Effekt noch deutlicher, da der Körper natürlicherweise weniger Muskeltonus aufrechterhält.
+Die Bauchmuskulatur, besonders der Transversus abdominis, braucht Aktivierung, um fest zu bleiben. Wer stundenlang passiv sitzt, trainiert diese Muskeln nicht. Das Ergebnis: Der Bauch wirkt schwächer und weniger straff gespannt. Mit zunehmendem Alter wird dieser Effekt noch deutlicher, da der Körper natürlicherweise weniger Muskeltonus aufrechterhält.
 
 ## Phase A: Atemtechniken zur Bauchstabilisierung
 
 ### Zwerchfell-Atmung am Schreibtisch
 
-Die richtige Atemtechnik ist die Grundlage der BellyOff-Methode. Atmen Sie langsam durch die Nase ein und lassen Sie dabei den Bauch nach aussen dehnen, ohne die Schultern hochzuziehen. Halten Sie kurz an und atmen Sie dann langsam aus. Diese Zwerchfell-Atmung aktiviert die tiefe Bauchmuskulatur und gibt Ihnen ein Gefühl für die richtige Engagement-Position.
+Die richtige Atemtechnik ist die Grundlage der BellyOff-Methode. Atmen Sie langsam durch die Nase ein und lassen Sie dabei den Bauch sich nach aussen dehnen, ohne die Schultern hochzuziehen. Halten Sie kurz an und atmen Sie dann langsam aus. Diese Zwerchfell-Atmung aktiviert die tiefe Bauchmuskulatur und gibt Ihnen ein Gefühl für die richtige Anspannungsposition.
 
 Führen Sie diese Atemübung mehrmals täglich durch:
 
@@ -56,7 +56,7 @@ Achten Sie auf folgende Punkte:
 
 ### Häufige Fehler vermeiden
 
-Viele Menschen lehnen sich beim Arbeiten nach vorne, was die Bauchvorwölbung verschlimmert. Andere wölben ihren Rücken zu sehr durch (Hohlkreuz). Beides ist ungünstig. Streben Sie stattdessen eine neutrale Wirbelsäulenhaltung an, bei der Ihre natürlichen Kurven erhalten bleiben, aber nicht übertrieben werden.
+Viele Menschen lehnen sich beim Arbeiten nach vorne, was die Bauchvorwölbung verschlimmert. Andere wölben ihren Rücken zu sehr durch (Hohlkreuz). Beides ist ungünstig. Streben Sie stattdessen eine neutrale Wirbelsäulenhaltung an, bei der Ihre natürlichen Krümmungen erhalten bleiben, aber nicht übertrieben werden.
 
 ## Phase C: Kleine Bewegungspausen
 
@@ -105,7 +105,7 @@ Selbstverständlich. Die Prinzipien von Phase A (Atmung), Phase B (Haltung) und 
 
 ### Gibt es Nebenwirkungen bei täglichem Training?
 
-Nein, wenn Sie korrekt trainieren. Achten Sie jedoch darauf, nicht zu überanstrengen. Beginnen Sie mit Phase A und Phase B, bevor Sie intensivere Bewegungen von Phase C durchführen. Sollten Sie Rückenschmerzen oder andere Beschwerden haben, konsultieren Sie einen Arzt, bevor Sie mit neuem Training beginnen.
+Nein, wenn Sie korrekt trainieren. Achten Sie jedoch darauf, sich nicht zu überanstrengen. Beginnen Sie mit Phase A und Phase B, bevor Sie intensivere Bewegungen von Phase C durchführen. Sollten Sie Rückenschmerzen oder andere Beschwerden haben, konsultieren Sie einen Arzt, bevor Sie mit neuem Training beginnen.
 
 ## Fazit und nächste Schritte
 

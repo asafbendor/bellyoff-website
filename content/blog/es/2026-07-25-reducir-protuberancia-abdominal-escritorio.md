@@ -38,7 +38,7 @@ Mantén tu espalda contra el respaldo de la silla, con un pequeño arco natural 
 - Asegúrate de que tus codos formen un ángulo de 90 grados
 - Los hombros deben estar relajados, no elevados hacia las orejas
 
-### Engagement abdominal consciente
+### Activación abdominal consciente
 
 Mientras estás sentado, contrae suavemente los músculos abdominales sin contener la respiración. Imagina que estás brindándole soporte a tu espalda desde el frente.
 
@@ -85,11 +85,11 @@ Tu espacio físico influye en tu postura y bienestar.
 - Invierte en una silla que soporte la curva lumbar natural
 - Coloca tu teclado y ratón a la altura del codo
 - Mantén los pies apoyados en el suelo o en un reposapiés
-- Una escritorio a la altura correcta reduce la tensión en hombros y espalda
+- Un escritorio a la altura correcta reduce la tensión en hombros y espalda
 
 ### Cambios de posición
 
-Si es posible, alterna entre una silla tradicional y un escritorio de pie durante el día. Aunque estar de pie requiere menos esfuerzo abdominal que ciertos ejercicios, aún es mejor que la sedación constante.
+Si es posible, alterna entre una silla tradicional y un escritorio de pie durante el día. Aunque estar de pie requiere menos esfuerzo abdominal que ciertos ejercicios, aún es mejor que el sedentarismo constante.
 
 ## Paso 5: Prepárate para ejercicio estructurado fuera de horas de trabajo
 
@@ -124,7 +124,7 @@ La postura correcta es fundamental y reduce la protuberancia abdominal notableme
 
 ### ¿Qué ajustes debo hacer si trabajo desde casa?
 
-Los mismos principios aplican. Crea un espacio de trabajo dedicado con una silla de apoyo, mantén tu pantalla a la altura del ojo y realiza pausas de movimiento cada hora. Trabajar desde casa ofrece la ventaja de poder hacer una sesión rápida de BellyOff durante tu descanso del almuerzo.
+Los mismos principios aplican. Crea un espacio de trabajo dedicado con una silla de apoyo, mantén tu pantalla a la altura de los ojos y realiza pausas de movimiento cada hora. Trabajar desde casa ofrece la ventaja de poder hacer una sesión rápida de BellyOff durante tu descanso del almuerzo.
 
 ---
 

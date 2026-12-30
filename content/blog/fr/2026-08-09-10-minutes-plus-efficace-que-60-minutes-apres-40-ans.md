@@ -1,5 +1,5 @@
 ---
-title: "Pourquoi 10 minutes par jour sont plus efficaces que 60 minutes pour le corps après 40 ans?"
+title: "Pourquoi 10 minutes par jour sont plus efficaces que 60 minutes pour le corps après 40 ans ?"
 date: "2026-08-09"
 lang: "fr"
 category: "movement"
@@ -44,7 +44,7 @@ Avec une meilleure posture, vous créez aussi une meilleure pression intra-abdom
 
 ### Phase C: Le mouvement fonctionnel
 
-Les dernières deux minutes se concentrent sur des mouvements simples mais puissants. Ces exercices ciblent spécifiquement la graisse abdominale sans surcharger les articulations, une préoccupation majeure après 40 ans. Le mouvement fonctionnel signifie que vous entraînez votre corps comme vous l'utilisez dans la vie quotidienne.
+Les deux dernières minutes se concentrent sur des mouvements simples mais puissants. Ces exercices ciblent spécifiquement la graisse abdominale sans surcharger les articulations, une préoccupation majeure après 40 ans. Le mouvement fonctionnel signifie que vous entraînez votre corps comme vous l'utilisez dans la vie quotidienne.
 
 ## Comment 10 minutes battent 60 minutes en pratique
 
@@ -80,7 +80,7 @@ C'est un conseil général valable pour la santé cardiovasculaire globale. Cepe
 
 ### Vais-je voir des résultats en seulement dix minutes par jour?
 
-Oui, mais la patience est clé. Après deux semaines, vous remarquerez plus d'énergie. Après quatre semaines, votre posture s'améliorera visiblement. Après huit semaines, la réduction de la graisse abdominale devient évidente. La cohérence prime sur tout.
+Oui, mais la patience est la clé. Après deux semaines, vous remarquerez plus d'énergie. Après quatre semaines, votre posture s'améliorera visiblement. Après huit semaines, la réduction de la graisse abdominale devient évidente. La cohérence prime sur tout.
 
 ### Est-ce que 10 minutes est suffisant si je suis très en surpoids?
 

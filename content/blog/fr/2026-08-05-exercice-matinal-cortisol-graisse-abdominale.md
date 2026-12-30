@@ -32,7 +32,7 @@ Le cortisol influence aussi votre appétit, votre sommeil et votre niveau d'éne
 
 ### Synchronisation avec le rythme circadien
 
-Votre cortisol suit un rythme circadien naturel : il atteint son pic vers 6 h 30 du matin (ce qui vous aide à vous réveiller) puis diminue progressivement jusqu'au soir. En vous entraînant tôt, vous capitalisiez sur ce pic naturel de cortisol sans le laisser s'accumuler. L'exercice précoce canalise cette hormone vers une utilisation constructive : l'énergie et la performance physique.
+Votre cortisol suit un rythme circadien naturel : il atteint son pic vers 6 h 30 du matin (ce qui vous aide à vous réveiller) puis diminue progressivement jusqu'au soir. En vous entraînant tôt, vous capitalisez sur ce pic naturel de cortisol sans le laisser s'accumuler. L'exercice précoce canalise cette hormone vers une utilisation constructive : l'énergie et la performance physique.
 
 ### Réduction des pics de cortisol d'après-midi
 
@@ -56,7 +56,7 @@ BellyOff utilise une méthodologie structurée en trois phases pour optimiser vo
 
 ### Pourquoi 10 minutes chaque matin suffisent
 
-BellyOff offre des séances courtes et efficaces parce que l'exercice matinal ne doit pas être exhaustif pour réguler le cortisol. Dix minutes de mouvement intentionnel avec respiration consciente suffit à :
+BellyOff offre des séances courtes et efficaces parce que l'exercice matinal ne doit pas être épuisant pour réguler le cortisol. Dix minutes de mouvement intentionnel avec respiration consciente suffisent à :
 
 - Établir un rythme de cortisol sain
 - Activer le métabolisme pour la journée

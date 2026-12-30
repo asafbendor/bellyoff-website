@@ -1,9 +1,9 @@
 ---
-title: "Wie anterolaterale Beckenkippung zu Bauchvorwölbung führt: Die posturale Verbindung"
+title: "Wie anteriore Beckenkippung zu Bauchvorwölbung führt: Die posturale Verbindung"
 date: "2026-07-29"
 lang: "de"
 category: "posture"
-excerpt: "Anterolaterale Beckenkippung ist eine häufige Haltungsstörung, die den Bauch unnötig hervortreten lässt. Durch die Korrektur dieser Beckenhaltung können Menschen über 40 ihre Bauchkontur verbessern und ihre Kernstabilität erhöhen."
+excerpt: "Anteriore Beckenkippung ist eine häufige Haltungsstörung, die den Bauch unnötig hervortreten lässt. Durch die Korrektur dieser Beckenhaltung können Menschen über 40 ihre Bauchkontur verbessern und ihre Kernstabilität erhöhen."
 slug: "anterolaterale-beckenkippung-bauchvorwoelbung"
 image: "/blog/anterior-pelvic-tilt-belly-2.jpg"
 image_alt: "Hohlkreuz: eine Frau in den Vierzigern steht im Profil vor einer glatten Wand, eine Hand am unteren Rücken, prüft ihre Haltung"
@@ -20,7 +20,7 @@ Bei Menschen über 40 ist diese Fehlhaltung besonders verbreitet, da die Rumpfmu
 
 ### Was ist anterolaterale Beckenkippung?
 
-Anterolaterale Beckenkippung bedeutet, dass das Becken sich gleichzeitig nach vorne neigt und zur Seite verschiebt. Im Gegensatz zur einfachen Beckenkippung nach vorne (anteriore Pelvic Tilt) hat diese Variation eine seitliche Komponente. Das Becken kippt nach vorne und oben auf einer Seite, während es auf der anderen Seite nach unten sinkt.
+Anterolaterale Beckenkippung bedeutet, dass das Becken sich gleichzeitig nach vorne neigt und zur Seite verschiebt. Im Gegensatz zur einfachen Beckenkippung nach vorne (anteriore Beckenkippung) hat diese Variation eine seitliche Komponente. Das Becken kippt nach vorne und oben auf einer Seite, während es auf der anderen Seite nach unten sinkt.
 
 Diese komplexe Fehlhaltung entsteht durch muskuläre Ungleichgewichte: verkürzte Hüftflexoren, schwache Gesäßmuskeln und eine überaktive untere Rückenmuskulatur. Das Resultat ist eine kompromittierte Rumpfstabilität und eine visuell prominente Bauchregion.
 
@@ -46,7 +46,7 @@ Gleichzeitig verschiebt sich das Körpergewicht nach vorne. Dies zieht die Bauch
 
 ### Der Effekt auf die Körperlinie
 
-Die anterolaterale Beckenkippung erzeugt eine charakteristische Silhouette: ein nach vorne gewölbter Bauch, ein übertriebener Hohlkreuz und eine nach vorne geneigte Wirbelsäule. Diese Haltung sieht nicht nur weniger athletisch aus, sie belastet auch die Wirbelsäule und erhöht das Verletzungsrisiko.
+Die anterolaterale Beckenkippung erzeugt eine charakteristische Silhouette: ein nach vorne gewölbter Bauch, ein übertriebenes Hohlkreuz und eine nach vorne geneigte Wirbelsäule. Diese Haltung sieht nicht nur weniger athletisch aus, sie belastet auch die Wirbelsäule und erhöht das Verletzungsrisiko.
 
 Die gute Nachricht ist, dass diese Haltungsveränderungen durch regelmäßiges Training behoben werden können. Mit den richtigen Übungen kann eine Person ihre Beckenhaltung korrigieren und den Bauch in wenigen Wochen sichtbar verändern.
 

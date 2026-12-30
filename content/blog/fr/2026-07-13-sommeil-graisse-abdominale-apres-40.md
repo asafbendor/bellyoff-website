@@ -40,7 +40,7 @@ C'est particulièrement vrai pour les aliments sucrés et gras. Votre cerveau, f
 
 ### À quel point cela impacte-t-il votre ventre ?
 
-Des études montrent que les personnes mal dormies gagnent environ 1 kg par mois supplémentaire comparées à celles qui dorment 7-8 heures. Après 40 ans, ce gain s'accumule préférentiellement au ventre, où la concentration de récepteurs de cortisol est la plus forte.
+Des études montrent que les personnes qui dorment mal gagnent environ 1 kg par mois supplémentaire comparées à celles qui dorment 7-8 heures. Après 40 ans, ce gain s'accumule préférentiellement au ventre, où la concentration de récepteurs de cortisol est la plus forte.
 
 ## Métabolisme ralenti : le coup de frein caché
 
@@ -70,7 +70,7 @@ Un sommeil régulier + un exercice quotidien = la meilleure combinaison pour ré
 
 Le mouvement matinal améliore aussi votre qualité de sommeil la nuit suivante, créant un cercle vertueux.
 
-### Aliments et boissons qui aide(nt) le sommeil
+### Aliments et boissons qui aident le sommeil
 
 - Évitez la caféine après 14h
 - Réduisez l'alcool : il fragmente le sommeil

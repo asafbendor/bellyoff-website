@@ -12,7 +12,7 @@ image_caption: "Hohlkreuz-Symptome zeigen sich im Spiegel, bevor sie als Schmerz
 
 ## Wie erkennst du, dass deine Beckenkippung deinen Bauch verursacht?
 
-Eine fehlerhafte Beckenkippung ist einer der Hauptgründe, warum dein Bauch prominent wirkt - unabhängig davon, wie viel du trainierst. Mit zunehmendem Alter verlieren wir natürlicherweise an Muskeltonus im Rumpf, was zu einer vorderen Beckenkippung führt. Dies bedeutet, dass dein Becken nach vorne kippt, während dein Bauch nach außen wölbt. Das Problem ist nicht unbedingt zu viel Bauchfett, sondern eher eine schlechte Körperausrichtung, die deine Bauchmuskeln dehnt und schwächt. Die gute Nachricht: Mit gezielten Übungen und Bewusstsein kannst du deine Körperhaltung korrigieren und deinen Bauch straffer machen.
+Eine fehlerhafte Beckenkippung ist einer der Hauptgründe, warum dein Bauch prominent wirkt - unabhängig davon, wie viel du trainierst. Mit zunehmendem Alter verlieren wir natürlicherweise an Muskeltonus im Rumpf, was zu einer vorderen Beckenkippung führt. Dies bedeutet, dass dein Becken nach vorne kippt, während sich dein Bauch nach außen wölbt. Das Problem ist nicht unbedingt zu viel Bauchfett, sondern eher eine schlechte Körperausrichtung, die deine Bauchmuskeln dehnt und schwächt. Die gute Nachricht: Mit gezielten Übungen und Bewusstsein kannst du deine Körperhaltung korrigieren und deinen Bauch straffer machen.
 
 ## 5 Zeichen, dass deine Beckenkippung dein Problem ist
 
@@ -20,7 +20,7 @@ Eine fehlerhafte Beckenkippung ist einer der Hauptgründe, warum dein Bauch prom
 
 Viele Menschen über 40 sind frustriert, weil sie regelmäßig trainieren, aber ihr Bauch bleibt prominent. Wenn dein Bauch trotz regelmäßiger Bewegung hervorsteht, liegt das Problem oft nicht an mangelnder Aktivität, sondern an deiner Körperhaltung.
 
-Eine vordere Beckenkippung dehnt deine Bauchmuskeln permanent. Das bedeutet, dass selbst die stärksten Bauchmuskeln unter dieser Dehnung nicht sichtbar werden können. Es ist wie bei einem ausgedehnten Gummiband - selbst wenn es Kraft hat, sieht es trotzdem länglich aus.
+Eine vordere Beckenkippung dehnt deine Bauchmuskeln permanent. Das bedeutet, dass selbst die stärksten Bauchmuskeln unter dieser Dehnung nicht sichtbar werden können. Es ist wie bei einem gedehnten Gummiband - selbst wenn es Kraft hat, sieht es trotzdem länglich aus.
 
 ### 2. Dein unterer Rücken hat ein starkes Hohlkreuz
 
@@ -50,11 +50,11 @@ Diese Ausrichtung wird oft als "rib flare" bezeichnet. Sie ist eng mit dem Becke
 
 Die Beckenkippung ist nicht nur ein ästhetisches Problem. Eine fehlerhafte Ausrichtung kann zu chronischen Rückenschmerzen, Hüftproblemen und sogar Verdauungsproblemen führen. Wenn dein Bauch nach vorne kippt, werden deine inneren Organe auch nach vorne verschoben, was den Verdauungsprozess beeinträchtigen kann.
 
-Die richtige Körperhaltung ist das Fundament für einen starken, flachen Bauch. Dies ist ein Hauptgrund, warum die BellyOff-App Phase B (Postur-Training) so wichtig ist. Diese Phase konzentriert sich speziell auf die Korrektur von Ausrichtungsproblemen, um dir zu helfen, einen flachen, straffen Bauch zu entwickeln.
+Die richtige Körperhaltung ist das Fundament für einen starken, flachen Bauch. Dies ist ein Hauptgrund, warum Phase B (Haltungstraining) der BellyOff-App so wichtig ist. Diese Phase konzentriert sich speziell auf die Korrektur von Ausrichtungsproblemen, um dir zu helfen, einen flachen, straffen Bauch zu entwickeln.
 
 ## Wie korrigierst du deine Beckenkippung?
 
-Die 3-Phase-Methode von BellyOff ist speziell für dieses Problem entwickelt worden. Phase A (Atemarbeit) hilft dir, deine tiefsten Bauchmuskelschichten zu aktivieren. Phase B (Postur-Training) lehrt dich, dein Becken richtig auszurichten. Phase C (Bewegung) verfestigt diese neuen Gewohnheiten in deinem Alltag.
+Die 3-Phasen-Methode von BellyOff ist speziell für dieses Problem entwickelt worden. Phase A (Atemarbeit) hilft dir, deine tiefsten Bauchmuskelschichten zu aktivieren. Phase B (Haltungstraining) lehrt dich, dein Becken richtig auszurichten. Phase C (Bewegung) verfestigt diese neuen Gewohnheiten in deinem Alltag.
 
 Beginne damit, mehr Bewusstsein für deine Haltung zu entwickeln. Wenn du aufrecht sitzt oder stehst, stelle dir vor, dass dein Schambein und deine Rippen in einer vertikalen Linie übereinander liegen. Dies ist deine neutrale Beckenhaltung. Regelmäßiges Training mit gezielten Übungen wird diese Position allmählich zur neuen Norm für dich machen.
 
@@ -70,7 +70,7 @@ Nein, eine echte Haltungskorrektur braucht Zeit. Nach etwa zwei bis drei Wochen 
 
 ### Welche Übungen helfen am meisten gegen Beckenkippung?
 
-Atemübungen (Phase A), Planks, Bird Dogs, glute bridges und Hüftbeuger-Dehnungen sind besonders wirksam. Mit BellyOff erhältst du genau abgestimmte 10-Minuten-Routinen, die all diese Elemente kombinieren. Die App führt dich durch die richtige Ausführung, damit du schneller Ergebnisse siehst.
+Atemübungen (Phase A), Planks, Bird Dogs, Glute Bridges und Hüftbeuger-Dehnungen sind besonders wirksam. Mit BellyOff erhältst du genau abgestimmte 10-Minuten-Routinen, die all diese Elemente kombinieren. Die App führt dich durch die richtige Ausführung, damit du schneller Ergebnisse siehst.
 
 ### Brauche ich einen Personal Trainer, um meine Haltung zu korrigieren?
 

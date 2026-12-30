@@ -20,7 +20,7 @@ Das Beste: Man kann diesen Muskel mit gezielten Atemübungen, korrekter Körperh
 
 ### Der Fehler der klassischen Crunches
 
-Traditionelle Bauchübungen wie Standard-Crunches trainieren hauptsächlich den Rectus abdominis, den oberflächlichen "Sixpack"-Muskel. Sie aktivieren den Transversus abdominis kaum oder gar nicht. Das Ergebnis: Man baut oberflächliche Muskeln auf, aber der Bauch bleibt locker und unbefestigt.
+Traditionelle Bauchübungen wie Standard-Crunches trainieren hauptsächlich den Rectus abdominis, den oberflächlichen "Sixpack"-Muskel. Sie aktivieren den Transversus abdominis kaum oder gar nicht. Das Ergebnis: Man baut oberflächliche Muskeln auf, aber der Bauch bleibt locker und ungestrafft.
 
 Der Transversus abdominis braucht eine andere Art von Reiz. Er reagiert auf isometrische Spannung, kontrollierte Atmung und stabilisierende Bewegungen. Diese erfordern ein anderes Trainingskonzept als die knallharten, schnellen Bewegungen, die in vielen Programmen populär sind.
 
@@ -28,7 +28,7 @@ Der Transversus abdominis braucht eine andere Art von Reiz. Er reagiert auf isom
 
 Viele Menschen atmen während des Trainings flach oder halten sogar an. Das ist fatal für die Aktivierung des Transversus abdominis. Dieser Muskel arbeitet eng mit dem Zwerchfell zusammen, das unser wichtigster Atemmuskel ist. Richtige Atmung ist nicht nur für die Muskelaktivierung wichtig, sondern auch für die Kernstabilität und die richtige Körperhaltung.
 
-## Die 3-Phase-Methode: So aktivierst du den Transversus abdominis richtig
+## Die 3-Phasen-Methode: So aktivierst du den Transversus abdominis richtig
 
 BellyOff basiert auf einem bewährten Ansatz mit drei ineinandergreifenden Phasen. Jede Phase baut auf der anderen auf und aktiviert den Transversus abdominis progressiv.
 
@@ -107,6 +107,6 @@ Das Training trainiert den Muskel, aber Ernährung bestimmt, wie sichtbar er wir
 
 ## Beginne heute
 
-Der Transversus abdominis ist dein Geheimnis für einen flacheren Bauch. Mit nur 10 Minuten täglich kannst du diesen mächtigen, oft übersehenen Muskel aktivieren und trainieren. BellyOff macht es einfach: Laden die App kostenlos herunter und folge den drei Phasen. Du wirst überrascht sein, wie schnell sich dein Bauch und dein Selbstbewusstsein verändern.
+Der Transversus abdominis ist dein Geheimnis für einen flacheren Bauch. Mit nur 10 Minuten täglich kannst du diesen mächtigen, oft übersehenen Muskel aktivieren und trainieren. BellyOff macht es einfach: Lade die App kostenlos herunter und folge den drei Phasen. Du wirst überrascht sein, wie schnell sich dein Bauch und dein Selbstbewusstsein verändern.
 
 Fang heute an. Dein zukünftiges Ich wird es dir danken.

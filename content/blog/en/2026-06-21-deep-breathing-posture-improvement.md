@@ -38,7 +38,7 @@ This automatic engagement happens because your body follows the path of least re
 
 Your posture, breathing, and belly appearance are linked. Slouching compresses your abdominal organs and creates bloating. Poor posture also weakens your core, making belly reduction harder. Deep breathing reverses this chain: better breathing leads to better posture, which engages your core, supports your spine, and naturally tightens your midsection.
 
-This is why the 3-phase method used in BellyOff's workout approach works so well. Phase A focuses on breathing foundation, Phase B builds postural awareness, and Phase C adds movement that reinforces both. You're not fighting against your body's default patterns; you're working with your physiology.
+This is why the 3-phase method used in BellyOff's workout approach works so well. Phase A focuses on a breathing foundation, Phase B builds postural awareness, and Phase C adds movement that reinforces both. You're not fighting against your body's default patterns; you're working with your physiology.
 
 ## Breathing Patterns That Reshape Your Posture
 

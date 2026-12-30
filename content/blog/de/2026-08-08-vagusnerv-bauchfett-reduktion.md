@@ -22,7 +22,7 @@ Ein überaktives Nervensystem führt zu chronisch erhöhtem Cortisol. Bei Person
 
 ### Der Parasympathikus als Fettabbau-Aktivator
 
-Wenn der Vagusnerv aktiviert ist, beruhigt sich Ihr ganzes Nervensystem. Ihr Cortisollevel sinkt, die Verdauung wird effizienter, und der Körper wechselt von "Kampf-oder-Flucht" in "Aufbau-und-Reparatur" Modus. In diesem entspannten Zustand können Sie leichter abnehmen, Muskulatur aufbauen und weniger Bauchfett anlagern.
+Wenn der Vagusnerv aktiviert ist, beruhigt sich Ihr ganzes Nervensystem. Ihr Cortisollevel sinkt, die Verdauung wird effizienter, und der Körper wechselt von "Kampf-oder-Flucht" in den "Aufbau-und-Reparatur"-Modus. In diesem entspannten Zustand können Sie leichter abnehmen, Muskulatur aufbauen und weniger Bauchfett anlagern.
 
 ## Die 3-Phasen-Methode: Vagusnerv aktivieren durch BellyOff
 
@@ -32,11 +32,11 @@ BellyOff nutzt ein bewährtes System, das speziell für Personen ab 40 Jahren en
 
 Die Basis jeder Vagusnerv-Aktivierung ist tiefe, kontrollierte Atmung. Phase A konzentriert sich auf:
 
-- Zwerchfellbeatmung (abdominale Atmung) statt flache Brustatmung
+- Zwerchfellatmung (abdominale Atmung) statt flacher Brustatmung
 - Längere Ausatmung als Einatmung (4-6 Sekunden ein, 6-8 Sekunden aus)
 - Rhythmische Atemfolgen, die den Parasympathikus sofort beruhigen
 
-Diese einfachen Atemtechniken senken die Herzfrequenzrate, reduzieren Adrenalin und aktivieren den Vagusnerv innerhalb weniger Minuten. Sie können Phase A morgens oder vor Mahlzeiten praktizieren.
+Diese einfachen Atemtechniken senken die Herzfrequenz, reduzieren Adrenalin und aktivieren den Vagusnerv innerhalb weniger Minuten. Sie können Phase A morgens oder vor Mahlzeiten praktizieren.
 
 ### Phase B: Haltung und Körperbewusstsein
 
@@ -46,14 +46,14 @@ Eine aufrechte, entspannte Körperhaltung ermöglicht tiefere Atmung und bessere
 - Nacken- und Kopfposition (Vagus läuft durch den Nackenbereich)
 - Entspannte Kiefer und Gesichtsmuskeln (oft ein Spannungsherd)
 
-Eine bessere Haltung verbessert auch die Bauchmuskelaktivation und unterstützt einen flacheren Bauch.
+Eine bessere Haltung verbessert auch die Bauchmuskelaktivierung und unterstützt einen flacheren Bauch.
 
 ### Phase C: Bewegung mit Vagusnerv-Fokus
 
 Sanfte, rhythmische Bewegungen verstärken die Vagusnerv-Aktivierung. Phase C beinhaltet:
 
 - Leichte kardiovaskuläre Aktivität, die Entspannung fördert
-- Dehnungen, die den Vagusnerv-Verlauf folgen
+- Dehnungen, die dem Vagusnerv-Verlauf folgen
 - Koordinierte Bewegungen, die Atmung und Bewegung verbinden
 
 Diese Kombination aus Atem, Haltung und Bewegung ist das Geheimnis, warum BellyOff so wirksam ist. Die 10-Minuten-Sessions sind kurz genug, um täglich machbar zu sein, aber intensiv genug, um echte Ergebnisse zu liefern.
@@ -62,7 +62,7 @@ Diese Kombination aus Atem, Haltung und Bewegung ist das Geheimnis, warum BellyO
 
 ### Tägliche Atempraxis
 
-Nehmen Sie sich morgens 2-3 Minuten Zeit für tiefe Zwerchfellatmung. Dies setzt den Ton für den ganzen Tag und halten Sie Ihren Parasympathikus aktiviert. Wiederholen Sie dies auch vor dem Essen, um die Verdauung zu unterstützen.
+Nehmen Sie sich morgens 2-3 Minuten Zeit für tiefe Zwerchfellatmung. Dies setzt den Ton für den ganzen Tag und hält Ihren Parasympathikus aktiviert. Wiederholen Sie dies auch vor dem Essen, um die Verdauung zu unterstützen.
 
 ### Kaltes Wasser und der Tauchreflex
 
@@ -70,7 +70,7 @@ Eine kurze, kalte Dusche (besonders im Gesicht) aktiviert den Tauchreflex, der d
 
 ### Summen und Vokalisierung
 
-Der Vagus verbindet das Gehirn mit den Stimmorganen. Humming, Singen oder sogar kräftiges Aussprechen von Vokalen aktiviert diesen Nerv. Dies erklärt, warum Singen und Meditation so entspannend wirken.
+Der Vagus verbindet das Gehirn mit den Stimmorganen. Summen, Singen oder sogar kräftiges Aussprechen von Vokalen aktiviert diesen Nerv. Dies erklärt, warum Singen und Meditation so entspannend wirken.
 
 ### Soziale Bindung
 
@@ -86,7 +86,7 @@ Sie müssen kein Fitnessstudio besuchen oder komplexe Routinen lernen. Jede Sess
 
 ### Wie lange dauert es, bis ich Ergebnisse sehe?
 
-Die ersten Effekte (weniger Blähungen, besser Verdauung) erscheinen oft nach 3-5 Tagen. Sichtbare Bauchfett-Reduktion zeigt sich typischerweise nach 4-6 Wochen regelmäßiger Praxis. Der Vagusnerv reagiert schnell auf Aktivierung, aber Körperzusammensetzung ändert sich graduell.
+Die ersten Effekte (weniger Blähungen, bessere Verdauung) erscheinen oft nach 3-5 Tagen. Sichtbare Bauchfett-Reduktion zeigt sich typischerweise nach 4-6 Wochen regelmäßiger Praxis. Der Vagusnerv reagiert schnell auf Aktivierung, aber Körperzusammensetzung ändert sich graduell.
 
 ### Kann ich den Vagusnerv auch ohne Sport aktivieren?
 
@@ -94,7 +94,7 @@ Ja, reine Atemtechniken und Entspannung aktivieren den Vagusnerv. Bewegung verst
 
 ### Ist die Vagusnerv-Aktivierung für alle sicher?
 
-Für die meisten Menschen ist Vagusnerv-Aktivierung sehr sicher. Falls Sie Herzrhythmus-Störungen haben oder auf bestimmte Medikamente nehmen, sprechen Sie mit Ihrem Arzt, bevor Sie intensiv trainieren. BellyOff ist niedrig-intensiv und daher für fast alle geeignet.
+Für die meisten Menschen ist Vagusnerv-Aktivierung sehr sicher. Falls Sie Herzrhythmus-Störungen haben oder bestimmte Medikamente einnehmen, sprechen Sie mit Ihrem Arzt, bevor Sie intensiv trainieren. BellyOff ist niedrig-intensiv und daher für fast alle geeignet.
 
 ### Kann ich BellyOff zusammen mit anderen Trainingsprogrammen machen?
 

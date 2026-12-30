@@ -44,7 +44,7 @@ export const GUIDES: Guide[] = [
           'Short sessions leave you less sore, so you are more likely to show up again tomorrow.',
         ] },
         { h: 'What to do in those minutes', body: [
-          'Mix simple strength moves with a little raised heart rate. Both help.',
+          'Mix simple strength moves with a slightly raised heart rate. Both help.',
           'Progress gradually. Adding a minute or a rep each week is real progress.',
           'Pair the movement with everyday walking, which adds up quietly.',
         ] },
@@ -94,7 +94,7 @@ export const GUIDES: Guide[] = [
         ] },
         { h: 'Why it suits over 40', body: [
           'It is joint-friendly, so you can do it daily without breaking down.',
-          'It is easy to attach to routine, after meals or as a commute.',
+          'It is easy to attach to your routine, after meals or as a commute.',
           'Pairing walks with short strength sessions protects muscle while you lose fat.',
         ] },
       ],
@@ -232,7 +232,7 @@ export const GUIDES: Guide[] = [
       metaTitle: 'How long does it take to lose belly fat? | BellyOff',
       metaDescription: 'Most people see meaningful belly-fat change over 8 to 12 weeks of consistent effort. Why it is gradual, and how to keep going.',
       short: 'Expect meaningful change over 8 to 12 weeks of consistency, not days. Slow and steady is normal and healthy.',
-      intro: 'Belly fat is often the last to go, and that is normal. A realistic, healthy pace is gradual, and chasing faster than that usually backfires. The good news is that consistent small efforts compound.',
+      intro: 'Belly fat is often the last to go, and that is normal. A realistic, healthy pace is gradual, and chasing faster results than that usually backfires. The good news is that consistent small efforts compound.',
       sections: [
         { h: 'A realistic timeline', body: [
           'First few weeks: habits form and you feel better before the mirror shows much.',

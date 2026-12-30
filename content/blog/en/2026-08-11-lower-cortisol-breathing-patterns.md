@@ -16,7 +16,7 @@ Cortisol, your body's primary stress hormone, directly influences where you stor
 
 ## Understanding Cortisol and Why It Matters After 40
 
-As we enter our 40s and beyond, our bodies become increasingly sensitive to chronic stress. Cortisol levels that might have been managed easily in our younger years now accumulate more readily around the abdomen. This isn't just about appearance - excess belly fat linked to high cortisol increases inflammation and metabolic dysfunction.
+As we enter our 40s and beyond, our bodies become increasingly sensitive to chronic stress. Cortisol levels that might have been managed easily in our younger years now cause fat to accumulate more readily around the abdomen. This isn't just about appearance - excess belly fat linked to high cortisol increases inflammation and metabolic dysfunction.
 
 When cortisol stays elevated for hours, your body enters a "fight-or-flight" state that blocks fat burning and promotes muscle breakdown. For adults 40 and older, this metabolic shift is particularly challenging because muscle naturally declines with age. Controlling cortisol through breathing becomes a powerful tool for preserving lean mass and supporting sustainable weight management.
 

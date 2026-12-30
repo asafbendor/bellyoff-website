@@ -117,7 +117,7 @@ No mantengas la respiración. Muchas personas contienen la respiración durante 
 
 No tenses demasiado. Si sientes tensión en el cuello o los hombros, estás utilizando los músculos equivocados. La activación debe sentirse profunda y suave.
 
-No abandones demasiado pronto. Se necesitan 3-4 semanas de práctica consistente para que tu cuerpo reapropie esta activación como automática. La persistencia es clave.
+No abandones demasiado pronto. Se necesitan 3-4 semanas de práctica consistente para que tu cuerpo incorpore esta activación como automática. La persistencia es clave.
 
 ## Rutina diaria de 10 minutos
 
@@ -127,11 +127,11 @@ BellyOff incorpora estos principios en una rutina diaria de apenas 10 minutos:
 - 3 minutos de postura y alineación
 - 5 minutos de movimiento funcional
 
-Esta combinación de las tres fases es especialmente diseñada para adultos mayores de 40 años que desean resultados reales sin lesiones.
+Esta combinación de las tres fases está especialmente diseñada para adultos mayores de 40 años que desean resultados reales sin lesiones.
 
 ## FAQ
 
-### ¿Cuánto tiempo tarda en verse resultados?
+### ¿Cuánto tiempo tardan en verse resultadoss?
 
 La mayoría de usuarios comienzan a sentir cambios en 2-3 semanas con la práctica consistente. Los cambios visibles pueden tomar 6-8 semanas, dependiendo de tu dieta y consistencia. La paciencia es fundamental.
 

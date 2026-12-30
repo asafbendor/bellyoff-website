@@ -41,7 +41,7 @@ El estrés sostenido aumenta la resistencia a la insulina, especialmente despué
 
 El estrés emocional crónico activa el sistema nervioso simpático de manera persistente. Esta activación constante mantiene el cuerpo en un estado de alerta que favorece la inflamación sistémica. La grasa visceral abdominal es metabólicamente activa y produce citocinas inflamatorias que perpetúan este ciclo de inflamación y estrés.
 
-Cuando trabajas en BellyOff, la atención a la respiración (Phase A breathing) ayuda a desactivar esta respuesta de alarma crónica, reduciendo los niveles de inflamación desde el origen.
+Cuando trabajas en BellyOff, la atención a la respiración (Fase A de respiración) ayuda a desactivar esta respuesta de alarma crónica, reduciendo los niveles de inflamación desde el origen.
 
 ### El ciclo estrés-sueño-grasa abdominal
 
@@ -59,7 +59,7 @@ La pérdida natural de masa muscular después de los 40 reduce la cantidad de te
 
 ### Aislamiento social y falta de movimiento
 
-El estrés crónico a menudo lleva al aislamiento social y a la reducción de actividad física. Sin movimiento regular, la circulación se ralentiza y la grasa abdominal se acumula más fácilmente. El ejercicio es tanto un regulador del estrés como un quemador de grasa, por lo que su ausencia agrava el problema doble.
+El estrés crónico a menudo lleva al aislamiento social y a la reducción de actividad física. Sin movimiento regular, la circulación se ralentiza y la grasa abdominal se acumula más fácilmente. El ejercicio es tanto un regulador del estrés como un quemador de grasa, por lo que su ausencia agrava doblemente el problema.
 
 ## Estrategias prácticas para reducir el estrés acumulado
 
@@ -67,7 +67,7 @@ El estrés crónico a menudo lleva al aislamiento social y a la reducción de ac
 
 La respiración controlada reduce directamente los niveles de cortisol. Practicar respiración profunda durante 5-10 minutos diarios reduce la activación del sistema nervioso simpático y favorece el estado parasimpático de descanso y digestión.
 
-El enfoque de BellyOff combina respiración (Phase A) con postura consciente (Phase B) y movimiento suave (Phase C) específicamente para personas de 40 años en adelante. Este método directo aborda la raíz del problema: la respuesta del cuerpo al estrés.
+El enfoque de BellyOff combina respiración (Fase A) con postura consciente (Fase B) y movimiento suave (Fase C) específicamente para personas de 40 años en adelante. Este método directo aborda la raíz del problema: la respuesta del cuerpo al estrés.
 
 ### Crear rutinas de movimiento regulares
 

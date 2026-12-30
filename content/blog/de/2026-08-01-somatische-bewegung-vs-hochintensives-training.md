@@ -39,7 +39,7 @@ Bei Menschen über 40 spielen mehrere Faktoren eine Rolle:
 
 ### Die Rolle von Stress und Nervensystem
 
-Bauchfett ist eng mit chronischem Stress verbunden. Das Nervensystem beeinflusst, wo der Körper Fett speichert. Somatische Bewegung zielt genau hier an: Sie beruhigt das Nervensystem und senkt Cortisol-Spiegel auf natürliche Weise.
+Bauchfett ist eng mit chronischem Stress verbunden. Das Nervensystem beeinflusst, wo der Körper Fett speichert. Somatische Bewegung setzt genau hier an: Sie beruhigt das Nervensystem und senkt den Cortisolspiegel auf natürliche Weise.
 
 Hochintensives Training kann anfangs den Stress erhöhen, besonders wenn das Nervensystem bereits überbelastet ist. Mit Zeit und angemessener Erholung kann es aber auch Stress abbauen.
 
@@ -63,11 +63,11 @@ Apps wie BellyOff nutzen bewährte Ansätze, um Ergebnisse zu maximieren. Die Ph
 
 ## Hochintensives Training: Vorteile und Grenzen
 
-### Kalorienbrennung und Stoffwechselboost
+### Kalorienverbrennung und Stoffwechselboost
 
 HIIT verbrennt schnell Kalorien und erhöht den Nachbrenn-Effekt (EPOC). Dies kann für schnelle erste Erfolge motivierend sein.
 
-### Zeit Effizienz
+### Zeiteffizienz
 
 Ein 10-minütiges intensives Workout kann so effektiv sein wie 30 Minuten moderates Training. Dies spricht Menschen an, die mit Zeitmangel kämpfen.
 
@@ -83,8 +83,8 @@ Ein 10-minütiges intensives Workout kann so effektiv sein wie 30 Minuten modera
 Die Forschung und praktische Ergebnisse zeigen, dass eine Kombination optimal ist:
 
 - Verwenden Sie somatische Bewegung 4-5 Mal pro Woche als Basis
-- Integrieren Sie 1-2 Mal pro Woche moderates bis hohes intensives Training
-- Beginnen Sie immer mit somatischer Basis, besonders wenn Sie über 40 sind
+- Integrieren Sie 1-2 Mal pro Woche moderates bis hochintensives Training
+- Beginnen Sie immer mit einer somatischen Basis, besonders wenn Sie über 40 sind
 
 Diese Balance gibt Ihnen die Stressabbau-Vorteile und die Stoffwechsel-Steigerung ohne das Verletzungsrisiko.
 
@@ -92,7 +92,7 @@ Diese Balance gibt Ihnen die Stressabbau-Vorteile und die Stoffwechsel-Steigerun
 
 ### Konsistenz schlägt Intensität
 
-Drei 10-minütige somatische Sitzungen pro Woche bringen bessere Ergebnisse als zweimal intensives, dann zwei Wochen Pause. Ihr Nervensystem und Ihre Muskeln brauchen Regelmäßigkeit.
+Drei 10-minütige somatische Sitzungen pro Woche bringen bessere Ergebnisse als zweimal intensives Training mit anschließender zweiwöchiger Pause. Ihr Nervensystem und Ihre Muskeln brauchen Regelmäßigkeit.
 
 ### Hören Sie auf Ihren Körper
 
@@ -104,7 +104,7 @@ Bewegung ist nur eine Seite der Medaille. Ausreichend Protein, ausreichend Wasse
 
 ## Warum BellyOff funktioniert
 
-BellyOff wurde speziell für diese Altersgruppe entwickelt. Die App kombiniert somatische Prinzipien mit dem 3-Phasen-Ansatz und bietet täglich 10 Minuten, die in Ihren Alltag passen. Keine Überschreitung, keine unnötigen Verletzungen - nur wirksame, nachhaltige Bewegung.
+BellyOff wurde speziell für diese Altersgruppe entwickelt. Die App kombiniert somatische Prinzipien mit dem 3-Phasen-Ansatz und bietet täglich 10 Minuten, die in Ihren Alltag passen. Keine Überlastung, keine unnötigen Verletzungen - nur wirksame, nachhaltige Bewegung.
 
 ## FAQ
 
@@ -118,7 +118,7 @@ Ja, absolut. Wenn Sie somatische Bewegung mit einer angemessenen Ernährung komb
 
 ### Ist hochintensives Training schlecht für mich?
 
-Nein, aber für viele Menschen über 40 ist es nicht der beste Startpunkt. Beginnen Sie mit somatischer Basis und bauen Sie dann gelegentlich intensivere Elemente ein, wenn sich Ihr Körper stabiler fühlt.
+Nein, aber für viele Menschen über 40 ist es nicht der beste Startpunkt. Beginnen Sie mit einer somatischen Basis und bauen Sie dann gelegentlich intensivere Elemente ein, wenn sich Ihr Körper stabiler fühlt.
 
 ### Wie lange, bis ich Ergebnisse sehe?
 
@@ -126,4 +126,4 @@ Bei konsistenter Praxis können Sie nach 3-4 Wochen erste Veränderungen bemerke
 
 ## Nächste Schritte
 
-Starten Sie noch heute mit BellyOff - kostenlos herunterladen und Ihre ersten 10 Minuten somatischer Bauchbewegung erleben. Ihr Körper wird danken.
+Starten Sie noch heute mit BellyOff - kostenlos herunterladen und Ihre ersten 10 Minuten somatischer Bauchbewegung erleben. Ihr Körper wird es Ihnen danken.

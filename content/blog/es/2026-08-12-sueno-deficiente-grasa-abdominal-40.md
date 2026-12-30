@@ -20,7 +20,7 @@ A partir de los 40 años, el metabolismo se vuelve más sensible a estos cambios
 
 ### Cómo el estrés del sueño afecta tu metabolismo
 
-Cuando no duermes lo suficiente, tu glándula adrenal produce más cortisol. Esta hormona fue diseñada para situaciones de emergencia corta, pero cuando se mantiene elevada durante semanas y meses, ordena a tu cuerpo que almacene energía en forma de grasa, especialmente en el abdomen. Es como si tu cuerpo creyera que está en peligro constante y decidiera guardar reservas de energía en tu vientre.
+Cuando no duermes lo suficiente, tu glándula adrenal produce más cortisol. Esta hormona fue diseñada para situaciones de emergencia breves, pero cuando se mantiene elevada durante semanas y meses, ordena a tu cuerpo que almacene energía en forma de grasa, especialmente en el abdomen. Es como si tu cuerpo creyera que está en peligro constante y decidiera guardar reservas de energía en tu vientre.
 
 Además, el cortisol elevado suprime la función inmunológica y aumenta la inflamación en todo el cuerpo. Esta inflamación crónica contribuye a la resistencia a la insulina, lo que significa que tu cuerpo necesita más insulina para procesar los azúcares. Más insulina significa más almacenamiento de grasa abdominal.
 
@@ -28,7 +28,7 @@ Además, el cortisol elevado suprime la función inmunológica y aumenta la infl
 
 La falta de sueño interfiere directamente con la sensibilidad a la insulina. Tu páncreas debe trabajar más para procesar la glucosa, y con el tiempo, las células se vuelven resistentes. Esta resistencia a la insulina es un factor clave en la acumulación de grasa visceral, la grasa peligrosa que rodea tus órganos internos.
 
-Simultáneamente, la hormona del apetito (grelina) aumenta mientras que la saciedad (leptina) disminuye. Esto significa que después de una noche de mal sueño, tienes más hambre y tu cuerpo no reconoce cuando estás satisfecho. Muchas personas notan que comen 300-500 calorías más en días posteriores a dormir poco.
+Simultáneamente, la hormona del apetito (grelina) aumenta mientras que la saciedad (leptina) disminuye. Esto significa que después de una noche de mal sueño, tienes más hambre y tu cuerpo no reconoce cuándo estás satisfecho. Muchas personas notan que comen 300-500 calorías más en días posteriores a dormir poco.
 
 ## Cambios en el metabolismo después de los 40
 
@@ -68,7 +68,7 @@ Evita comidas pesadas, grasosas o muy picantes en la noche. Intenta comer tu úl
 
 El ejercicio regular es quizás el mejor remedio para mejorar tanto el sueño como la grasa abdominal. No necesitas sesiones largas y agotadoras. De hecho, solo 10 minutos diarios de movimiento enfocado, como el que ofrece BellyOff, puede transformar tu sueño y tu composición corporal.
 
-El programa de BellyOff está diseñado específicamente para personas mayores de 40 años, combinando breathing (fase A), postura (fase B) y movimiento funcional (fase C). Estos elementos trabajan juntos para reducir la grasa abdominal mientras mejoran tu descanso nocturno.
+El programa de BellyOff está diseñado específicamente para personas mayores de 40 años, combinando respiración (fase A), postura (fase B) y movimiento funcional (fase C). Estos elementos trabajan juntos para reducir la grasa abdominal mientras mejoran tu descanso nocturno.
 
 ## FAQ
 

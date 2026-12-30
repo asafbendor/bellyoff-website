@@ -12,7 +12,7 @@ image_caption: "Breathing exercises for sleep bring cortisol to its lowest point
 
 ## How Evening Breathing Routines Help Lower Cortisol and Reduce Belly Fat
 
-Evening breathing routines are a scientifically-backed way to lower cortisol, the stress hormone that drives belly fat storage in adults over 40. When you practice intentional breathing in the evening, you shift your nervous system from sympathetic (fight-or-flight) to parasympathetic (rest-and-digest) mode. This transition signals your body that the day's stressors have passed, allowing cortisol to naturally decline. Lower evening cortisol supports better sleep, reduced inflammation, and crucially, reduced visceral fat accumulation around the midsection. Combined with movement and posture work like those in the BellyOff app's Phase A breathing, Phase B posture, and Phase C movement framework, evening breathing becomes a powerful tool for sustainable belly reduction.
+Evening breathing routines are a scientifically-backed way to lower cortisol, the stress hormone that drives belly fat storage in adults over 40. When you practice intentional breathing in the evening, you shift your nervous system from sympathetic (fight-or-flight) to parasympathetic (rest-and-digest) mode. This transition signals your body that the day's stressors have passed, allowing cortisol to naturally decline. Lower evening cortisol supports better sleep, reduced inflammation, and crucially, reduced visceral fat accumulation around the midsection. Combined with movement and posture work like that in the BellyOff app's Phase A breathing, Phase B posture, and Phase C movement framework, evening breathing becomes a powerful tool for sustainable belly reduction.
 
 ## Why Cortisol Matters for Belly Fat After 40
 
@@ -52,7 +52,7 @@ Inhale through your nose, then exhale while humming or making a "mmm" sound for 
 
 ## Integrating Evening Breathing with Movement and Posture
 
-BellyOff's framework works best when you layer all three phases together. Phase A breathing routines like those described above form the foundation by lowering cortisol. Phase B posture work, like gentle spinal twists and forward folds in the evening, aids digestion and further calm your nervous system.
+BellyOff's framework works best when you layer all three phases together. Phase A breathing routines like those described above form the foundation by lowering cortisol. Phase B posture work, like gentle spinal twists and forward folds in the evening, aids digestion and further calms your nervous system.
 
 Phase C movement in the evening should be light: slow walks, gentle stretching, or tai chi-like flows. Heavy exercise in the evening can raise cortisol, so save intense workouts for morning and midday when your cortisol is naturally higher.
 
@@ -88,7 +88,7 @@ Consistent evening breathing alone typically shows effects on sleep and stress w
 
 ### Can I do evening breathing if I have anxiety or racing thoughts?
 
-Yes, and these routines often help most in these situations. If extended-exhale breathing feels intense, start with box breathing or humming bee breath, which create more structure and give your mind something to focus on. Even 2-3 minutes helps. If you have severe anxiety, combine breathing with the gentle Phase C movements from BellyOff to add a somatic (body-based) element.
+Yes, and these routines often help most in these situations. If extended-exhale breathing feels intense, start with box breathing or humming bee breath, which creates more structure and gives your mind something to focus on. Even 2-3 minutes helps. If you have severe anxiety, combine breathing with the gentle Phase C movements from BellyOff to add a somatic (body-based) element.
 
 ### Do I need special equipment or a quiet space?
 

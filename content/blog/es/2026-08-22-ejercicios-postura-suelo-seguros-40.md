@@ -102,7 +102,7 @@ Una leve molestia muscular es normal, pero el dolor agudo no lo es. Si experimen
 
 ### ¿Cuánto tiempo tarda en mejorar la postura?
 
-Con práctica consistente, notarás cambios en dos a tres semanas. La postura mejor te hará verse más delgado, y es el primer paso hacia la reducción de barriga.
+Con práctica consistente, notarás cambios en dos a tres semanas. Una mejor postura te hará verte más delgado, y es el primer paso hacia la reducción de barriga.
 
 ### ¿Puedo hacer estos ejercicios diariamente?
 

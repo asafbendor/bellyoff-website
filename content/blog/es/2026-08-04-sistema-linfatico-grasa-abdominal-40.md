@@ -24,7 +24,7 @@ Después de los 40 años, el movimiento disminuye naturalmente en muchas persona
 
 ### Por qué la grasa abdominal se incrementa con la edad
 
-La grasa visceral, aquella que se acumula alrededor de los órganos internos, es especialmente problemática después de los 40. Esta grasa es más metabolicamente activa y contribuye a la inflamación sistémica. Cuando el sistema linfático no funciona eficientemente, la inflamación aumenta y el cuerpo retiene más grasa abdominal como respuesta protectora.
+La grasa visceral, aquella que se acumula alrededor de los órganos internos, es especialmente problemática después de los 40. Esta grasa es más metabólicamente activa y contribuye a la inflamación sistémica. Cuando el sistema linfático no funciona eficientemente, la inflamación aumenta y el cuerpo retiene más grasa abdominal como respuesta protectora.
 
 La buena noticia es que el sistema linfático responde rápidamente a los cambios. No necesitas ejercicio intenso para activarlo; movimientos simples, deliberados y la respiración consciente pueden hacer una diferencia significativa.
 
@@ -36,7 +36,7 @@ Cuando el drenaje linfático es lento, los residuos metabólicos se acumulan en 
 
 El cortisol, la hormona del estrés, también se ve afectado. La mala circulación linfática aumenta el estrés corporal, elevando los niveles de cortisol, lo que favorece el almacenamiento de grasa abdominal. Es un ciclo que se refuerza a sí mismo.
 
-### Retención de líquidos y peso apareante
+### Retención de líquidos y peso aparente
 
 Uno de los primeros signos de drenaje linfático deficiente es la retención de líquidos. Si notas que tu abdomen se siente hinchado, especialmente hacia el final del día, es probable que tu sistema linfático necesite estimulación. Esta retención contribuye a la apariencia de barriga abdominal, incluso si no has ganado grasa real.
 
@@ -60,7 +60,7 @@ Muchas personas después de los 40 tienen una postura encorvada por años de tra
 
 El movimiento es lo que activa el sistema linfático. No necesitas correr maratones. Los movimientos suaves, repetitivos y deliberados son más efectivos para el drenaje linfático que el ejercicio intenso.
 
-BellyOff combina movimientos de torsión suave, flexiones laterales y contracciones abdomales controladas. Estos movimientos comprimen los vasos linfáticos, empujando la linfa hacia donde necesita ir. Diez minutos diarios de este movimiento consistente crean cambios mensurables.
+BellyOff combina movimientos de torsión suave, flexiones laterales y contracciones abdominales controladas. Estos movimientos comprimen los vasos linfáticos, empujando la linfa hacia donde necesita ir. Diez minutos diarios de este movimiento consistente crean cambios mensurables.
 
 ## Cambios de estilo de vida para apoyar tu sistema linfático
 
@@ -82,7 +82,7 @@ El estrés crónico afecta directamente el sistema linfático. Actividades como 
 
 ### ¿Cuánto tiempo tarda el sistema linfático en mejorar?
 
-Muchas personas notan cambios en la hinchazón abdominal dentro de 3-5 días de activar consistentemente su sistema linfático. La pérdida de grasa real toma más tiempo, generalmente 4-6 semanas con consistencia. BellyOff está diseñado para resultados progresivos y sostenibles.
+Muchas personas notan cambios en la hinchazón abdominal a los 3-5 días de activar consistentemente su sistema linfático. La pérdida de grasa real toma más tiempo, generalmente 4-6 semanas con consistencia. BellyOff está diseñado para resultados progresivos y sostenibles.
 
 ### ¿Puedo estimular mi sistema linfático si tengo una enfermedad linfática?
 

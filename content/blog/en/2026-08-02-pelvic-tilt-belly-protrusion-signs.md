@@ -58,7 +58,7 @@ Stretching and lengthening your hip flexors is essential to reset pelvic positio
 
 ## Sign 5: Your Standing Posture Shows a Visible "S" Curve From the Side
 
-When properly aligned, your body should show a gentle curves from the side, but with anterior pelvic tilt, you'll see an exaggerated "S" shape: head forward, ribcage flared, belly out, and lower back deeply curved.
+When properly aligned, your body should show a gentle curve from the side, but with anterior pelvic tilt, you'll see an exaggerated "S" shape: head forward, ribcage flared, belly out, and lower back deeply curved.
 
 This compensatory pattern develops over time as tight muscles in the front of your body pull downward while weak muscles in the back can't maintain stability. The more pronounced this S-curve, the more your belly appears to protrude.
 

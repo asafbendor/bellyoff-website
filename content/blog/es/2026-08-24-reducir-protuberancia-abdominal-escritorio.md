@@ -20,7 +20,7 @@ La solución combina tres elementos clave: corrección postural, respiración co
 
 Cuando pasamos tiempo prolongado sentado, nuestros músculos abdominales se relajan y la espalda baja se curva hacia adelante. Esta posición permite que la grasa abdominal se distribuya de manera más visible y desactiva los músculos que normalmente ayudan a sostener el vientre.
 
-Además, la postura encorvada comprime los órganos digestivos, lo que puede hacer que el abdomen se vea más prominente. Incluso si no has ganado peso significativo, una mala postura puede hacer que parezcas que tienes una barriga mucho más grande de lo que realmente es.
+Además, la postura encorvada comprime los órganos digestivos, lo que puede hacer que el abdomen se vea más prominente. Incluso si no has ganado peso significativo, una mala postura puede hacer que parezca que tienes una barriga mucho más grande de lo que realmente es.
 
 ## La importancia de la postura correcta en el escritorio
 
@@ -87,7 +87,7 @@ La Fase B del método de BellyOff (postura) y la Fase C (movimiento) están dise
 
 Antes de dirigirte al escritorio, dedica 10 minutos a ejercicios específicos para el abdomen. Una sesión matutina rápida de movimiento estructurado establece el tono para todo el día y activa tu core antes de que pases horas sentado.
 
-BellyOff ofrece sesiones diseñadas específicamente para adultos mayores de 40 años, combinando las tres fases para máxima efectividad. Solo 10 minutos cada mañana puede hacer una diferencia notable en reducir la protuberancia abdominal.
+BellyOff ofrece sesiones diseñadas específicamente para adultos mayores de 40 años, combinando las tres fases para máxima efectividad. Solo 10 minutos cada mañana pueden hacer una diferencia notable en reducir la protuberancia abdominal.
 
 ## Nutrición y postura van de la mano
 
@@ -103,7 +103,7 @@ Muchas personas reportan ver cambios notables en 3-4 semanas de práctica consis
 
 ## FAQ
 
-### ¿Cuánto tiempo tarda ver resultados en la reducción de la protuberancia abdominal?
+### ¿Cuánto tiempo se tarda en ver resultados en la reducción de la protuberancia abdominal?
 
 La mayoría de las personas nota una diferencia en cómo se ve y se siente su abdomen en 2-3 semanas de postura consistentemente mejorada. Los cambios más significativos suelen ser visibles entre 8-12 semanas cuando combinas postura, respiración y movimiento regular.
 

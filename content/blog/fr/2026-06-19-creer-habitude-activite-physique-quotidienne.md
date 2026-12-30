@@ -39,7 +39,7 @@ Une excellente façon de démarrer est d'utiliser une application conçue spéci
 - Phase B : Posture et stabilité du core
 - Phase C : Mouvements dynamiques et tonification
 
-Ces phases progressive vous permettent de construire votre fondation solidement, plutôt que de vous précipiter dans des exercices avancés. Chaque séance de 10 minutes est conçue pour être réalisable tous les jours.
+Ces phases progressives vous permettent de construire votre fondation solidement, plutôt que de vous précipiter dans des exercices avancés. Chaque séance de 10 minutes est conçue pour être réalisable tous les jours.
 
 ## Construire l'habitude en trois étapes
 
@@ -57,7 +57,7 @@ Cette cohérence crée un schéma neurologique. Après environ trois semaines, v
 
 ### Étape 3 : La récompense
 
-Reconnnaître vos progrès renforce l'habitude. Cela ne signifie pas une grosse récompense alimentaire, mais plutôt une satisfaction consciente de ce que vous venez d'accomplir.
+Reconnaître vos progrès renforce l'habitude. Cela ne signifie pas une grosse récompense alimentaire, mais plutôt une satisfaction consciente de ce que vous venez d'accomplir.
 
 Notez comment vous vous sentez après votre séance : plus d'énergie, meilleure posture, sentiment d'accomplissement. Ces observations positives renforcent le désir de répéter l'action demain.
 

@@ -1,5 +1,5 @@
 ---
-title: "Mouvements somatiques ou exercices intense : Lequel choisir pour réduire la graisse abdominale ?"
+title: "Mouvements somatiques ou exercices intenses : lesquels choisir pour réduire la graisse abdominale ?"
 date: "2026-07-02"
 lang: "fr"
 category: "movement"
@@ -10,9 +10,9 @@ image_alt: "exercices somatiques: une femme effectue un mouvement lent et doux a
 image_caption: "Les exercices somatiques réduisent le ventre sans le pic de cortisol d'un entraînement intense."
 ---
 
-## Lequel choisir pour réduire la graisse abdominale : mouvements somatiques ou exercices intense ?
+## Lequel choisir pour réduire la graisse abdominale : mouvements somatiques ou exercices intenses ?
 
-La réponse dépend de votre corps, de vos objectifs et de votre situation actuelle. Les mouvements somatiques offrent une approche douce et consciente qui reconnecte votre esprit à votre corps, idéale pour cellules qui cherchent à améliorer la posture et réduire les tensions. L'exercice intense, en revanche, brûle plus de calories rapidement et stimule le métabolisme. Pour beaucoup de personnes de plus de 40 ans, la meilleure stratégie combine les deux : commencer par des mouvements somatiques pour créer une fondation solide, puis progresser vers des exercices plus intenses. Cette approche progressive minimise les blessures et maximise les résultats durables.
+La réponse dépend de votre corps, de vos objectifs et de votre situation actuelle. Les mouvements somatiques offrent une approche douce et consciente qui reconnecte votre esprit à votre corps, idéale pour celles qui cherchent à améliorer la posture et réduire les tensions. L'exercice intense, en revanche, brûle plus de calories rapidement et stimule le métabolisme. Pour beaucoup de personnes de plus de 40 ans, la meilleure stratégie combine les deux : commencer par des mouvements somatiques pour créer une fondation solide, puis progresser vers des exercices plus intenses. Cette approche progressive minimise les blessures et maximise les résultats durables.
 
 ## Comprendre les mouvements somatiques
 
@@ -28,7 +28,7 @@ Ces mouvements reconnectent votre système nerveux avec vos muscles, améliorant
 - Réduit les tensions chroniques et le stress
 - Augmente la circulation sanguine dans la région abdominale
 - Améliore la digestion et le métabolisme
-- Diminue la cortisol, hormone liée à l'accumulation de graisse
+- Diminue le cortisol, hormone liée à l'accumulation de graisse
 
 Les mouvements somatiques travaillent en harmonie avec ce que BellyOff appelle "la Phase B posture" : en renforçant votre conscience posturale, vous activez naturellement les muscles profonds de votre abdomen tout au long de la journée.
 
@@ -60,7 +60,7 @@ Pour les personnes de 40 ans et plus, l'exercice intense nécessite une prépara
 
 ## La méthode progressive : combiner les deux approches
 
-### Pourquoi ne pas choisir un seul ?
+### Pourquoi ne pas en choisir un seul ?
 
 La science du fitness moderne montre que combiner ces deux approches offre les meilleurs résultats. Commencer par les mouvements somatiques prépare votre corps, tandis que l'exercice intense fournit le stimulus nécessaire pour une transformation visible.
 
@@ -98,7 +98,7 @@ L'exercice intense, sans équilibre, augmente le cortisol. Combiner les deux cr�
 
 ### Combien de temps avant de voir des résultats avec les mouvements somatiques ?
 
-La plupart des personnes remarquent une amélioration de la posture en 2-3 semaines et une sensation de légèreté en 4-6 semaines. Cependant, les changements visuels peuvent prendre 8-12 semaines, surtout si vous combinez avec une nutrition appropriée. Soyez patient : les mouvements somatiques travaillent en profondeur.
+La plupart des personnes remarquent une amélioration de la posture en 2-3 semaines et une sensation de légèreté en 4-6 semaines. Cependant, les changements visuels peuvent prendre 8-12 semaines, surtout si vous les combinez avec une nutrition appropriée. Soyez patient : les mouvements somatiques travaillent en profondeur.
 
 ### L'exercice intense seul peut-il vraiment réduire le ventre ?
 

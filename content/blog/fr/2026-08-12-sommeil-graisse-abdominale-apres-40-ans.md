@@ -18,7 +18,7 @@ Après 40 ans, chaque heure de sommeil perdu compte vraiment. Un sommeil insuffi
 
 ### Les changements hormonaux liés au vieillissement
 
-À partir de 40 ans, votre corps change. Vos niveaux de mélatonine diminuent naturellement, ce qui rend l'endormissement plus difficile. Parallèlement, la production de certaines hormones (comme l'oestrogène chez les personnes en transition ménopausale) fluctue, rendant le sommeil encore plus instable.
+À partir de 40 ans, votre corps change. Vos niveaux de mélatonine diminuent naturellement, ce qui rend l'endormissement plus difficile. Parallèlement, la production de certaines hormones (comme l'œstrogène chez les personnes en transition ménopausale) fluctue, rendant le sommeil encore plus instable.
 
 Ces changements rendent votre ventre particulièrement vulnérable à la prise de graisse. C'est une période où la prévention et les bonnes habitudes deviennent cruciales.
 
@@ -72,7 +72,7 @@ L'approche en trois phases de BellyOff (Phase A respiration, Phase B posture, Ph
 
 La caféine consommée après 14h peut perturber votre sommeil 8 heures plus tard. L'alcool, bien qu'il vous endorme, réduit la qualité du sommeil en perturbant vos cycles REM.
 
-Limitez ces deux substances, surtout en fin d'après-midi et soirée.
+Limitez ces deux substances, surtout en fin d'après-midi et en soirée.
 
 ## Combiner sommeil réparateur et exercice pour des résultats durables
 
@@ -108,7 +108,7 @@ Non, il affecte tout votre corps. Cependant, après 40 ans, le ventre devient un
 
 Vous remarquerez des changements rapidement : plus d'énergie en quelques jours, réduction du ballonnement en 1-2 semaines, et perte de graisse abdominale visible en 4-6 semaines si vous combinez sommeil amélioré et exercice quotidien.
 
-### Les applications de fitness peuvent-elles aider avec le sommeil ?
+### Les applications de fitness peuvent-elles améliorer le sommeil ?
 
 Oui, si elles proposent des exercices équilibrés sans surcharge. BellyOff offre des sessions de 10 minutes qui tonifient sans créer une fatigue excessive, permettant un sommeil plus réparateur. La respiration consciente (Phase A) aide aussi à préparer votre corps au repos.
 

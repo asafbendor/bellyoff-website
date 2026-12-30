@@ -42,13 +42,13 @@ Eine korrekte Körperhaltung ist entscheidend. Stehe aufrecht, mit den Schultern
 
 Wenn du aufrecht stehst, arbeitet dein Transversus abdominis bereits passiv, um deine Wirbelsäule zu unterstützen. Bei schlechter Haltung muss dieser Muskel viel härter arbeiten oder gibt ganz auf, was zu Bauchschwäche führt.
 
-### Isometrische Haltehaltungen
+### Isometrische Halteübungen
 
 Isometrische Übungen sind statisch - du bewegst dich nicht, sondern hältst eine Position. Zum Beispiel:
 
 - Aufrechtes Stehen mit aktiviertem Bauch: Atme ein, atme aus und ziehe deinen Bauch ein Drittel des Weges nach innen. Halte diese leichte Kontraktion für 30 bis 60 Sekunden.
 - Wandgestützte Haltung: Lehn dich locker gegen eine Wand, aktiviere deinen Bauch, und halte die Position.
-- Seitliche Wandstütze: Lehne deine Seite an die Wand und aktiviere deinen Transversus während du entspannt bleibst.
+- Seitliche Wandstütze: Lehne deine Seite an die Wand und aktiviere deinen Transversus, während du entspannt bleibst.
 
 Diese Haltungen erfordern weniger Gelenkbelastung als Crunches und sind trotzdem sehr effektiv.
 
@@ -60,15 +60,15 @@ Nach ein bis zwei Wochen regelmäßiger Atemtechnik und Haltungsarbeit kannst du
 
 Beispiele sind:
 
-- Langsames Gehen mit bewusstem Bauch-Engagement
+- Langsames Gehen mit bewusster Bauchaktivierung
 - Arm-Heben in aufrechter Position, während die Bauchmuskulatur angespannt bleibt
 - Sanfte Rotation des Oberkörpers mit stabilisiertem Bauchbereich
 
 ### Bewegungsabläufe richtig ausführen
 
-Beginne langsam und konzentriere dich auf Qualität über Menge. Fünf saubere Wiederholungen sind besser als zwanzig schlecht ausgeführte. Wenn du während einer Bewegung merkst, dass dein Bauch erschlafft, pausiere und atme neu auf.
+Beginne langsam und konzentriere dich auf Qualität vor Quantität. Fünf saubere Wiederholungen sind besser als zwanzig schlecht ausgeführte. Wenn du während einer Bewegung merkst, dass dein Bauch erschlafft, pausiere und atme neu ein.
 
-Apps wie BellyOff leiten dich durch diese Phasen mit Video-Anleitungen und Echtzeit-Feedback, damit du weisst, dass du alles richtig machst.
+Apps wie BellyOff leiten dich durch diese Phasen mit Video-Anleitungen und Echtzeit-Feedback, damit du weißt, dass du alles richtig machst.
 
 ## Allgemeine Tipps für schnellere Ergebnisse
 
@@ -90,7 +90,7 @@ Ja, diese Methoden sind sogar besonders hilfreich bei Rückenschmerzen, da ein s
 
 ### Brauche ich Ausrüstung oder ein Fitnessstudio?
 
-Nein, überhaupt nicht. Diese Übungen brauchst du nur deinen Körper und einen ruhigen Platz. BellyOff wurde speziell dafür entwickelt, dass du zu Hause trainieren kannst, ohne Geräte oder Gewichte.
+Nein, überhaupt nicht. Für diese Übungen brauchst du nur deinen Körper und einen ruhigen Platz. BellyOff wurde speziell dafür entwickelt, dass du zu Hause trainieren kannst, ohne Geräte oder Gewichte.
 
 ### Ist Phase A Breathing für alle Altersgruppen sicher?
 

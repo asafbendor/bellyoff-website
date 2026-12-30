@@ -68,7 +68,7 @@ La respiración consciente es la base del movimiento somático. Restaura el patr
 
 ### Fase B: Postura
 
-Mejorar la postura no solo reduce la aparición visual de la barriga, sino que también activa los músculos abdominales profundos. Esta fase se alinea perfectamente con los principios somáticos de conciencia corporal.
+Mejorar la postura no solo reduce la apariencia visual de la barriga, sino que también activa los músculos abdominales profundos. Esta fase se alinea perfectamente con los principios somáticos de conciencia corporal.
 
 ### Fase C: Movimiento
 

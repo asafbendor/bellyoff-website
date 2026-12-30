@@ -46,7 +46,7 @@ Muchas personas simplemente creen que sus músculos abdominales son débiles, cu
 
 Este es un cambio que sucede rápidamente una vez que comienzas a trabajar en tu posición pélvica con ejercicios específicos de la Fase B y Fase C.
 
-## Signo 5: Tu ropa de cintura alta te queda diferente cuando te sientas versus estás de pie
+## Signo 5: Tu ropa de cintura alta te queda diferente cuando te sientas que cuando estás de pie
 
 Este es un indicador visual muy claro. Si tu barriga se ve notablemente diferente según si estás sentado o de pie, tu pelvis está compensando con una inclinación incorrecta. Cuando te sientas y la pelvis se reposiciona, la barriga puede parecer más plana momentáneamente.
 
@@ -68,7 +68,7 @@ La Fase A se enfoca en enseñarte a respirar desde el diafragma, lo que activa a
 
 ### Incorpora ejercicios de realineación
 
-La Fase B incluye movimientos específicos que realinean la pelvis y reestablecen la longitud correcta de los músculos abdominales. Estos ejercicios son suaves pero efectivos.
+La Fase B incluye movimientos específicos que realinean la pelvis y restablecen la longitud correcta de los músculos abdominales. Estos ejercicios son suaves pero efectivos.
 
 ### Finalmente, construye movimiento funcional
 

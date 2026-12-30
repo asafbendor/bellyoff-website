@@ -26,9 +26,9 @@ Bei Menschen ab 40 Jahren wird dieser Prozess durch den natürlichen Hormonwechs
 
 Der frühe Morgen ist biologisch der optimale Zeitpunkt für Training, weil der Cortisolspiegel natürlicherweise ansteigt. Ein leichtes bis moderates Training in dieser Zeit nutzt diese natürliche Kurve und stabilisiert sie auf einem gesunden Level. Im Gegensatz dazu kann intensives Training am späten Abend den Cortisolspiegel unnötig anheben und den Schlaf beeinträchtigen.
 
-Morgentraining hat zudem einen psychologischen Vorteil: Es setzt positive Momentum für den ganzen Tag, reduziert Stressempfindungen und verbessert die Fähigkeit des Körpers, auf Stressoren angemessen zu reagieren. Dies führt zu einem ausgeglicheneren Cortisolprofil über den Tag hinweg.
+Morgentraining hat zudem einen psychologischen Vorteil: Es setzt ein positives Momentum für den ganzen Tag, reduziert Stressempfindungen und verbessert die Fähigkeit des Körpers, auf Stressoren angemessen zu reagieren. Dies führt zu einem ausgeglicheneren Cortisolprofil über den Tag hinweg.
 
-## Die BellyOff Methode: Cortisol-freundliches Training
+## Die BellyOff-Methode: Cortisol-freundliches Training
 
 ### Phase A: Breathing für Nervensystemkalibrierung
 
@@ -58,7 +58,7 @@ Konsistenz schlägt Intensität: Ein tägliches 10-minütiges Training (wie mit 
 
 ### Vorbereitung am Vorabend
 
-Bereiten Sie Ihre Trainingsumgebung am Vorabend vor. Legen Sie lockere, bequeme Kleidung bereit und stellen Sie sicher, dass Sie genug Wasser trinken. Ein gutes Abendtraining und ausreichend Schlaf (7-9 Stunden) sind ebenso wichtig wie das Morgentraining selbst.
+Bereiten Sie Ihre Trainingsumgebung am Vorabend vor. Legen Sie lockere, bequeme Kleidung bereit und stellen Sie sicher, dass Sie genug Wasser trinken. Eine gute Abendroutine und ausreichend Schlaf (7-9 Stunden) sind ebenso wichtig wie das Morgentraining selbst.
 
 Vermeiden Sie schwere Mahlzeiten vor dem Morgentraining. Ein leichter Snack wie eine Banane oder eine Handvoll Nüsse kann helfen, ohne den Magen zu belasten.
 

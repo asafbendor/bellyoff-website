@@ -122,7 +122,7 @@ About 4-6 weeks of consistent practice. For the first 2-3 weeks, you're forcing 
 
 ### What if I miss a day or travel?
 
-Missing one day is fine. Missing three days is a pattern. If you travel, commit to Phase A and B only, even if on your hotel room. Keeping the thread alive matters more than perfect execution.
+Missing one day is fine. Missing three days is a pattern. If you travel, commit to Phase A and B only, even if in your hotel room. Keeping the thread alive matters more than perfect execution.
 
 ### Can I do the BellyOff practice multiple times per day?
 

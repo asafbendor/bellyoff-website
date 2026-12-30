@@ -3,7 +3,7 @@ title: "¿Cómo activar el transverso abdominal sin hacer abdominales?"
 date: "2026-07-04"
 lang: "es"
 category: "breathing"
-excerpt: "El transverso abdominal es el músculo profundo que sostiene tu vientre. Aprende técnicas de respiración y movimiento simples para activarlo sin crunch tradicionales."
+excerpt: "El transverso abdominal es el músculo profundo que sostiene tu vientre. Aprende técnicas de respiración y movimiento simples para activarlo sin crunches tradicionales."
 slug: "activar-transverso-abdominal-sin-crunch"
 image: "/blog/transverse-abdominis-exercises-2.jpg"
 image_alt: "transverso abdominal ejercicios: primer plano de una mujer sentada en una esterilla con una mano sobre el bajo vientre, una planta y una ventana detrás"
@@ -32,7 +32,7 @@ Practica esto 5-10 minutos diarios. Muchas personas respiran de forma superficia
 
 Una vez que domines la respiración diafragmática, añade una contracción. Mientras exhalas, imagina que estás tirando de tu ombligo hacia tu columna vertebral, como si quisieras abrochar un pantalón ajustado. No hagas esto violentamente, es un movimiento suave y controlado. Mantén la contracción durante 3-5 segundos mientras respiras normalmente, luego relaja. Repite 10 veces.
 
-Esta técnica activa directamente el transverso abdominal sin el impacto de los crunch. Es parte de lo que en BellyOff llamamos Fase A breathing: establecer la conexión consciente con tu core a través del aliento.
+Esta técnica activa directamente el transverso abdominal sin el impacto de los crunch. Es parte de lo que en BellyOff llamamos Fase A de respiración: establecer la conexión consciente con tu core a través de la respiración.
 
 ## Fase B: Postura - Estabilidad constante
 
@@ -48,7 +48,7 @@ Mantén esta postura 30 segundos a 1 minuto varias veces al día. Con la prácti
 
 Si pasas horas sentado, esta postura es crítica. Siéntate con los pies completamente apoyados en el suelo y la espalda contra el respaldo de la silla. Tu core debe estar ligeramente activado, y tus hombros relajados. La mayoría de las personas se derrumban hacia adelante cuando están sentadas, lo que desactiva el transverso abdominal. Mantén la postura neutral incluso mientras trabajas o ves televisión.
 
-La Fase B posture en BellyOff te enseña exactamente cómo activar tu core en cada posición de la vida diaria.
+La Fase B de postura en BellyOff te enseña exactamente cómo activar tu core en cada posición de la vida diaria.
 
 ## Fase C: Movimiento - Activación dinámica
 
@@ -64,9 +64,9 @@ Las planchas son excelentes para el transverso abdominal. Comienza de rodillas e
 
 ### Dead bug modificado
 
-Acuéstate boca arriba con las rodillas dobladas a 90 grados y los pies en el aire. Contrae ligeramente tu core. Estira lentamente un brazo hacia atrás mientras mantienes la otra pierna en su lugar. Vuelve a la posición inicial y alterna. Esto aisladamente activa el transverso abdominal sin estrés en la espalda.
+Acuéstate boca arriba con las rodillas dobladas a 90 grados y los pies en el aire. Contrae ligeramente tu core. Estira lentamente un brazo hacia atrás mientras mantienes las piernas en su lugar. Vuelve a la posición inicial y alterna. Esto aisladamente activa el transverso abdominal sin estrés en la espalda.
 
-La Fase C movement de BellyOff integra estos ejercicios en rutinas cortas y efectivas diseñadas específicamente para personas mayores de 40 años.
+La Fase C de movimiento de BellyOff integra estos ejercicios en rutinas cortas y efectivas diseñadas específicamente para personas mayores de 40 años.
 
 ## Consejos para maximizar resultados
 
@@ -86,7 +86,7 @@ El recto abdominal es el músculo superficial que ves cuando alguien tiene "tabl
 
 Parcialmente. La postura correcta y la respiración consciente activan este músculo constantemente. Sin embargo, para fortalecerlo significativamente y ver cambios reales en tu cintura, necesitas incluir movimiento específico al menos 10 minutos diarios.
 
-### ¿Cuánto tiempo tarda en ver resultados?
+### ¿Cuánto tiempo se tarda en ver resultados?
 
 La mayoría de las personas nota mejora en la postura y la sensación de estabilidad en 2-3 semanas. Los cambios visibles en la cintura generalmente aparecen después de 4-6 semanas de práctica consistente, especialmente cuando combinas ejercicio con buena nutrición.
 
@@ -96,4 +96,4 @@ Completamente. De hecho, estos ejercicios son más seguros que los crunch tradic
 
 ## Próximos pasos
 
-Ahora que comprendes cómo funciona el transverso abdominal, es momento de poner en práctica. Descarga BellyOff de forma gratuita y sigue nuestras rutinas de 10 minutos que integran la Fase A breathing, Fase B posture y Fase C movement. Cada sesión está diseñada específicamente para personas mayores de 40 años que desean resultados reales sin impacto en las articulaciones. Comienza hoy mismo y siente la diferencia en tu core y tu cintura en pocas semanas.
+Ahora que comprendes cómo funciona el transverso abdominal, es momento de ponerlo en práctica. Descarga BellyOff de forma gratuita y sigue nuestras rutinas de 10 minutos que integran la Fase A de respiración, Fase B de postura y Fase C de movimiento. Cada sesión está diseñada específicamente para personas mayores de 40 años que desean resultados reales sin impacto en las articulaciones. Comienza hoy mismo y siente la diferencia en tu core y tu cintura en pocas semanas.

@@ -18,7 +18,7 @@ Le transverse abdominal est le muscle le plus profond de votre sangle abdominale
 
 Après 40 ans, notre corps change. Le métabolisme ralentit, la masse musculaire diminue progressivement, et les muscles profonds de la sangle abdominale s'affaiblissent souvent. Le transverse abdominal agit comme une ceinture naturelle qui soutient votre colonne vertébrale et maintient votre ventre.
 
-Quand ce muscle est faible ou inactif, votre ventre a tendance à se relâcher vers l'avant, même si vous n'avez pas pris de poids. En renforçant le transverse abdominal, vous:
+Quand ce muscle est faible ou inactif, votre ventre a tendance à se relâcher vers l'avant, même si vous n'avez pas pris de poids. En renforçant le transverse abdominal, vous :
 
 - Améliorez votre posture et votre équilibre
 - Réduisez les douleurs lombaires courantes
@@ -60,7 +60,7 @@ Une bonne posture active le transverse abdominal en permanence. Quand vous vous 
 Tenez-vous debout, pieds écartés à la largeur des épaules. Gardez les épaules détendues et regardez droit devant.
 
 - Inspirez normalement
-- En expirant, rentrez légèrement le ventre vers la colonne vertébrale, comme si vous entriez le nombril
+- En expirant, rentrez légèrement le ventre vers la colonne vertébrale, comme si vous rentriez le nombril
 - Maintenez cette contraction légère pendant que vous respirez normalement
 - Relâchez après 10 à 15 secondes, puis répétez
 
@@ -101,9 +101,9 @@ Ces mouvements doux, répétés pendant 10 minutes, activent progressivement le 
 
 ## Erreurs courantes à éviter
 
-Beaucoup de personnes font des erreurs qui réduisent l'efficacité de l'entraînement. Les crunchs explosifs, par exemple, ne ciblent que les muscles superficiels et peuvent créer des tensions. Évitez aussi de retenir votre respiration : un muscles contracté mais non oxygéné fatigue rapidement.
+Beaucoup de personnes font des erreurs qui réduisent l'efficacité de l'entraînement. Les crunchs explosifs, par exemple, ne ciblent que les muscles superficiels et peuvent créer des tensions. Évitez aussi de retenir votre respiration : un muscle contracté mais non oxygéné fatigue rapidement.
 
-Ne cherchez pas à rentrer le ventre au maximum. Une contraction légère et contrôlée est bien plus efficace qu'un effort intense et brève. L'objectif est la constance et la prise de conscience, pas l'intensité brute.
+Ne cherchez pas à rentrer le ventre au maximum. Une contraction légère et contrôlée est bien plus efficace qu'un effort intense et bref. L'objectif est la constance et la prise de conscience, pas l'intensité brute.
 
 ## Fréquence et progression recommandée
 

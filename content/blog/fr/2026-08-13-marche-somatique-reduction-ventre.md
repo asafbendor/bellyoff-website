@@ -28,7 +28,7 @@ Concentrez-vous sur la respiration abdominale : lorsque vous inspirez, laissez v
 
 ### Phase B : La posture alignée pendant la marche
 
-Votre posture determine comment votre corps brûle les calories. Imaginez une corde invisible qui tire le sommet de votre tête vers le ciel. Vos épaules doivent être détendues et abaissées, loin de vos oreilles. Votre bassin reste neutre, ni basculé vers l'avant ni vers l'arrière.
+Votre posture détermine comment votre corps brûle les calories. Imaginez une corde invisible qui tire le sommet de votre tête vers le ciel. Vos épaules doivent être détendues et abaissées, loin de vos oreilles. Votre bassin reste neutre, ni basculé vers l'avant ni vers l'arrière.
 
 Engagez légèrement votre sangle abdominale sans créer de tension. Il ne s'agit pas de "rentrer" votre ventre fortement, mais plutôt d'une activation douce et continue. Votre poitrine s'ouvre naturellement, ce qui permet une meilleure oxygénation et une meilleure digestion. Une bonne posture augmente aussi la confiance, ce qui renforce la motivation à poursuivre.
 

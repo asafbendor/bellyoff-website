@@ -63,7 +63,7 @@ This is when motivation peaks for most people. You can see and feel results now,
 
 ### Phase C Movement: Amplifying Your Results
 
-Phase C introduces dynamic movement that burns more calories while building lean muscle. These movements are still manageable in just 10 minutes but create significant calorie deficit. Combined with improved breathing and posture from phases A and B, your body is now operating at peak efficiency for belly reduction.
+Phase C introduces dynamic movement that burns more calories while building lean muscle. These movements are still manageable in just 10 minutes but create a significant calorie deficit. Combined with improved breathing and posture from phases A and B, your body is now operating at peak efficiency for belly reduction.
 
 ## Week Four: Integration and Real Change
 

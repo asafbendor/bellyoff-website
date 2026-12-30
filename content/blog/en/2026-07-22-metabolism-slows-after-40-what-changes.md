@@ -24,7 +24,7 @@ Hormonal changes compound this effect. Testosterone, growth hormone, and thyroid
 
 Your cells contain mitochondria, often called the "powerhouses" that convert food into usable energy. After 40, mitochondria become less efficient and less abundant. This means your body struggles to extract energy from food as effectively, leaving excess calories to be stored as fat.
 
-This is particularly relevant to belly fat. As mitochondrial function declines, your body preferentially stores excess calories in visceral fat around your midsection rather than subcutaneous fat elsewhere. This isn't cosmetic concern alone. Visceral fat is metabolically active and linked to inflammation and health risks.
+This is particularly relevant to belly fat. As mitochondrial function declines, your body preferentially stores excess calories in visceral fat around your midsection rather than subcutaneous fat elsewhere. This isn't a cosmetic concern alone. Visceral fat is metabolically active and linked to inflammation and health risks.
 
 ## The Four Changes That Matter Most
 

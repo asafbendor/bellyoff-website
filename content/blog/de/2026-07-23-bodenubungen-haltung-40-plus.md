@@ -12,7 +12,7 @@ image_caption: "Bodenübungen lassen den Körper Haltung lernen, während die Wi
 
 ## Wie führe ich sichere Bodenübungen für die Körperhaltung ab 40 Jahren durch?
 
-Bodengestützte Haltungsübungen sind ideal für Menschen über 40, da sie die Wirbelsäule stabilisieren, ohne übermäßige Belastung zu erzeugen. Mit den richtigen Techniken können diese Übungen täglich sicher durchgeführt werden. Der Schlüssel liegt darin, kontrollierte Bewegungen durchzuführen, die Rumpfmuskulatur schrittweise aufzubauen und den Körper auf den Boden zu stützen. Durch regelmäßige Praxis können Sie Ihre Körperhaltung verbessern, Rückenschmerzen reduzieren und Ihre Kernstabilität erhöhen. BellyOff bietet eine strukturierte Anleitung durch unsere 3-Phase-Methode, um diese Ziele sicher zu erreichen.
+Bodengestützte Haltungsübungen sind ideal für Menschen über 40, da sie die Wirbelsäule stabilisieren, ohne übermäßige Belastung zu erzeugen. Mit den richtigen Techniken können diese Übungen täglich sicher durchgeführt werden. Der Schlüssel liegt darin, kontrollierte Bewegungen durchzuführen, die Rumpfmuskulatur schrittweise aufzubauen und den Körper auf den Boden zu stützen. Durch regelmäßige Praxis können Sie Ihre Körperhaltung verbessern, Rückenschmerzen reduzieren und Ihre Kernstabilität erhöhen. BellyOff bietet eine strukturierte Anleitung durch unsere 3-Phasen-Methode, um diese Ziele sicher zu erreichen.
 
 ## Warum Bodenübungen für die Körperhaltung wichtig sind
 
@@ -20,9 +20,9 @@ Mit zunehmendem Alter verlieren viele Menschen an Muskelmasse und ihre Körperha
 
 Die richtige Körperhaltung hat auch direkten Einfluss auf die Bauchmuskulatur und die Fähigkeit, den Bauchraum zu straffen. Wenn der Rücken nach hinten gebeugt ist, wird der Bauch automatisch vorgestreckt. Durch die Verbesserung der Körperhaltung wirkt der Bauch flacher und straffer.
 
-## Die 3-Phase-Methode für sichere Haltungsübungen
+## Die 3-Phasen-Methode für sichere Haltungsübungen
 
-BellyOff arbeitet mit einer bewährten 3-Phase-Methode, die speziell für Menschen über 40 entwickelt wurde. Diese Methode stellt sicher, dass Sie progressiv und sicher trainieren.
+BellyOff arbeitet mit einer bewährten 3-Phasen-Methode, die speziell für Menschen über 40 entwickelt wurde. Diese Methode stellt sicher, dass Sie progressiv und sicher trainieren.
 
 ### Phase A: Atemkontrolle und Grundlagen
 
@@ -42,9 +42,9 @@ Die zweite Phase beinhaltet sanfte, wiederholte Bewegungen, die speziell die Hal
 - Bauchziehen: Liegen Sie auf dem Rücken, heben Sie leicht den Kopf und die Schultern an, während Sie den Bauch einziehen
 - Brücke: Heben Sie die Hüften an, um den unteren Rücken und das Gesäß zu stärken
 - Katze-Kuh: Langsame, fließende Bewegungen im Vierfüßlerstand zur Mobilisierung der Wirbelsäule
-- Seitliche Planken: Beginnen Sie mit den Knien am Boden und arbeiten Sie sich hocharbeiten
+- Seitliche Planken: Beginnen Sie mit den Knien am Boden und arbeiten Sie sich hoch
 
-Diese Übungen sollten 5-8 Wiederholungen mit guter Form durchgeführt werden. Qualität geht vor Quantität.
+Diese Übungen sollten mit 5-8 Wiederholungen mit guter Form durchgeführt werden. Qualität geht vor Quantität.
 
 ### Phase C: Bewegungsintegration
 

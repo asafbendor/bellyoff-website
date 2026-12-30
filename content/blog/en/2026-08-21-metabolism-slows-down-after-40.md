@@ -33,7 +33,7 @@ Hormones regulate how your body uses energy and where it stores fat. After 40, s
 - Growth hormone naturally decreases, slowing recovery and muscle building
 - Insulin sensitivity often worsens, making your body hold onto blood sugar as fat
 
-None of these changes are permanent fixes - they're simply new conditions your body works within.
+None of these changes are permanent - they're simply new conditions your body works within.
 
 ### Changes in Physical Activity
 
@@ -73,7 +73,7 @@ Even 10 minutes daily of intentional movement maintains muscle, improves insulin
 
 ### Fuel Your Body Strategically
 
-Fewer total calories doesn't work as well after 40. Instead, focus on:
+Eating fewer total calories doesn't work as well after 40. Instead, focus on:
 
 - Adequate protein (your body needs more to prevent muscle loss)
 - Consistent meal timing (stable blood sugar reduces cortisol spikes)
@@ -86,7 +86,7 @@ Cortisol and sleep quality directly affect fat storage around your midsection. T
 
 The breathing component of BellyOff's Phase A method addresses this directly, helping regulate your nervous system as part of your daily routine.
 
-### Stay Consistent Over Intense
+### Prioritize Consistency Over Intensity
 
 The research is clear: consistency matters more than intensity after 40. Your body recovers differently now. Regular moderate effort creates better long-term results than occasional intensive pushes followed by rest days.
 

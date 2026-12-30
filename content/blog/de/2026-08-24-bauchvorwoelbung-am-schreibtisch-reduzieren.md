@@ -3,7 +3,7 @@ title: "Wie reduziert man Bauchvorwölbung im Sitzen am Schreibtisch?"
 date: "2026-08-24"
 lang: "de"
 category: "posture"
-excerpt: "Die richtige Körperhaltung, gezieltes Atemtraining und regelmässige Bewegungspausen sind die wichtigsten Strategien, um Bauchvorwölbung während der Schreibtischarbeit zu verringern."
+excerpt: "Die richtige Körperhaltung, gezieltes Atemtraining und regelmäßige Bewegungspausen sind die wichtigsten Strategien, um Bauchvorwölbung während der Schreibtischarbeit zu verringern."
 slug: "bauchvorwoelbung-am-schreibtisch-reduzieren"
 image: "/blog/sitting-posture-desk-belly-3.jpg"
 image_alt: "richtig sitzen am Schreibtisch: eine Frau sitzt aufrecht am Schreibtisch zu Hause, Füße flach auf dem Boden, der Monitor auf Augenhöhe"
@@ -55,7 +55,7 @@ Setzen Sie sich so hin, dass Ihr Rücken die Stuhllehne berührt. Die Schultern 
 
 ### Die richtige Stuhlhöhe und Position
 
-Der Stuhl ist entscheidend. Die Füsse sollten flach auf dem Boden stehen, die Hüften in einem 90-Grad-Winkel. Der Schreibtisch sollte so hoch sein, dass die Ellbogen in einem rechten Winkel sind. Ein falscher Stuhl zwingt Sie in eine gekrümmte Haltung und macht es unmöglich, die Bauchmuskeln richtig zu engagieren.
+Der Stuhl ist entscheidend. Die Füsse sollten flach auf dem Boden stehen, die Hüften in einem 90-Grad-Winkel. Der Schreibtisch sollte so hoch sein, dass die Ellbogen in einem rechten Winkel sind. Ein falscher Stuhl zwingt Sie in eine gekrümmte Haltung und macht es unmöglich, die Bauchmuskeln richtig zu aktivieren.
 
 - Investieren Sie in einen ergonomischen Stuhl
 - Stellen Sie die Höhe regelmässig neu ein
@@ -64,7 +64,7 @@ Der Stuhl ist entscheidend. Die Füsse sollten flach auf dem Boden stehen, die H
 
 ### Den Bauch bewusst anspannen
 
-Während Sie sitzen, spannen Sie leicht die Bauchmuskeln an, ohne dabei die Luft anzuhalten. Dies ist keine intensive Anstrengung, sondern nur ein Engagement von etwa 20 bis 30 Prozent. Halten Sie diese Spannung während Sie arbeiten. Dies trainiert die Muskeln dauerhaft und reduziert die Vorwölbung.
+Während Sie sitzen, spannen Sie leicht die Bauchmuskeln an, ohne dabei die Luft anzuhalten. Dies ist keine intensive Anstrengung, sondern nur eine Aktivierung von etwa 20 bis 30 Prozent. Halten Sie diese Spannung während Sie arbeiten. Dies trainiert die Muskeln dauerhaft und reduziert die Vorwölbung.
 
 
 ## Phase C: Bewegungspausen und Microbewegungen
@@ -81,8 +81,8 @@ Sie benötigen keine komplexe Ausrüstung. Folgende Übungen dauern nur zwei bis
 
 - Rumpfbeugen: 10 Wiederholungen pro Seite
 - Knieheben im Stehen: 15 pro Bein
-- Wandlunges den Gang entlang
-- Aufrecht stehen und lange einatmen, ausbeugen
+- Ausfallschritte den Gang entlang
+- Aufrecht stehen und lange einatmen, ausatmen
 
 Die App BellyOff hat eine spezielle Rubrik mit 10-Minuten-Workouts, die perfekt in die Mittagspause passen und speziell für die Bauchmuskulatur entwickelt wurden.
 

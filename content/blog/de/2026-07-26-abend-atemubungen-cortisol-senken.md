@@ -31,7 +31,7 @@ Eine konsistente Atempraxis am Abend hilft, diese Herausforderungen zu bewältig
 
 Das parasympathische Nervensystem wird oft als der "Ausschaltknopf" des Körpers beschrieben. Wenn dieses System aktiv ist, sinken Herzfrequenz, Blutdruck und Cortisol. Langsame, tiefe Atmung signalisiert dem Gehirn, dass keine Gefahr besteht - der Körper kann entspannen.
 
-Studien zeigen, dass 10 Minuten bewusster Atmung den Cortisol-Spiegel um bis zu 25 Prozent senken kann. Dies ist besonders wichtig vor dem Schlafengehen, denn während des Schlafs wird ein großer Teil der täglichen Reparatur- und Regenerationsprozesse durchgeführt. Ohne ausreichende nächtliche Cortisol-Senkung kann der Körper nicht effektiv Fett abbauen oder Muskeln aufbauen.
+Studien zeigen, dass 10 Minuten bewusster Atmung den Cortisol-Spiegel um bis zu 25 Prozent senken können. Dies ist besonders wichtig vor dem Schlafengehen, denn während des Schlafs wird ein großer Teil der täglichen Reparatur- und Regenerationsprozesse durchgeführt. Ohne ausreichende nächtliche Cortisol-Senkung kann der Körper nicht effektiv Fett abbauen oder Muskeln aufbauen.
 
 ## Abendliche Atemroutinen: Schritt für Schritt
 
@@ -45,7 +45,7 @@ Beginnen Sie mit der einfachsten Technik: der 4-6-8 Atmung. Dies ist Teil der Ph
 
 Diese Atemrate (Ausatmung länger als Einatmung) aktiviert direkt das parasympathische Nervensystem. Machen Sie dies 5 Minuten lang, idealerweise im Sitzen oder Liegen.
 
-### Phase B: Postur und Atmung verbinden
+### Phase B: Körperhaltung und Atmung verbinden
 
 Ihre Körperhaltung beeinflusst Ihre Atmung und umgekehrt. Für die Phase B Posture-Komponente:
 
@@ -73,7 +73,7 @@ Dies ist die einfachste Übung, ideal nach einem langen Tag:
 
 Atmen Sie einfach durch die Nase ein und durch den Mund aus. Konzentrieren Sie sich auf das Ausatmen - machen Sie es länger und bewusster. Dies signalisiert dem Körper sofort: "Es ist Zeit zu entspannen." Viele Menschen tun dies, während sie im Bett liegen, direkt bevor sie versuchen zu schlafen.
 
-### Die Nadi Shodhana (alternative Nasenloch-Atmung)
+### Die Nadi Shodhana (abwechselnde Nasenloch-Atmung)
 
 Diese Yogatechnik ist sehr wirksam zur Cortisol-Reduktion:
 
@@ -123,7 +123,7 @@ Viele Menschen berichten bereits nach 3-5 Tagen von besserem Schlaf. Die Cortiso
 
 ### Kann ich diese Übungen zu jeder Tageszeit machen?
 
-Theoretisch ja, aber sie sind am wirksamsten am Abend, wenn der natürliche Cortisol-Spiegel ohnehin sinken sollte. Tagsüber können Sie kürzere Atemroutinen zur Stressabbau verwenden, aber reservieren Sie die längeren 10-Minuten-Sitzungen für den Abend.
+Theoretisch ja, aber sie sind am wirksamsten am Abend, wenn der natürliche Cortisol-Spiegel ohnehin sinken sollte. Tagsüber können Sie kürzere Atemroutinen zum Stressabbau verwenden, aber reservieren Sie die längeren 10-Minuten-Sitzungen für den Abend.
 
 ### Wie passen diese Übungen zu BellyOff-Trainings?
 
@@ -135,6 +135,6 @@ Wenn Sie an Asthma, Angststörungen oder anderen Atemerkrankungen leiden, konsul
 
 ---
 
-Abendliche Atemroutinen sind eine der einfachsten und kostenlosesten Maßnahmen zur Cortisol-Regulierung und Bauchfettabbau. Mit nur 10 Minuten täglicher Praxis können Sie Ihren Schlaf verbessern, Ihren Hormonhaushalt stabilisieren und Ihre Fitnessziele schneller erreichen.
+Abendliche Atemroutinen sind eine der einfachsten und kostenlosesten Maßnahmen zur Cortisol-Regulierung und zum Bauchfettabbau. Mit nur 10 Minuten täglicher Praxis können Sie Ihren Schlaf verbessern, Ihren Hormonhaushalt stabilisieren und Ihre Fitnessziele schneller erreichen.
 
 Kombinieren Sie diese Atemtechniken mit Ihrer BellyOff-Trainingsroutine und erleben Sie, wie diese zwei Säulen der Gesundheit - Bewegung und Entspannung - zusammenarbeiten. Laden Sie die kostenlose BellyOff-App herunter und starten Sie heute mit Ihrem 10-Minuten-Workout. Ihr Körper wird es Ihnen danken.

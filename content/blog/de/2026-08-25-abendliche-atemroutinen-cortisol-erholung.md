@@ -67,7 +67,7 @@ Beginnen Sie 30-60 Minuten vor dem Schlafengehen. Dies gibt Ihrem Körper genug 
 
 ### Umgebung vorbereiten
 
-Schaffen Sie einen ruhigen Ort ohne Ablenkung. Dimmen Sie das Licht, stellen Sie Ihr Telefon weg, und sorgen Sie für angenehme Temperatur. Ein entspannter Ort unterstützt Ihr Nervensystem automatisch.
+Schaffen Sie einen ruhigen Ort ohne Ablenkung. Dimmen Sie das Licht, stellen Sie Ihr Telefon weg, und sorgen Sie für eine angenehme Temperatur. Ein entspannter Ort unterstützt Ihr Nervensystem automatisch.
 
 ### Dauer schrittweise erhöhen
 
@@ -103,4 +103,4 @@ Nein, sie sind eine Säule. BellyOff zeigt: Die Kombination aus Phase-A-Atmung, 
 
 ## Starten Sie heute mit BellyOff
 
-Abendliche Atemroutinen sind ein einfacher, kostenlosen Anfang zur Cortisol-Kontrolle. Für umfassende Ergebnisse laden Sie die kostenlose BellyOff-App herunter und kombinieren Sie Ihre Atempraxis mit 10-Minuten-Trainingseinheiten. Schon ab morgen können Sie anfangen - ein Atemzug nach dem anderen in Richtung besserer Gesundheit und eines schlankeren Bauches.
+Abendliche Atemroutinen sind ein einfacher, kostenloser Anfang zur Cortisol-Kontrolle. Für umfassende Ergebnisse laden Sie die kostenlose BellyOff-App herunter und kombinieren Sie Ihre Atempraxis mit 10-Minuten-Trainingseinheiten. Schon ab morgen können Sie anfangen - ein Atemzug nach dem anderen in Richtung besserer Gesundheit und eines schlankeren Bauches.

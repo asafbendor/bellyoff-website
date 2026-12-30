@@ -79,15 +79,15 @@ BellyOff a été conçu spécifiquement pour les adultes de 40 ans et plus. Les 
 
 ### Comment sait-on que son système lymphatique fonctionne mal ?
 
-Les signes incluent une fatigue persistante, des jambes gonflées, une rétention d'eau visuelle, des infections fréquentes, et une accumulation de graisse au ventre malgré une alimentation saine. Si vous remarquez ces symptômes, commencer les exercices de BellyOff peut vraiment faire la différence.
+Les signes incluent une fatigue persistante, des jambes gonflées, une rétention d'eau visible, des infections fréquentes, et une accumulation de graisse au ventre malgré une alimentation saine. Si vous remarquez ces symptômes, commencer les exercices de BellyOff peut vraiment faire la différence.
 
 ### Combien de temps avant de voir des résultats ?
 
-La plupart des utilisateurs remarquent une réduction du gonflement dans les 2 à 3 semaines, et une diminution visible de la graisse abdominale après 6 à 8 semaines de pratique régulière. La consistance est la clé.
+La plupart des utilisateurs remarquent une réduction du gonflement dans les 2 à 3 semaines, et une diminution visible de la graisse abdominale après 6 à 8 semaines de pratique régulière. La régularité est la clé.
 
 ### Peut-on combiner BellyOff avec d'autres exercices ?
 
-Oui, absolument. BellyOff constitue une base solide pour réactiver votre système lymphatique et métabolisme. Vous pouvez ajouter de la marche, de la natation ou d'autres activités cardiovasculaires pour amplifier les résultats.
+Oui, absolument. BellyOff constitue une base solide pour réactiver votre système lymphatique et votre métabolisme. Vous pouvez ajouter de la marche, de la natation ou d'autres activités cardiovasculaires pour amplifier les résultats.
 
 ### Le système lymphatique peut-il être suractivé ?
 

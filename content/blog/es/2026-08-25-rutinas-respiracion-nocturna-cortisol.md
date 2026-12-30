@@ -1,5 +1,5 @@
 ---
-title: "¿Cómo usar rutinas de respiración nocturna para recuperar los niveles de cortisol?"
+title: "¿Cómo usar rutinas de respiración nocturna para equilibrar los niveles de cortisol?"
 date: "2026-08-25"
 lang: "es"
 category: "breathing"
@@ -10,7 +10,7 @@ image_alt: "ejercicios de respiración para dormir: un dormitorio en penumbra po
 image_caption: "Los ejercicios de respiración para dormir llevan el cortisol a su punto más bajo del día, donde debe estar de noche."
 ---
 
-## ¿Cómo usar rutinas de respiración nocturna para recuperar los niveles de cortisol?
+## ¿Cómo usar rutinas de respiración nocturna para equilibrar los niveles de cortisol?
 
 La respiración controlada por la noche es una herramienta poderosa para reducir el cortisol, la hormona del estrés que se acumula durante el día. Después de los 40 años, los niveles elevados de cortisol contribuyen directamente a la acumulación de grasa abdominal y afectan la calidad del sueño. Las rutinas de respiración nocturna activan el sistema nervioso parasimpático, conocido como el "sistema de descanso", que permite que el cuerpo entre en un estado profundo de recuperación. Dedicar solo 10 minutos antes de dormir a técnicas de respiración consciente puede reducir significativamente el estrés y mejorar tanto la composición corporal como el bienestar general. Este enfoque se alinea con el método de tres fases de BellyOff: comenzamos con la Fase A de respiración para establecer una base sólida de control respiratorio.
 

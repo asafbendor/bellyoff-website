@@ -64,7 +64,7 @@ Con la práctica diaria, esta presión controlada enseña a tu cuerpo a mantener
 
 BellyOff enseña un enfoque estructurado para la reducción abdominal que incluye tres fases esenciales:
 
-### Fase A: Respiración (Foundation)
+### Fase A: Respiración (Base)
 
 La Fase A se centra en dominar la respiración diafragmática. Durante estos primeros días, aprendes a activar el transverso del abdomen simplemente respirando correctamente. Esta es la base fundamental sobre la que se construye todo lo demás.
 
@@ -112,7 +112,7 @@ Algunas personas sienten la activación del core después de la primera sesión 
 
 ### ¿Puedo hacer respiración diafragmática después de comer?
 
-Es mejor esperar al menos 1-2 horas después de una comida sustancial. La respiración diafragmática profunda ejerce presión sobre los órganos digestivos, por lo que es más cómoda cuando el estómago no está lleno. Sin embargo, respiración diafragmática ligera es beneficiosa en cualquier momento.
+Es mejor esperar al menos 1-2 horas después de una comida sustancial. La respiración diafragmática profunda ejerce presión sobre los órganos digestivos, por lo que es más cómoda cuando el estómago no está lleno. Sin embargo, una respiración diafragmática ligera es beneficiosa en cualquier momento.
 
 ### ¿Es la respiración diafragmática suficiente por sí sola para reducir la grasa abdominal?
 

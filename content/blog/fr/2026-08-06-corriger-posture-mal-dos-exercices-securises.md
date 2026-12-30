@@ -54,7 +54,7 @@ L'application BellyOff propose des routines courtes de 10 minutes qui combinent 
 
 ### Étirements doux
 
-Les étirements doivent être doux et maintenus longtemps, pas forcer. Un étirement classique : asseyez-vous, tendez une jambe vers l'avant et inclinez-vous légèrement vers l'avant jusqu'à sentir une légère tension. Maintenez 30 secondes de chaque côté. Répétez 2 fois.
+Les étirements doivent être doux et maintenus longtemps, sans forcer. Un étirement classique : asseyez-vous, tendez une jambe vers l'avant et inclinez-vous légèrement vers l'avant jusqu'à sentir une légère tension. Maintenez 30 secondes de chaque côté. Répétez 2 fois.
 
 ### Renforcement du tronc
 
@@ -85,7 +85,7 @@ Oui, mais progressez lentement. Commencez par la Phase A (respiration) pendant u
 
 Il n'est jamais trop tard. Le corps reste capable de s'adapter et de se renforcer, même après 60, 70 ou 80 ans. Les exercices adaptés à votre âge et à votre condition physique peuvent transformer votre posture et votre qualité de vie.
 
-### BellyOff peut-il m'aider si j'ai du mal de dos ?
+### BellyOff peut-il m'aider si j'ai mal au dos ?
 
 BellyOff est spécialement conçu pour les adultes de 40 ans et plus. Ses routines de 10 minutes intègrent la respiration, la correction posturale, et le renforcement du tronc. Même si votre objectif principal est la réduction du ventre, une meilleure posture réduit naturellement les douleurs dorsales et améliore votre bien-être général.
 

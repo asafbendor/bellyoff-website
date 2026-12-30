@@ -26,9 +26,9 @@ Erhöhtes Cortisol triggert direkt die Fettspeicherung am Bauch. Das liegt daran
 
 ### Wie wirkt sich das auf den Stoffwechsel aus?
 
-Mit erhöhtem Cortisol sinkt die Insulinsensitivität. Das bedeutet, der Körper verarbeitet Zucker schlechter. Selbst wenn man weniger isst, wird mehr davon als Fett gespeichert. Der Stoffwechsel wird zum arbeitet gegen einen.
+Mit erhöhtem Cortisol sinkt die Insulinsensitivität. Das bedeutet, der Körper verarbeitet Zucker schlechter. Selbst wenn man weniger isst, wird mehr davon als Fett gespeichert. Der Stoffwechsel arbeitet gegen einen.
 
-Gleichzeitig steigt das Hunger-Hormon Ghrelin, während das Sättigungshormon Leptin sinkt. Das Ergebnis: Heisshunger auf Süsses und Fettiges, genau dann, wenn man nicht mehr essen sollte.
+Gleichzeitig steigt das Hunger-Hormon Ghrelin, während das Sättigungshormon Leptin sinkt. Das Ergebnis: Heißhunger auf Süßes und Fettiges, genau dann, wenn man nicht mehr essen sollte.
 
 ## Hormonelle Veränderungen ab Mitte 40
 
@@ -36,11 +36,11 @@ Gleichzeitig steigt das Hunger-Hormon Ghrelin, während das Sättigungshormon Le
 
 Bei allen Geschlechtern nehmen die Sexualhormone mit dem Alter ab. Diese Hormone regulieren nicht nur Fortpflanzung, sondern auch Muskelaufbau, Knochendichte und Fettverteilung. Ihr Rückgang führt dazu, dass Muskeln schwinden und Fett leichter ansetzt.
 
-Besonders die abnehmende Muskelquote ist kritisch. Muskeln verbrennen in Ruhe mehr Kalorien als Fett. Weniger Muskeln bedeuten automatisch ein langsamerer Grundumsatz.
+Besonders die abnehmende Muskelquote ist kritisch. Muskeln verbrennen in Ruhe mehr Kalorien als Fett. Weniger Muskeln bedeuten automatisch einen langsameren Grundumsatz.
 
 ### Der Stoffwechsel verlangsamt sich um bis zu 5% pro Dekade
 
-Das ist keine Ausrede, sondern eine biologische Realität. Der Körper braucht mit 50 einfach weniger Energie als mit 30. Das würde auszugleichen erfordert bewusste Anpassungen in Bewegung und Ernährung.
+Das ist keine Ausrede, sondern eine biologische Realität. Der Körper braucht mit 50 einfach weniger Energie als mit 30. Das auszugleichen erfordert bewusste Anpassungen in Bewegung und Ernährung.
 
 Stresshormone verschärfen diesen Effekt zusätzlich. Ein gestresster Körper in den 40ern funktioniert wie ein Auto mit angezogener Handbremse: Es verbraucht mehr Energie, kommt aber weniger voran.
 
@@ -56,7 +56,7 @@ Dieser Kreislauf ist besonders tückisch, weil er selbstverstärkend ist. Die gu
 
 Viele Menschen versuchen, Bauchfett durch Laufen oder Radfahren zu reduzieren. Das funktioniert bedingt. Ausdauertraining ohne Kraftkomponente baut leider auch Muskeln ab, was den Grundumsatz weiter senkt.
 
-Besser ist ein ausgewogener Ansatz: kurze, intensive Einheiten, die Stress abbaut und Muskeln erhält. Hier setzt BellyOff an mit der 3-Phase-Methode: Phase A (Atmung und Entspannung), Phase B (Haltung und Stabilität) und Phase C (Bewegung und Kraft) in nur 10 Minuten täglich.
+Besser ist ein ausgewogener Ansatz: kurze, intensive Einheiten, die Stress abbauen und Muskeln erhalten. Hier setzt BellyOff an mit der 3-Phasen-Methode: Phase A (Atmung und Entspannung), Phase B (Haltung und Stabilität) und Phase C (Bewegung und Kraft) in nur 10 Minuten täglich.
 
 ## Praktische Wege, um Stress vom Bauch fernzuhalten
 
@@ -70,13 +70,13 @@ Schon 2-3 Minuten bewusste Bauchatmung täglich kann messbar wirken. BellyOff in
 
 Mangelnder Schlaf erhöht Cortisol und Hunger-Hormone. Menschen, die zu wenig schlafen, haben mehr Bauchfett, selbst wenn sie nicht mehr essen. Eine konsistente Schlafenszeit-Routine ist mindestens so wichtig wie Training.
 
-Stresabbau durch Entspannung vor dem Schlafengehen hilft. Das muss nicht aufwendig sein: 10 Minuten leichte Bewegung und Atemübungen reichen oft.
+Stressabbau durch Entspannung vor dem Schlafengehen hilft. Das muss nicht aufwendig sein: 10 Minuten leichte Bewegung und Atemübungen reichen oft.
 
 ### Bewegung ohne Übertraining
 
-Paradox, aber wahr: Zu intensives Training erhöht Cortisol weiter. Das Ziel sollte konsistente, moderate Aktivität sein, die man geniesst und durchhält.
+Paradox, aber wahr: Zu intensives Training erhöht Cortisol weiter. Das Ziel sollte konsistente, moderate Aktivität sein, die man genießt und durchhält.
 
-10 Minuten täglich ist wissenschaftlich wirksamer als 90 Minuten einmal in der Woche. Die Regelmässigkeit ist der Schlüssel.
+10 Minuten täglich ist wissenschaftlich wirksamer als 90 Minuten einmal in der Woche. Die Regelmäßigkeit ist der Schlüssel.
 
 ## FAQ
 
@@ -86,7 +86,7 @@ Erste Veränderungen in Hormonwerten sind nach 2-3 Wochen konsistenten Trainings
 
 ### Warum funktioniert klassisches Bauchmuskeltraining nicht?
 
-Sit-ups und Crunches trainieren nur die oberflächlichen Muskeln, nicht die stabilisierenden tiefen Muskeln. Ausserdem verbrennen sie wenig Kalorien und tun nichts gegen das zugrunde liegende Cortisol-Problem. Die Phase-B-Übungen bei BellyOff zielen stattdessen auf Stabilität und funktionale Kraft.
+Sit-ups und Crunches trainieren nur die oberflächlichen Muskeln, nicht die stabilisierenden tiefen Muskeln. Außerdem verbrennen sie wenig Kalorien und tun nichts gegen das zugrunde liegende Cortisol-Problem. Die Phase-B-Übungen bei BellyOff zielen stattdessen auf Stabilität und funktionale Kraft.
 
 ### Kann ich Stressbauch-Fett auch ohne Sport reduzieren?
 
@@ -94,12 +94,12 @@ Sport ist wichtig, aber ohne Stressabbau durch Entspannung und Schlaf wird es sc
 
 ### Ist der Bauch nach 40 einfach Genetik?
 
-Genetik spielt eine Rolle, aber die hormonellen Veränderungen betreffen alle. Die gute Nachricht: Mit den richtigen Massnahmen kann man gegen die biologischen Tendenzen ankommen. Konsistenz schlägt Genetik.
+Genetik spielt eine Rolle, aber die hormonellen Veränderungen betreffen alle. Die gute Nachricht: Mit den richtigen Maßnahmen kann man gegen die biologischen Tendenzen ankommen. Konsistenz schlägt Genetik.
 
 ## Nächste Schritte
 
 Stress sammelt sich nach 40 bevorzugt im Bauch an - das ist keine unvermeidbare Tatsache, sondern ein Muster, das man unterbrechen kann. Der Schlüssel liegt darin, nicht nur gegen das Fett zu kämpfen, sondern die zugrunde liegenden Stresshormone zu regulieren.
 
-Probiere BellyOff kostenlos aus. Die App kombiniert die wissenschaftlich wirksame 3-Phase-Methode in nur 10 Minuten täglich. Beginne mit Phase A, um deinen Körper zu beruhigen, bevor du die Bewegung hinzufügst. Kleine, konsistente Änderungen führen zu sichtbaren Ergebnissen.
+Probiere BellyOff kostenlos aus. Die App kombiniert die wissenschaftlich wirksame 3-Phasen-Methode in nur 10 Minuten täglich. Beginne mit Phase A, um deinen Körper zu beruhigen, bevor du die Bewegung hinzufügst. Kleine, konsistente Änderungen führen zu sichtbaren Ergebnissen.
 
 Dein Bauch dankt es dir.

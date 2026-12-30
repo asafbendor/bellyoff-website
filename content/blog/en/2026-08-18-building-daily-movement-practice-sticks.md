@@ -99,7 +99,7 @@ For days you're tired or sore, have a modified version ready. Maybe it's just Ph
 
 ### How long before my movement practice becomes automatic?
 
-Research suggests 2-4 weeks of consistent practice before a routine starts feeling automatic. The timing depends on how consistent you are and how low the friction. With BellyOff's 10-minute format, people often report it feeling natural by week 3.
+Research suggests 2-4 weeks of consistent practice before a routine starts feeling automatic. The timing depends on how consistent you are and how low the friction is. With BellyOff's 10-minute format, people often report it feeling natural by week 3.
 
 ### What if I travel or my schedule changes?
 

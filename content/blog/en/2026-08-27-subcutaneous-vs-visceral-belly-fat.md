@@ -84,7 +84,7 @@ Excessive alcohol, particularly beer, is strongly associated with visceral fat a
 
 ### What If I Have a Lot of Both Types?
 
-Start with consistent daily movement and focus on reducing stress and improving sleep. BellyOff's three-phase approach works for people carrying both types of belly fat. Over 10 minutes daily, you'll see improvements in both visceral fat levels and overall metabolic health within 4-6 weeks.
+Start with consistent daily movement and focus on reducing stress and improving sleep. BellyOff's three-phase approach works for people carrying both types of belly fat. With 10 minutes daily, you'll see improvements in both visceral fat levels and overall metabolic health within 4-6 weeks.
 
 ### Can I Lose Visceral Fat Without Losing Subcutaneous Fat?
 

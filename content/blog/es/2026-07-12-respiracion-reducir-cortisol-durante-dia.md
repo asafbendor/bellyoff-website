@@ -67,7 +67,7 @@ Comienza el día con 3 minutos de respiración 4-4-6 antes de levantarte de la c
 
 ### Mediodía: Pausa estratégica
 
-Alrededor de las 12-13 horas, cuando el cortisol tiende a pico nuevamente, tómate 5 minutos para respiración cuadrada. Reduce la velocidad, aléjate de tu pantalla y respira conscientemente.
+Alrededor de las 12-13 horas, cuando el cortisol tiende a alcanzar un pico nuevamente, tómate 5 minutos para respiración cuadrada. Reduce la velocidad, aléjate de tu pantalla y respira conscientemente.
 
 ### Tarde: Transición consciente
 
@@ -79,7 +79,7 @@ Entre el trabajo y tus actividades personales, practica respiración nasal alter
 
 ## La conexión entre respiración, movimiento y postura
 
-En BellyOff seguimos la metodología de tres fases para máxima efectividad. La Phase A se enfoca en patrones de respiración correctos. La Phase B incorpora la postura adecuada, que amplifica los beneficios respiratorios. La Phase C añade movimiento suave que activa el core mientras respiramos conscientemente.
+En BellyOff seguimos la metodología de tres fases para máxima efectividad. La Fase A se enfoca en patrones de respiración correctos. La Fase B incorpora la postura adecuada, que amplifica los beneficios respiratorios. La Fase C añade movimiento suave que activa el core mientras respiramos conscientemente.
 
 No puedes separar estas tres fases: la respiración sin postura es incompleta, y el movimiento sin respiración adecuada no genera los resultados hormonales que buscamos. Juntas crean el ambiente perfecto para reducir el cortisol y la grasa abdominal.
 

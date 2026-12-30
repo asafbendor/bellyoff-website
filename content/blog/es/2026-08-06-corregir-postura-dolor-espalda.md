@@ -27,7 +27,7 @@ Una postura correcta no solo reduce el dolor, sino que también:
 
 ## Entendiendo el dolor de espalda y la postura
 
-El dolor de espalda en adultos mayores de 40 suele tener múltiples causas. La sedentarismo, el trabajo en escritorio, el estrés y la debilidad muscular son factores clave. Cuando la postura es deficiente, los músculos de la espalda trabajan en exceso para mantener el equilibrio, lo que genera inflamación y malestar.
+El dolor de espalda en adultos mayores de 40 suele tener múltiples causas. El sedentarismo, el trabajo en escritorio, el estrés y la debilidad muscular son factores clave. Cuando la postura es deficiente, los músculos de la espalda trabajan en exceso para mantener el equilibrio, lo que genera inflamación y malestar.
 
 La buena noticia es que mejorar la postura puede aliviar significativamente este dolor. Al fortalecer los músculos que sostienen la columna, distribuimos mejor el peso corporal y reducimos la presión sobre los discos intervertebrales. Este es exactamente el objetivo del método de 3 fases de BellyOff: comenzar con la respiración consciente (Fase A), luego trabajar la postura (Fase B) y finalmente incorporar movimiento seguro (Fase C).
 
@@ -35,7 +35,7 @@ La buena noticia es que mejorar la postura puede aliviar significativamente este
 
 ### Fase A: Respiración y conciencia corporal
 
-Antes de cualquier movimiento, es fundamental aprender a respirar correctamente. La respiración superficial limita la oxigenación y tensa los músculos de la espalda. La respiración diafragmática activa el core de forma natural y preparar el cuerpo para movimientos más complejos.
+Antes de cualquier movimiento, es fundamental aprender a respirar correctamente. La respiración superficial limita la oxigenación y tensa los músculos de la espalda. La respiración diafragmática activa el core de forma natural y prepara el cuerpo para movimientos más complejos.
 
 Práctica diaria: siéntese con la espalda recta, coloque una mano en el pecho y otra en el abdomen. Inhale lentamente por la nariz durante 4 segundos, permitiendo que el abdomen se expanda. Exhale durante 4 segundos. Realice esto 10 veces, dos veces al día. Esta simple práctica es el primer paso en la Fase A de BellyOff.
 
@@ -84,7 +84,7 @@ Si el dolor persiste después de dos semanas de ejercicio consistente, o si expe
 
 La consistencia es clave. Dedique 10 minutos diarios a estos ejercicios. Puede realizar los ejercicios de la Fase A por la mañana, la Fase B al mediodía y la Fase C por la tarde. O, más convenientemente, utilice una aplicación como BellyOff, que integra estas tres fases en una rutina diaria de 10 minutos diseñada específicamente para adultos de 40 años en adelante.
 
-También sea consciente de su postura durante el día. Al trabajar en una escritorio, mantenga la pantalla a la altura de los ojos, los hombros relajados y los pies apoyados en el suelo. Cada hora, levántese y estire la espalda.
+También sea consciente de su postura durante el día. Al trabajar en un escritorio, mantenga la pantalla a la altura de los ojos, los hombros relajados y los pies apoyados en el suelo. Cada hora, levántese y estire la espalda.
 
 ## FAQ
 

@@ -1,5 +1,5 @@
 ---
-title: "¿Movimiento somático o ejercicio de alta intensidad para reducir la barriga? Cuál funciona mejor después de los 40"
+title: "¿Movimiento somático o ejercicio de alta intensidad para reducir la barriga? ¿Cuál funciona mejor después de los 40?"
 date: "2026-07-02"
 lang: "es"
 category: "movement"
@@ -10,9 +10,9 @@ image_alt: "ejercicios somáticos: una mujer haciendo un movimiento lento y suav
 image_caption: "Los ejercicios somáticos reducen el abdomen sin el pico de cortisol de un entrenamiento duro."
 ---
 
-## ¿Movimiento somático o ejercicio de alta intensidad para reducir la barriga? Cuál funciona mejor después de los 40
+## ¿Movimiento somático o ejercicio de alta intensidad para reducir la barriga? ¿Cuál funciona mejor después de los 40?
 
-Después de los 40 años, la pregunta sobre qué tipo de movimiento elige para reducir la grasa abdominal es crucial. El movimiento somático y el ejercicio de alta intensidad ofrecen beneficios distintos. El movimiento somático se enfoca en la conciencia corporal, la respiración y conexiones mente-cuerpo, mientras que el ejercicio de alta intensidad acelera el metabolismo mediante esfuerzo cardiovascular. Para la mayoría de personas adultas, el movimiento somático proporciona resultados más sostenibles, seguros y duraderos, especialmente cuando se combina con cambios en la alimentación y consistencia. No se trata de elegir uno u otro, sino de entender cómo cada enfoque impacta tu cuerpo.
+Después de los 40 años, la pregunta sobre qué tipo de movimiento elegir para reducir la grasa abdominal es crucial. El movimiento somático y el ejercicio de alta intensidad ofrecen beneficios distintos. El movimiento somático se enfoca en la conciencia corporal, la respiración y conexiones mente-cuerpo, mientras que el ejercicio de alta intensidad acelera el metabolismo mediante esfuerzo cardiovascular. Para la mayoría de personas adultas, el movimiento somático proporciona resultados más sostenibles, seguros y duraderos, especialmente cuando se combina con cambios en la alimentación y consistencia. No se trata de elegir uno u otro, sino de entender cómo cada enfoque impacta tu cuerpo.
 
 ## Qué es el movimiento somático y cómo funciona
 
@@ -64,7 +64,7 @@ Esta fase inicial enseña técnicas de respiración profunda y diafragmática. L
 
 ### Fase B: Postura y alineación
 
-Una vez que domina la respiración, Fase B se enfoca en restablecer la alineación postural correcta. Esto incluye ejercicios que despiertan músculos estabilizadores profundos sin necesidad de alta intensidad. La buena postura solo reduce la apariencia de barriga, sino que también mejora la digestión y reduce el dolor crónico.
+Una vez que dominas la respiración, la Fase B se enfoca en restablecer la alineación postural correcta. Esto incluye ejercicios que despiertan músculos estabilizadores profundos sin necesidad de alta intensidad. La buena postura no solo reduce la apariencia de barriga, sino que también mejora la digestión y reduce el dolor crónico.
 
 ### Fase C: Movimiento integrado
 
@@ -88,7 +88,7 @@ Elige ejercicio de alta intensidad si tienes:
 - Acceso a supervisión profesional
 - Tolerancia demostrada a esfuerzo físico máximo
 
-La mayoría de adultos de 40 años o más se benefician de un 70% movimiento somático y 30% actividad de mayor intensidad, si desean ser activos. Este balance respeta los cambios naturales en recuperación y resiliencia mientras produce resultados reales en reducción de grasa abdominal.
+La mayoría de adultos de 40 años o más se benefician de un 70% de movimiento somático y un 30% de actividad de mayor intensidad, si desean ser activos. Este balance respeta los cambios naturales en recuperación y resiliencia mientras produce resultados reales en reducción de grasa abdominal.
 
 ## Rutina diaria efectiva: 10 minutos
 

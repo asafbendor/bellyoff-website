@@ -7,7 +7,7 @@ excerpt: "El nervio vago es una estructura clave del sistema nervioso que regula
 slug: "nervio-vago-grasa-abdominal"
 image: "/blog/vagus-nerve-belly-fat.jpg"
 image_alt: "nervio vago: una mujer sentada con las piernas cruzadas en el sofá, ojos cerrados, una mano sobre la parte alta del pecho"
-image_caption: "El nervio vago es el interruptor que una exhalación larga pasa de estrés a recuperación."
+image_caption: "El nervio vago es el interruptor que una exhalación larga activa para pasar de estrés a recuperación."
 ---
 
 ## ¿Cómo activa el nervio vago la reducción de grasa abdominal?
@@ -34,25 +34,25 @@ Un nervio vago tónico (activo) libera acetilcolina, un neurotransmisor que redu
 
 ## Técnicas para activar el nervio vago
 
-### Respiración profunda: Phase A de BellyOff
+### Respiración profunda: Fase A de BellyOff
 
 La respiración diafragmática es la forma más directa de estimular el nervio vago. Cuando respiramos profundamente, el diafragma se expande y comprime el nervio vago, enviando señales calmantes al cerebro.
 
-En BellyOff, la Phase A breathing se centra en respiraciones lentas y controladas de 5-6 segundos de inhalación y 7-8 segundos de exhalación. Esta técnica activa el sistema parasimpático y prepara el cuerpo para quemar grasa de forma más eficiente.
+En BellyOff, la Fase A de respiración se centra en respiraciones lentas y controladas de 5-6 segundos de inhalación y 7-8 segundos de exhalación. Esta técnica activa el sistema parasimpático y prepara el cuerpo para quemar grasa de forma más eficiente.
 
 Para practicar ahora mismo: inhala por la nariz durante 5 segundos, mantén la respiración 2 segundos, y exhala lentamente por la boca durante 8 segundos. Repite 10 veces, dos o tres veces al día.
 
-### Postura correcta: Phase B de BellyOff
+### Postura correcta: Fase B de BellyOff
 
-La postura afecta directamente al tono vagal. Una columna vertebral alineada permite una mejor comunicación neural y una respiración más eficiente. La slouching (encorvarse) comprime los órganos y reduce la activación vagal.
+La postura afecta directamente al tono vagal. Una columna vertebral alineada permite una mejor comunicación neural y una respiración más eficiente. Encorvarse comprime los órganos y reduce la activación vagal.
 
-En BellyOff, la Phase B posture enfatiza mantener la cabeza alineada con los hombros y el pecho abierto. Esta postura no solo activa el nervio vago, sino que también fortalece el núcleo abdominal y mejora la apariencia física.
+En BellyOff, la Fase B de postura enfatiza mantener la cabeza alineada con los hombros y el pecho abierto. Esta postura no solo activa el nervio vago, sino que también fortalece el núcleo abdominal y mejora la apariencia física.
 
-### Movimiento consciente: Phase C de BellyOff
+### Movimiento consciente: Fase C de BellyOff
 
 El movimiento lento y consciente, especialmente el estiramiento suave y las rotaciones de torso, estimulan el nervio vago. No necesitas ejercicio intenso: de hecho, el estrés del entrenamiento fuerte puede aumentar el cortisol.
 
-BellyOff integra movimientos de bajo impacto en la Phase C movement que activan el núcleo mientras estimulan el sistema parasimpático. Estos movimientos son especialmente efectivos en personas de 40 años o más, donde la recuperación es importante.
+BellyOff integra movimientos de bajo impacto en la Fase C de movimiento que activan el núcleo mientras estimulan el sistema parasimpático. Estos movimientos son especialmente efectivos en personas de 40 años o más, donde la recuperación es importante.
 
 ## Beneficios adicionales de un nervio vago activado
 
@@ -79,7 +79,7 @@ BellyOff ha diseñado específicamente sus entrenamientos de 10 minutos para act
 
 ### ¿Cuánto tiempo tarda el nervio vago en activarse?
 
-Los beneficios iniciales de la activación vagal pueden sentirse en días: mejor digestión, menos estrés y sueño mejorado. Sin embargo, los cambios medibles en la composición corporal, como la reducción de grasa abdominal, generalmente requieren 4-6 semanas de práctica consistente. La activación vagal es un proceso cumulativo.
+Los beneficios iniciales de la activación vagal pueden sentirse en días: mejor digestión, menos estrés y sueño mejorado. Sin embargo, los cambios medibles en la composición corporal, como la reducción de grasa abdominal, generalmente requieren 4-6 semanas de práctica consistente. La activación vagal es un proceso acumulativo.
 
 ### ¿Puedo activar el nervio vago si tengo problemas de salud preexistentes?
 

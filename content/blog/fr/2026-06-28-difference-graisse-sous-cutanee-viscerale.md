@@ -18,7 +18,7 @@ La graisse abdominale se présente sous deux formes distinctes. La graisse sous-
 
 ### Graisse sous-cutanée: la couche externe
 
-La graisse sous-cutanée est celle que vous pouvez pincer avec vos doigts, directement sous la surface de la peau. Elle forme une couche protectrice sous l'épiderme et s'accumule progressivement dans l'abdomen, les hanches, les cuisses et les bras. Cette graisse est visible et mesurable, ce qui en fait un indicateur cosmétique important pour beaucoup de personnes.
+La graisse sous-cutanée est celle que vous pouvez pincer avec vos doigts, directement sous la surface de la peau. Elle forme une couche protectrice sous l'épiderme et s'accumule progressivement dans l'abdomen, les hanches, les cuisses et les bras. Cette graisse est visible et mesurable, ce qui en fait un indicateur esthétique important pour beaucoup de personnes.
 
 Bien qu'elle soit moins dangereuse que la graisse viscérale sur le plan métabolique, une accumulation excessive de graisse sous-cutanée peut compresser les nerfs et affecter la posture. C'est pourquoi travailler la Phase B (posture) dans BellyOff peut aider à améliorer l'alignement du corps tout en réduisant cette accumulation.
 
@@ -30,7 +30,7 @@ La graisse viscérale entoure les organes vitaux et remplit les espaces entre eu
 
 ### Impacts métaboliques
 
-La graisse viscérale sécrète des hormones et des composés inflammatoires qui perturbent l'équilibre métabolique. Elle augmente la résistance à l'insuline, élève l'inflammation systémique et affecte la production de cortisol. Ces facteurs créent un cercle vicieux: plus on accumule de graisse viscérale, plus le métabolisme s'ralentit, ce qui rend la perte de poids encore plus difficile après 40 ans.
+La graisse viscérale sécrète des hormones et des composés inflammatoires qui perturbent l'équilibre métabolique. Elle augmente la résistance à l'insuline, élève l'inflammation systémique et affecte la production de cortisol. Ces facteurs créent un cercle vicieux: plus on accumule de graisse viscérale, plus le métabolisme ralentit, ce qui rend la perte de poids encore plus difficile après 40 ans.
 
 La graisse viscérale produit également de l'angiotensinogène, une protéine qui augmente la pression artérielle, et du PAI-1, une molécule qui interfère avec la coagulation sanguine. Ces effets expliquent pourquoi la graisse viscérale est fortement liée aux maladies cardiovasculaires et au diabète de type 2.
 
@@ -38,19 +38,19 @@ La graisse viscérale produit également de l'angiotensinogène, une protéine q
 
 L'accumulation de graisse viscérale augmente significativement le risque de maladies chroniques. Elle est associée à une augmentation des maladies cardiaques, de l'hypertension, du diabète et même de certains cancers. Pour les adultes de 40 ans et plus, réduire la graisse viscérale devient une priorité de santé préventive.
 
-Même des quantités modérées de graisse viscérale peuvent causer des problèmes de santé. Les recherches montrent que la qualité de cette graisse (plutôt que sa seule quantité) joue un rôle clé dans l'inflammation et la dysfunction métabolique.
+Même des quantités modérées de graisse viscérale peuvent causer des problèmes de santé. Les recherches montrent que la qualité de cette graisse (plutôt que sa seule quantité) joue un rôle clé dans l'inflammation et la dysfonction métabolique.
 
 ## Comment réduire chaque type de graisse ?
 
 ### Stratégies communes
 
-Heureusement, une approche globale aide à réduire les deux types de graisse abdominale. L'exercice régulier, surtout le travail cardiovasculaire et musculaire, est efficace pour diminuer la graisse viscérale plus rapidement que la graisse sous-cutanée. C'est pourquoi BellyOff propose la Phase C (movement), qui combine des mouvements dynamiques ciblés pour maximiser cette réduction.
+Heureusement, une approche globale aide à réduire les deux types de graisse abdominale. L'exercice régulier, surtout le travail cardiovasculaire et musculaire, est efficace pour diminuer la graisse viscérale plus rapidement que la graisse sous-cutanée. C'est pourquoi BellyOff propose la Phase C (mouvement), qui combine des mouvements dynamiques ciblés pour maximiser cette réduction.
 
 L'alimentation joue également un rôle central. Réduire les sucres raffinés, les alcools et les aliments ultra-transformés diminue spécifiquement la graisse viscérale. Augmenter l'apport en fibres, en protéines et en aliments complets soutient la perte de graisse abdominale de manière durable.
 
 ### Le rôle de la respiration et de la posture
 
-La Phase A (breathing) de BellyOff s'avère particulièrement efficace pour activer le système parasympathique et réduire le cortisol, l'hormone du stress. Un cortisol élevé favorise l'accumulation de graisse viscérale, donc maîtriser la respiration diaphragmatique est une stratégie métabolique clé. Respirer profondément pendant 10 minutes quotidiennement améliore l'oxygénation des tissus et optimise le métabolisme des graisses.
+La Phase A (respiration) de BellyOff s'avère particulièrement efficace pour activer le système parasympathique et réduire le cortisol, l'hormone du stress. Un cortisol élevé favorise l'accumulation de graisse viscérale, donc maîtriser la respiration diaphragmatique est une stratégie métabolique clé. Respirer profondément pendant 10 minutes quotidiennement améliore l'oxygénation des tissus et optimise le métabolisme des graisses.
 
 Une bonne posture (Phase B) facilite également la digestion et améliore la circulation. Lorsque vous vous tenez droit, votre diaphragme fonctionne mieux, les organes abdominaux reçoivent une pression optimale, et la digestion s'améliore naturellement.
 
@@ -64,7 +64,7 @@ Les changements de tour de taille se voient souvent avant les changements de poi
 
 ### Peut-on perdre seulement de la graisse viscérale en gardant la graisse sous-cutanée ?
 
-Malheureusement non. Le corps perd la graisse de manière globale suivant une génétique personnelle. Cependant, l'exercice régulier tend à réduire la graisse viscérale plus rapidement que la sous-cutanée, ce qui explique pourquoi certaines personnes voient d'abord des améliorations de santé avant des changements cosmétiques visibles.
+Malheureusement non. Le corps perd la graisse de manière globale suivant une génétique personnelle. Cependant, l'exercice régulier tend à réduire la graisse viscérale plus rapidement que la sous-cutanée, ce qui explique pourquoi certaines personnes voient d'abord des améliorations de santé avant des changements esthétiques visibles.
 
 ### À quel âge la graisse viscérale devient-elle plus problématique ?
 

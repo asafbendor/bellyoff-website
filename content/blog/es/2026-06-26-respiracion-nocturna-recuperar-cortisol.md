@@ -67,7 +67,7 @@ Tu postura durante la respiración afecta cuánto oxígeno puede fluir y qué ta
 Posición recomendada:
 
 - Sentado erguido pero sin tensión, hombros relajados hacia atrás
-- Pies apoyados completamente en el piso o en el piso si estás sentado en el suelo
+- Pies apoyados completamente en el piso, incluso si estás sentado en el suelo
 - Manos descansando en los muslos
 - Barbilla paralela al piso, sin inclinar la cabeza hacia adelante
 
@@ -133,7 +133,7 @@ Si tienes asma, apnea del sueño u otros problemas respiratorios, consulta con t
 
 ### ¿Es mejor hacerlo justo antes de dormir o antes?
 
-Lo ideal es hacerlo entre 30 minutos y 2 horas antes de acostarte. Si lo haces justo antes, podrías sentirte tan relajado que durmas antes de completar la rutina. Si lo haces más temprano, el efecto relajante puede disminuir.
+Lo ideal es hacerlo entre 30 minutos y 2 horas antes de acostarte. Si lo haces justo antes, podrías sentirte tan relajado que te duermas antes de completar la rutina. Si lo haces más temprano, el efecto relajante puede disminuir.
 
 ### ¿Puedo combinar esto con ejercicio nocturno?
 

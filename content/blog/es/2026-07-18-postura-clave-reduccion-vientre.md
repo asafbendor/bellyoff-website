@@ -12,7 +12,7 @@ image_caption: "Postura y abdomen van unidos: alinea la columna y el vientre ya 
 
 ## ¿Por qué la postura es la pieza clave que falta en los programas de reducción de vientre?
 
-La respuesta es simple: una postura deficiente comprime el abdomen, debilita los músculos centrales y favorece la acumulación de grasa visceral. Cuando te encorvamos durante el día, nuestros músculos abdominales se relajan y pierden tono. Una postura erguida, por el contrario, activa automáticamente estos músculos, mejora la digestión y permite que los ejercicios sean más efectivos. La mayoría de programas de ejercicio se enfoca solo en movimiento y cardio, olvidando que la alineación postural es el cimiento sobre el cual todo lo demás se construye. Para adultos mayores de 40 años, donde la postura tiende a deteriorarse naturalmente, ignorar este aspecto significa perder una oportunidad de oro para ver resultados reales y duraderos.
+La respuesta es simple: una postura deficiente comprime el abdomen, debilita los músculos centrales y favorece la acumulación de grasa visceral. Cuando nos encorvamos durante el día, nuestros músculos abdominales se relajan y pierden tono. Una postura erguida, por el contrario, activa automáticamente estos músculos, mejora la digestión y permite que los ejercicios sean más efectivos. La mayoría de programas de ejercicio se enfoca solo en movimiento y cardio, olvidando que la alineación postural es el cimiento sobre el cual todo lo demás se construye. Para adultos mayores de 40 años, donde la postura tiende a deteriorarse naturalmente, ignorar este aspecto significa perder una oportunidad de oro para ver resultados reales y duraderos.
 
 ## El impacto invisible de la postura en la acumulación de grasa abdominal
 
@@ -30,13 +30,13 @@ La buena noticia es que estas mejoras pueden notarse en cuestión de días. Much
 
 ## Los tres pilares de la corrección postural para reducir vientre
 
-### Phase A: La respiración como base
+### Fase A: La respiración como base
 
 Todo comienza con la respiración. Una respiración profunda y controlada activa el diafragma, que es el músculo más importante para mantener una postura correcta. Cuando respiramos superficialmente (como tendemos a hacer cuando estamos estresados), desactivamos el diafragma y nos colapsamos hacia adelante.
 
 Practicar respiración abdominal profunda durante 10 minutos diarios fortalece este músculo fundamental. Este es el primer paso en el enfoque de BellyOff: entrenar el cuerpo a respirar correctamente desde el primer día.
 
-### Phase B: Postura alineada y sostenible
+### Fase B: Postura alineada y sostenible
 
 Una vez que la respiración es consciente, podemos trabajar en la alineación. La postura correcta no significa estar rígido, sino encontrar una alineación natural y cómoda que puedas mantener durante horas.
 
@@ -50,11 +50,11 @@ Los puntos clave son:
 
 Mantener esta postura requiere práctica, pero los beneficios se notan rápidamente. El programa de BellyOff integra ejercicios de postura en cada sesión de 10 minutos, convirtiendo la corrección postural en un hábito automático.
 
-### Phase C: Movimiento funcional
+### Fase C: Movimiento funcional
 
 Una vez que respiramos bien y mantenemos la postura correcta, los ejercicios se vuelven infinitamente más efectivos. El movimiento consciente, realizado con buena alineación, activa los músculos adecuados y evita compensaciones lesivas.
 
-Los ejercicios de movimiento funcional en BellyOff están diseñados específicamente para reforzar la postura mientras tonifican el abdomen. Cada gesto cuenta cuando cuerpo está correctamente alineado.
+Los ejercicios de movimiento funcional en BellyOff están diseñados específicamente para reforzar la postura mientras tonifican el abdomen. Cada gesto cuenta cuando el cuerpo está correctamente alineado.
 
 ## Por qué los entrenamientos tradicionales fallan sin postura
 
@@ -62,13 +62,13 @@ Muchas personas hacen cientos de abdominales sin ver resultados. La razón es qu
 
 Un entrenamiento de 10 minutos con postura correcta puede ser más efectivo que una hora de ejercicio mal alineado. La calidad siempre supera la cantidad cuando se trata de reducción de vientre en adultos mayores de 40 años.
 
-Además, la postura correcta reduce el riesgo de lesiones, mejora el bienestar general y aumenta la confianza. No es solo sobre la estética, sino sobre sentirse mejor en el propio cuerpo.
+Además, la postura correcta reduce el riesgo de lesiones, mejora el bienestar general y aumenta la confianza. No se trata solo de estética, sino de sentirse mejor en el propio cuerpo.
 
 ## Cómo comenzar: primeros pasos para mejorar tu postura hoy
 
 ### Evaluación inicial
 
-Pasa frente a un espejo de lado. Observa si tus orejas, hombros, caderas y tobillos están alineados verticalmente. Si tu cabeza está adelantada o tu abdomen protuberante, hay trabajo que hacer.
+Ponte de lado frente a un espejo. Observa si tus orejas, hombros, caderas y tobillos están alineados verticalmente. Si tu cabeza está adelantada o tu abdomen protuberante, hay trabajo que hacer.
 
 ### Ejercicios simples para hoy
 

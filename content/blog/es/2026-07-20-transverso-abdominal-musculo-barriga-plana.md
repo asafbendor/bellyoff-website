@@ -26,27 +26,27 @@ Los ejercicios convencionales no activan eficientemente el músculo profundo que
 
 La respiración es el punto de partida para despertar el transverso abdominal. Cuando inhalas correctamente, expandes el diafragma y creas espacio. Cuando exhalas con control, contraes naturalmente los músculos profundos del core, incluyendo el transverso abdominal.
 
-Aquí es donde entra el Phase A breathing de BellyOff. Esta primera fase te enseña patrones de respiración específicos que activan el transverso abdominal sin necesidad de ejercicios complejos. Respiran profundamente desde el diafragma, no desde el pecho, permite que el músculo profundo se contraiga eficientemente. Esta es la base sobre la que se construyen todas las demás fases del programa.
+Aquí es donde entra la Fase A de respiración de BellyOff. Esta primera fase te enseña patrones de respiración específicos que activan el transverso abdominal sin necesidad de ejercicios complejos. Respirar profundamente desde el diafragma, no desde el pecho, permite que el músculo profundo se contraiga eficientemente. Esta es la base sobre la que se construyen todas las demás fases del programa.
 
 ## La progresión correcta: Las tres fases
 
 BellyOff utiliza un método de tres fases que construye sobre sí mismo de manera progresiva.
 
-### Phase A: Respiración y Activación
+### Fase A: Respiración y Activación
 
 En esta fase, aprendes a respirar correctamente y a despertar el transverso abdominal. El objetivo es lograr una activación consciente del músculo profundo a través de respiraciones controladas y ejercicios isométricos simples. Solo cuando logras esta base, tu cuerpo está listo para progresar.
 
-### Phase B: Postura y Sostenimiento
+### Fase B: Postura y Sostenimiento
 
-Una vez que tu transverso abdominal responde a la activación, la Fase B te enseña a mantener esa contracción mientras mejorar tu postura. La postura correcta es fundamental, especialmente después de los 40 años, cuando la tendencia a encorvarse aumenta. Una buena postura automáticamente hace que tu abdomen se vea más plano y permite que el transverso abdominal trabaje más eficientemente.
+Una vez que tu transverso abdominal responde a la activación, la Fase B te enseña a mantener esa contracción mientras mejoras tu postura. La postura correcta es fundamental, especialmente después de los 40 años, cuando la tendencia a encorvarse aumenta. Una buena postura automáticamente hace que tu abdomen se vea más plano y permite que el transverso abdominal trabaje más eficientemente.
 
-### Phase C: Movimiento Integrado
+### Fase C: Movimiento Integrado
 
 En la fase final, integras la activación del transverso abdominal con movimientos funcionales. Aquí es donde todo se junta: respiración, postura y movimiento. Estos ejercicios de 10 minutos fortalecen tu core mientras te mueves de manera natural y práctica.
 
 ## Beneficios específicos para mayores de 40
 
-A partir de los 40 años, el cuerpo experimenta cambios significativos. La pérdida de masa muscular ocurre más rápidamente, el metabolismo ralentiza y la piel pierde elasticidad. Fortalecer el transverso abdominal aborda varios de estos desafíos simultáneamente.
+A partir de los 40 años, el cuerpo experimenta cambios significativos. La pérdida de masa muscular ocurre más rápidamente, el metabolismo se ralentiza y la piel pierde elasticidad. Fortalecer el transverso abdominal aborda varios de estos desafíos simultáneamente.
 
 Un transverso abdominal fuerte proporciona mejor soporte para la espalda, reduciendo el dolor crónico que muchas personas experimentan. También mejora la postura general, lo que hace que parezcas más joven y seguro. Además, un core fuerte mejora el equilibrio y la coordinación, reduciendo el riesgo de caídas. Estos beneficios van más allá de la estética.
 
@@ -54,19 +54,19 @@ Un transverso abdominal fuerte proporciona mejor soporte para la espalda, reduci
 
 BellyOff ha sido diseñado específicamente para abordar el transverso abdominal de manera científica y accesible. Con solo 10 minutos diarios, puedes lograr resultados reales sin necesidad de ir al gimnasio o pasar horas ejercitándote.
 
-El programa guía cada movimiento con instrucciones claras y videos demostrables. La app rastrea tu progreso y adapta los ejercicios a tu nivel actual. Lo más importante es que el programa respeta el tiempo limitado que tienes como adulto ocupado de 40 años o más.
+El programa guía cada movimiento con instrucciones claras y videos demostrativos. La app rastrea tu progreso y adapta los ejercicios a tu nivel actual. Lo más importante es que el programa respeta el tiempo limitado que tienes como adulto ocupado de 40 años o más.
 
 ## Errores comunes a evitar
 
 Al trabajar el transverso abdominal, es fácil cometer errores que reducen la efectividad del ejercicio. Uno de los más comunes es contener la respiración durante los ejercicios. Esto crea tensión innecesaria y previene la activación adecuada del músculo.
 
-Otro error es sobre-enfatizar los ejercicios abdominales convencionales sin haber desarrollado primero el core profundo. Esto puede causar tensión en el cuello y la espalda baja. Finalmente, muchas personas no dan suficiente importancia a la postura, que es fundamental para mantener la activación del transverso abdominal a lo largo del día.
+Otro error es sobreenfatizar los ejercicios abdominales convencionales sin haber desarrollado primero el core profundo. Esto puede causar tensión en el cuello y la espalda baja. Finalmente, muchas personas no dan suficiente importancia a la postura, que es fundamental para mantener la activación del transverso abdominal a lo largo del día.
 
 ## FAQ
 
-### ¿Cuánto tiempo tarda en ver resultados trabajando el transverso abdominal?
+### ¿Cuánto tiempo se tarda en ver resultados trabajando el transverso abdominal?
 
-La mayoría de las personas sienten una diferencia en cómo se siente su abdomen dentro de 2 a 3 semanas de práctica consistente. Los cambios visuales generalmente se notan entre 4 a 8 semanas, dependiendo de tu dieta, estilo de vida y consistencia con el programa. La clave es la persistencia diaria.
+La mayoría de las personas sienten una diferencia en cómo se siente su abdomen en 2 a 3 semanas de práctica consistente. Los cambios visuales generalmente se notan entre 4 y 8 semanas, dependiendo de tu dieta, estilo de vida y consistencia con el programa. La clave es la persistencia diaria.
 
 ### ¿Es el transverso abdominal diferente del recto abdominal?
 

@@ -16,7 +16,7 @@ Cette méthode fonctionne en ralentissant votre rythme cardiaque et en signalant
 
 ## Pourquoi le stress crée de la graisse abdominale
 
-### Le rôle du cortisol dans l'accumulation de ventre
+### Le rôle du cortisol dans l'accumulation de graisse abdominale
 
 Quand vous êtes stressé, votre corps libère du cortisol, une hormone qui prépare votre système pour combattre ou fuir. Malheureusement, dans la vie moderne, ce stress est chronique et votre corps stocke l'énergie inutilisée sous forme de graisse, particulièrement au niveau du ventre.
 
@@ -29,7 +29,7 @@ Votre système nerveux possède deux modes principaux:
 - Mode sympathique: "combattre ou fuir" - vigilance, tension, libération de cortisol
 - Mode parasympathique: "reposer et digérer" - relaxation, régénération, réduction du cortisol
 
-Passer consciemment au mode parasympathique permet à votre métabolisme de fonctionner de manière plus efficace. C'est en ce moment que votre corps peut vraiment brûler la graisse abdominale et se réparer.
+Passer consciemment au mode parasympathique permet à votre métabolisme de fonctionner de manière plus efficace. C'est à ce moment-là que votre corps peut vraiment brûler la graisse abdominale et se réparer.
 
 
 ## Les principes de la respiration parasympathique
@@ -102,15 +102,15 @@ L'application BellyOff offre des sessions guidées avec de vraies personnes de 4
 
 ### Combien de temps faut-il pour voir des résultats sur la graisse abdominale ?
 
-Vous ressentirez les bénéfices du stress dès la première semaine: meilleur sommeil, moins d'anxiété. Les changements visibles sur la graisse abdominale prennent généralement 4 à 6 semaines avec une pratique quotidienne et des choix alimentaires sains. Le cortisol réduit prépare votre corps à brûler plus efficacement.
+Vous ressentirez les bénéfices sur le stress dès la première semaine: meilleur sommeil, moins d'anxiété. Les changements visibles sur la graisse abdominale prennent généralement 4 à 6 semaines avec une pratique quotidienne et des choix alimentaires sains. Le cortisol réduit prépare votre corps à brûler plus efficacement.
 
 ### Puis-je pratiquer la respiration parasympathique n'importe quand ?
 
-Oui, absolument. La respiration 4-7-8 peut se pratiquer dans les embouteillages, au travail ou avant une réunion stressante. Même 2 minutes de respiration consciente réduit immédiatement le cortisol. Cependant, une session plus longue le matin ou le soir ancre mieux votre système nerveux.
+Oui, absolument. La respiration 4-7-8 peut se pratiquer dans les embouteillages, au travail ou avant une réunion stressante. Même 2 minutes de respiration consciente réduisent immédiatement le cortisol. Cependant, une session plus longue le matin ou le soir ancre mieux votre système nerveux.
 
 ### La respiration parasympathique remplace-t-elle l'exercice physique ?
 
-Non, elle en crée les conditions optimales. La respiration parasympathique réduit le cortisol et prépare votre métabolisme. L'exercice, particulièrement les mouvements douces de Phase C dans BellyOff, complète cette respiration pour des résultats durables.
+Non, elle en crée les conditions optimales. La respiration parasympathique réduit le cortisol et prépare votre métabolisme. L'exercice, particulièrement les mouvements doux de Phase C dans BellyOff, complète cette respiration pour des résultats durables.
 
 ### Est-ce efficace si je suis très stressé ?
 

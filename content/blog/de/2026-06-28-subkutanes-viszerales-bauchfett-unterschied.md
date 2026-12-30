@@ -25,7 +25,7 @@ Subkutanes Fett befindet sich in der Schicht zwischen Haut und Muskulatur. Es is
 Subkutanes Bauchfett hat einige charakteristische Eigenschaften:
 
 - Es ist sichtbar und fühlbar
-- Es ist relativ stabiler und weniger metabolisch aktiv
+- Es ist vergleichsweise stabiler und weniger metabolisch aktiv
 - Es wird langsamer abgebaut als viszerales Fett
 - Es trägt zum ästhetischen Unbehagen bei, hat aber weniger direkte Auswirkungen auf die Organfunktion
 
@@ -60,7 +60,7 @@ Viszerales Fett produziert auch mehr Retinol-bindendes Protein 4 (RBP4), das die
 
 ### Warum älter werdende Menschen betroffen sind
 
-Ab 40 Jahren sinkt der Östrogenspiegel (besonders bei Frauen), was zu einer Verschiebung der Fettverteilung zum Bauch führt. Der Stoffwechsel verlangsamt sich um etwa 5% pro Jahrzehnt. Die Muskelmaße nimmt ab, was den Kalorienverbrauch reduziert. Diese biologischen Veränderungen fördern die Ansammlung von viszeralem Fett.
+Ab 40 Jahren sinkt der Östrogenspiegel (besonders bei Frauen), was zu einer Verschiebung der Fettverteilung zum Bauch führt. Der Stoffwechsel verlangsamt sich um etwa 5% pro Jahrzehnt. Die Muskelmasse nimmt ab, was den Kalorienverbrauch reduziert. Diese biologischen Veränderungen fördern die Ansammlung von viszeralem Fett.
 
 ## Wie Sie wissen, welches Fett Sie haben
 

@@ -73,7 +73,7 @@ BellyOff fue diseñada específicamente para personas de 40 años en adelante po
 
 ### ¿Cuánto tiempo tarda en reducirse la grasa visceral abdominal?
 
-Con consistencia, muchas personas notan cambios en cómo se siente su abdomen dentro de 2 a 3 semanas. Cambios visibles en la composición corporal suelen aparecer entre 6 y 12 semanas, dependiendo de tu punto de partida y adherencia al programa.
+Con consistencia, muchas personas notan cambios en cómo se siente su abdomen en 2 a 3 semanas. Cambios visibles en la composición corporal suelen aparecer entre 6 y 12 semanas, dependiendo de tu punto de partida y adherencia al programa.
 
 ### ¿Puedo reducir grasa abdominal solo con cambios en el estrés y la respiración?
 
@@ -85,8 +85,8 @@ Es posible. Al principio, al activar tu sistema parasimpático, tu cuerpo puede 
 
 ### ¿Qué diferencia hay entre la grasa abdominal visceral y subcutánea?
 
-La grasa visceral está alrededor de los órganos internos y es más metabólicamente activa e inflamatoria. La grasa subcutánea está bajo la piel y es menos dañina. El estrés favorece la acumulación visceral, que es más asociada con problemas de salud.
+La grasa visceral está alrededor de los órganos internos y es más metabólicamente activa e inflamatoria. La grasa subcutánea está bajo la piel y es menos dañina. El estrés favorece la acumulación visceral, que está más asociada con problemas de salud.
 
 ---
 
-El estrés no solo afecta tu mente: reshape tu composición corporal de manera específica después de los 40. La buena noticia es que estos cambios son reversibles cuando actúas de manera intencionada. Descarga BellyOff hoy y comienza con los 10 minutos que pueden transformar tu relación con el estrés y tu abdomen.
+El estrés no solo afecta tu mente: moldea tu composición corporal de manera específica después de los 40. La buena noticia es que estos cambios son reversibles cuando actúas de manera intencionada. Descarga BellyOff hoy y comienza con los 10 minutos que pueden transformar tu relación con el estrés y tu abdomen.

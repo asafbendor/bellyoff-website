@@ -20,7 +20,7 @@ Deep breathing improves your posture by activating your diaphragm and core stabi
 
 As we age, our postural muscles naturally weaken, and many of us spend hours hunched over desks or phones. Poor posture doesn't just look less confident - it compresses your lungs, reduces oxygen flow to your brain, and puts extra pressure on your belly and lower back. For adults over 40, slouching can also slow digestion, increase bloating, and make belly fat appear more pronounced.
 
-The good news is that posture is reversible. Even small daily changes in how you breathe can reshape your alignment and support your wellness goals. This is where understanding the connection between breath and posture becomes a game-changer.
+The good news is that poor posture is reversible. Even small daily changes in how you breathe can reshape your alignment and support your wellness goals. This is where understanding the connection between breath and posture becomes a game-changer.
 
 ---
 

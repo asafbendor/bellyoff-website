@@ -130,7 +130,7 @@ If this feels intense, start with just extending one limb at a time.
 Certain movements increase back pain risk and should be modified or skipped during flare-ups.
 
 - Avoid full sit-ups and crunches, which overload the spine
-- Skip forward bends unless your hamstrings are very tight
+- Skip forward bends, especially if your hamstrings are very tight
 - Don't do high-impact jumping or twisting movements
 - Avoid holding your breath during exercise
 

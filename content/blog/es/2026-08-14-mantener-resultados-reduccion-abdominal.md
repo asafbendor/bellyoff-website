@@ -28,7 +28,7 @@ Establece metas semanales que puedas cumplir sin excepción. Si sabes que alguno
 
 ### Avanza a través de las fases
 
-El método de BellyOff se estructura en tres fases para razones específicas. La Fase A enfatiza la respiración controlada y la conciencia corporal, sentando las bases fundamentales. La Fase B desarrolla la postura correcta, que es crucial para mantener los resultados a largo plazo. La Fase C introduce movimiento dinámico que desafía tu estabilidad y fuerza. Una vez que domines estas fases, no regreses a la Fase A: avanza hacia variaciones más desafiantes dentro de cada nivel.
+El método de BellyOff se estructura en tres fases por razones específicas. La Fase A enfatiza la respiración controlada y la conciencia corporal, sentando las bases fundamentales. La Fase B desarrolla la postura correcta, que es crucial para mantener los resultados a largo plazo. La Fase C introduce movimiento dinámico que desafía tu estabilidad y fuerza. Una vez que domines estas fases, no regreses a la Fase A: avanza hacia variaciones más desafiantes dentro de cada nivel.
 
 ### Incrementa la dificultad gradualmente
 
@@ -58,11 +58,11 @@ Tu postura fuera del entrenamiento es tan importante como durante las sesiones. 
 
 ### Por qué el estrés sabotea tus resultados
 
-El estrés crónico aumenta los niveles de cortisol, una hormona que promueve acumulación de grasa abdominal. Incluso si entenas consistentemente, el estrés sostenido puede limitar tus avances. Practica técnicas de relajación: meditación, respiración profunda o caminatas tranquilas.
+El estrés crónico aumenta los niveles de cortisol, una hormona que promueve acumulación de grasa abdominal. Incluso si entrenas consistentemente, el estrés sostenido puede limitar tus avances. Practica técnicas de relajación: meditación, respiración profunda o caminatas tranquilas.
 
 ### Prioriza el descanso nocturno
 
-Duerme entre siete y nueve horas cada noche. Durante el sueño profundo, tu cuerpo repara tejido muscular y regula hormones metabólicas. Sin descanso adecuado, tus entrenamientos con BellyOff serán menos efectivos y recuperarás peso más fácilmente.
+Duerme entre siete y nueve horas cada noche. Durante el sueño profundo, tu cuerpo repara tejido muscular y regula hormonas metabólicas. Sin descanso adecuado, tus entrenamientos con BellyOff serán menos efectivos y recuperarás peso más fácilmente.
 
 ## Monitorea tu progreso sin obsesionarte
 
@@ -78,7 +78,7 @@ Si notas que los resultados se estabilizan, no significa que hayas fallado. Sign
 
 ### Comunidad y apoyo
 
-Comparte tus logros con otras personas de tu edad que también usan BellyOff. Una comunidad de apoyo te mantiene accountable y motivado. Celebra hitos pequeños: la primera semana completa, el primer mes, o cuando sientas cambios reales en tu energía.
+Comparte tus logros con otras personas de tu edad que también usan BellyOff. Una comunidad de apoyo te mantiene comprometido y motivado. Celebra hitos pequeños: la primera semana completa, el primer mes, o cuando sientas cambios reales en tu energía.
 
 ### Recuerda por qué comenzaste
 

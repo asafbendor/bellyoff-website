@@ -50,9 +50,9 @@ Phase C lehrt kontrollierte, funktionale Bewegungen. Diese sollten nicht auf die
 
 Selbst mit konsistentem Training können falsche Ernährungsgewohnheiten Ihre Bauchreduktionsergebnisse zunichtemachen. Bauchfett wird stark durch Ernährung beeinflusst - insbesondere durch Zucker, verarbeitete Lebensmittel und Alkohol.
 
-Fokussieren Sie auf:
+Fokussieren Sie sich auf:
 - Ausreichend Protein für Muskelerhaltung
-- Viel Gemüse und Vollkörner
+- Viel Gemüse und Vollkornprodukte
 - Begrenzte, bewusste Kohlenhydrataufnahme
 - Hydration (mindestens 2 Liter Wasser täglich)
 
@@ -76,7 +76,7 @@ Nach einigen Wochen passt sich Ihr Körper an. Steigern Sie die Intensität schr
 
 ### Wie lange dauert es, bis Ergebnisse sichtbar bleiben?
 
-Nach etwa 4-6 Wochen konsistenten täglichen Trainings werden Ihre Ergebnisse stabilisiert. Ihre neuen Muskelgewohnheiten und verbesserte Körperzusammensetzung werden dann durch regelmäßiges Training erhalten. Wenn Sie aufhören trainieren, beginnen die Ergebnisse langsam zu faden - aber regelmäßiges Training mit BellyOff verhindert dies effektiv.
+Nach etwa 4-6 Wochen konsistenten täglichen Trainings werden Ihre Ergebnisse stabilisiert. Ihre neuen Muskelgewohnheiten und verbesserte Körperzusammensetzung werden dann durch regelmäßiges Training erhalten. Wenn Sie aufhören zu trainieren, beginnen die Ergebnisse langsam nachzulassen - aber regelmäßiges Training mit BellyOff verhindert dies effektiv.
 
 ### Kann ich einige Tage pro Woche trainieren statt täglich?
 
@@ -84,7 +84,7 @@ Täglich ist optimal, aber selbst 5-6 Tage pro Woche können Ergebnisse halten. 
 
 ### Was passiert, wenn ich in den Urlaub fahre?
 
-BellyOff funktioniert überall - mit oder ohne Equipment. Sie können Ihr Training problemlos in Ihren Urlaubstag integrieren. Selbst wenn Sie einige Tage ausfallen lassen, kehren Sie einfach zu Ihrer Routine zurück, ohne Sie selbst zu verurteilen.
+BellyOff funktioniert überall - mit oder ohne Equipment. Sie können Ihr Training problemlos in Ihren Urlaubstag integrieren. Selbst wenn Sie einige Tage ausfallen lassen, kehren Sie einfach zu Ihrer Routine zurück, ohne sich selbst zu verurteilen.
 
 ### Kann richtige Ernährung allein meine Ergebnisse halten?
 

@@ -21,7 +21,7 @@ Les exercices de posture au sol offrent une fondation solide pour renforcer la s
 Les exercices au sol offrent plusieurs avantages spécifiques:
 
 - Réduction de l'impact sur les articulations (genoux, chevilles, hanches)
-- Amélioration de la conscience corporelle et de l'alignment
+- Amélioration de la conscience corporelle et de l'alignement
 - Renforcement des muscles profonds du plancher pelvien et de l'abdomen
 - Diminution des risques de chute et d'instabilité
 - Facilité d'adaptation selon votre niveau actuel de forme physique
@@ -36,11 +36,11 @@ Avant de commencer tout exercice de posture, maîtriser la respiration est fonda
 
 Allongez-vous sur le dos, genoux fléchis, pieds au sol. Placez une main sur la poitrine et l'autre sur le ventre. Inspirez lentement par le nez pendant 4 secondes, en permettant au ventre de se gonfler. Expirez pendant 6 secondes, en sentant le ventre se creuser légèrement.
 
-Pratiquez cette respiration 5 à 10 fois chaque matin. Elle active les muscles transversaux de l'abdomen, essentiels pour une bonne posture et une sangle abdominale tonifiée. Aucun mouvement complexe n'est nécessaire pour commencer: la respiration seule fait toute la différence.
+Pratiquez cette respiration 5 à 10 fois chaque matin. Elle active les muscles transverses de l'abdomen, essentiels pour une bonne posture et une sangle abdominale tonifiée. Aucun mouvement complexe n'est nécessaire pour commencer: la respiration seule fait toute la différence.
 
 ## Phase B: Les exercices de posture au sol sécuritaires
 
-Une fois confortable avec la respiration consciente, vous êtes prêt pour la Phase B. Ces exercices renforcent les muscles stabilisateurs du tronc sans créer de tension excessive.
+Une fois à l'aise avec la respiration consciente, vous êtes prêt pour la Phase B. Ces exercices renforcent les muscles stabilisateurs du tronc sans créer de tension excessive.
 
 ### La position de la marche sur place allongée
 
@@ -56,7 +56,7 @@ Si cette version vous semble difficile, gardez les genoux au sol pour réduire l
 
 ### Le pont allongé pour les fessiers et l'abdomen
 
-Allongez-vous sur le dos, genoux fléchis, pieds au sol, bras le long du corps. Poussez par les talons pour soulever les hanches, créant une ligne droite du genou à la poitrine. Maintenez 20 à 30 secondes en contractant les fessiers et l'abdomen. Descendez lentement, reposez-vous 30 secondes, puis répétez 3 fois.
+Allongez-vous sur le dos, genoux fléchis, pieds au sol, bras le long du corps. Poussez sur les talons pour soulever les hanches, créant une ligne droite du genou à la poitrine. Maintenez 20 à 30 secondes en contractant les fessiers et l'abdomen. Descendez lentement, reposez-vous 30 secondes, puis répétez 3 fois.
 
 Cet exercice renforce les chaînes postérieures et améliore l'extension de la colonne vertébrale, souvent affaiblie par des heures en position assise.
 
@@ -66,7 +66,7 @@ Une fois à l'aise avec les postures statiques, intégrez du mouvement lent et c
 
 ### Rotation du tronc allongé
 
-Allongez-vous sur le dos, jambes fléchies, genoux d'un côté puis de l'autre, en gardant les épaules stables au sol. Bougez lentement, en sentant l'engagement des obliques et de la taille. Effectuez 10 rotations de chaque côté.
+Allongez-vous sur le dos, jambes fléchies, basculez les genoux d'un côté puis de l'autre, en gardant les épaules stables au sol. Bougez lentement, en sentant l'engagement des obliques et de la taille. Effectuez 10 rotations de chaque côté.
 
 ### Glissade des talons
 
@@ -90,7 +90,7 @@ Avec BellyOff, vous avez accès à des routines guidées spécifiquement conçue
 
 ### Combien de temps faut-il avant de voir des résultats?
 
-Après 3 à 4 semaines de pratique quotidienne, vous remarquerez une meilleure posture et une sangle abdominale plus tonifiée. Les résultats visibles sur la silhouette généralement prennent 6 à 8 semaines associés à une bonne nutrition.
+Après 3 à 4 semaines de pratique quotidienne, vous remarquerez une meilleure posture et une sangle abdominale plus tonifiée. Les résultats visibles sur la silhouette prennent généralement 6 à 8 semaines associés à une bonne nutrition.
 
 ### Est-ce que ces exercices aident à perdre du ventre?
 
@@ -98,7 +98,7 @@ Oui, mais pas seuls. Ces exercices renforcent les muscles abdominaux profonds et
 
 ### Puis-je pratiquer ces exercices tous les jours?
 
-Absolument. Les exercices de posture au sol sécuritaires sont pensés pour la pratique quotidienne. En fait, 10 minutes chaque jour donne de bien meilleurs résultats que des séances occasionnelles plus longues.
+Absolument. Les exercices de posture au sol sécuritaires sont pensés pour la pratique quotidienne. En fait, 10 minutes chaque jour donnent de bien meilleurs résultats que des séances occasionnelles plus longues.
 
 ### Dois-je consulter un médecin avant de commencer?
 

@@ -12,7 +12,7 @@ image_caption: "La grasa visceral crece después de los 40 cuando bajan el estr�
 
 ## ¿Por qué aumenta la grasa visceral después de los 40 y cómo controlarla?
 
-Después de los 40 años, la grasa visceral (la que se acumula alrededor de los órganos internos) aumenta debido a la disminución de hormonas como el estrógeno y la testosterona, una menor sensibilidad a la insulina, y cambios en el metabolismo basal. Este proceso se acelera porque el cuerpo quema menos calorías en reposo y tiende a almacenar más energía en forma de grasa abdominal profunda. La buena noticia es que con ejercicio específico, cambios en la alimentación y comprensión de estos procesos, puedes ralentizar y revertir esta acumulación. Aplicaciones como BellyOff ofrecen rutinas diseñadas específicamente para target esta zona problemática en solo 10 minutos diarios.
+Después de los 40 años, la grasa visceral (la que se acumula alrededor de los órganos internos) aumenta debido a la disminución de hormonas como el estrógeno y la testosterona, una menor sensibilidad a la insulina, y cambios en el metabolismo basal. Este proceso se acelera porque el cuerpo quema menos calorías en reposo y tiende a almacenar más energía en forma de grasa abdominal profunda. La buena noticia es que con ejercicio específico, cambios en la alimentación y comprensión de estos procesos, puedes ralentizar y revertir esta acumulación. Aplicaciones como BellyOff ofrecen rutinas diseñadas específicamente para trabajar esta zona problemática en solo 10 minutos diarios.
 
 ## La ciencia detrás de la grasa visceral
 
@@ -29,7 +29,7 @@ Aunque es invisible a simple vista, sus efectos en la salud son profundos. Por e
 
 ### Por qué el cuerpo acumula más grasa visceral con la edad
 
-El envejecimiento trae consigo una disminución natural de las hormonas que regulan el metabolismo. En las personas que menopausian, la caída de estrógeno es dramática y contribuye significativamente al aumento de grasa abdominal. Para quienes tienen testosterona, la disminución gradual también favorece el almacenamiento de grasa visceral.
+El envejecimiento trae consigo una disminución natural de las hormonas que regulan el metabolismo. En las personas en la menopausia, la caída de estrógeno es dramática y contribuye significativamente al aumento de grasa abdominal. Para quienes tienen testosterona, la disminución gradual también favorece el almacenamiento de grasa visceral.
 
 Además, el cortisol (hormona del estrés) tiende a ser más elevado con la edad, especialmente bajo presión crónica. El cortisol elevado señala al cuerpo que almacene energía, preferentemente en forma de grasa visceral. Es un mecanismo de supervivencia que ya no nos beneficia en el mundo moderno.
 
@@ -45,7 +45,7 @@ Cuando disminuyen, el metabolismo se ralentiza un 2-3% por década. Esto signifi
 
 La resistencia a la insulina aumenta naturalmente con la edad, especialmente si llevas un estilo de vida sedentario. La insulina es la hormona que transporta el azúcar a las células. Cuando las células se vuelven resistentes, el páncreas produce más insulina para compensar.
 
-Esta insulina elevada circundante promueve el almacenamiento de grasa, particularmente alrededor del abdomen. Es un ciclo: más grasa visceral genera más inflamación, lo que empeora la resistencia a la insulina.
+Esta insulina circulante elevada promueve el almacenamiento de grasa, particularmente alrededor del abdomen. Es un ciclo: más grasa visceral genera más inflamación, lo que empeora la resistencia a la insulina.
 
 ### Aumento de cortisol
 
@@ -63,7 +63,7 @@ La inflamación crónica causada por la grasa visceral acelera el envejecimiento
 
 El ejercicio es tu arma más poderosa contra la grasa visceral. Los estudios muestran que 30 minutos de ejercicio aeróbico moderado, 5 días a la semana, reducen la grasa visceral sin necesidad de perder peso total.
 
-El entrenamiento de resistencia también es crucial porque construye músculo, que es metabólicamente activo. Un músculo quema calorías incluso en reposo, elevando tu tasa metabólica basal. Por eso BellyOff combina breathing (oxigenación), posture awareness (estabilidad central), y movement patterns (fortalecimiento funcional) en sus rutinas de 10 minutos.
+El entrenamiento de resistencia también es crucial porque construye músculo, que es metabólicamente activo. Un músculo quema calorías incluso en reposo, elevando tu tasa metabólica basal. Por eso BellyOff combina respiración (oxigenación), conciencia postural (estabilidad central), y patrones de movimiento (fortalecimiento funcional) en sus rutinas de 10 minutos.
 
 ### Control de la alimentación
 
@@ -79,7 +79,7 @@ La calidad de la comida importa más que la cantidad después de los 40.
 
 ### Sueño y manejo del estrés
 
-Duerme 7-9 horas cada noche. El sueño insuficiente aumenta el cortisol y reduce la leptina (hormona de saciedad). Incorpora técnicas de respiración y mindfulness: incluso 5 minutos diarios reduce significativamente los niveles de estrés.
+Duerme 7-9 horas cada noche. El sueño insuficiente aumenta el cortisol y reduce la leptina (hormona de saciedad). Incorpora técnicas de respiración y mindfulness: incluso 5 minutos diarios reducen significativamente los niveles de estrés.
 
 La respiración controlada, como se enseña en la Fase A del método de BellyOff, es una forma accesible de activar tu sistema nervioso parasimpático y reducir cortisol.
 
@@ -87,7 +87,7 @@ La respiración controlada, como se enseña en la Fase A del método de BellyOff
 
 BellyOff está diseñado pensando en los desafíos específicos de personas mayores de 40. El programa utiliza un método de tres fases que trabaja con tu fisiología, no contra ella.
 
-La Fase A (breathing) oxigena tu cuerpo y calma el sistema nervioso. La Fase B (posture) fortalece tu core y mejora la estabilidad. La Fase C (movement) incorpora movimientos funcionales que queman calorías de manera eficiente. En solo 10 minutos diarios, puedes cambiar la trayectoria de tu metabolismo.
+La Fase A (respiración) oxigena tu cuerpo y calma el sistema nervioso. La Fase B (postura) fortalece tu core y mejora la estabilidad. La Fase C (movimiento) incorpora movimientos funcionales que queman calorías de manera eficiente. En solo 10 minutos diarios, puedes cambiar la trayectoria de tu metabolismo.
 
 ## FAQ
 

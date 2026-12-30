@@ -34,7 +34,7 @@ Cette boucle affecte aussi nos choix alimentaires. Quand on est stressé, on che
 
 Notre système nerveux autonome est divisé en deux branches : le sympathique (réaction de stress) et le parasympathique (relaxation et récupération). Beaucoup de gens restent trop longtemps en mode stress, ce qui empêche le corps de fonctionner correctement.
 
-Quand on active intentionnellement le système parasympathique par la respiration consciente, la méditation ou le mouvement lent, on envoie un signal au corps qu'il est sûr de se détendre. Cela réduit le cortisol et permet au métabolisme de fonctionner plus efficacement.
+Quand on active intentionnellement le système parasympathique par la respiration consciente, la méditation ou le mouvement lent, on envoie un signal au corps qu'il peut se détendre en sécurité. Cela réduit le cortisol et permet au métabolisme de fonctionner plus efficacement.
 
 ### L'impact sur le métabolisme et la digestion
 
@@ -94,7 +94,7 @@ Un esprit calme avant le coucher aide aussi : évitez les écrans au moins une h
 
 ### Quel délai avant de voir des résultats en travaillant sur la connexion esprit-corps ?
 
-Certaines personnes remarquent une réduction du stress après quelques jours. Pour les changements visibles au niveau du ventre, comptez 3 à 4 semaines de pratique régulière. La clé est la cohérence : mieux vaut 10 minutes chaque jour que 60 minutes une fois par semaine.
+Certaines personnes remarquent une réduction du stress après quelques jours. Pour les changements visibles au niveau du ventre, comptez 3 à 4 semaines de pratique régulière. La clé est la régularité : mieux vaut 10 minutes chaque jour que 60 minutes une fois par semaine.
 
 ### La respiration seule peut-elle réduire la graisse abdominale ?
 

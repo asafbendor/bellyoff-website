@@ -61,7 +61,7 @@ La respiration abdominale, en particulier, stimule le mouvement du diaphragme, q
 
 ### L'hydratation et l'alimentation
 
-Le système lymphatique dépend de l'hydratation adéquate pour fonctionner correctement. Boire suffisamment d'eau aide à fluidifier la lymphe et à faciliter son circulation. Visez environ 2 à 3 litres d'eau par jour, adapté à votre niveau d'activité.
+Le système lymphatique dépend de l'hydratation adéquate pour fonctionner correctement. Boire suffisamment d'eau aide à fluidifier la lymphe et à faciliter sa circulation. Visez environ 2 à 3 litres d'eau par jour, adapté à votre niveau d'activité.
 
 Certains aliments soutiennent aussi la santé lymphatique :
 
@@ -86,7 +86,7 @@ Un massage doux des ganglions lymphatiques situés sous les aisselles, à l'aine
 
 ### L'exposition au froid et à la chaleur
 
-Les bains froids ou les douches alternant chaud et froid stimulent la circulation lymphatique. Même 30 secondes d'eau froide à la fin de votre douche peut avoir un effet bénéfique.
+Les bains froids ou les douches alternant chaud et froid stimulent la circulation lymphatique. Même 30 secondes d'eau froide à la fin de votre douche peuvent avoir un effet bénéfique.
 
 ### Le sommeil de qualité
 

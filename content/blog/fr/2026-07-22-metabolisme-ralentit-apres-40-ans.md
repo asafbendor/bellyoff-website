@@ -30,12 +30,12 @@ Pourquoi cela compte ? Les muscles sont "métaboliquement actifs". Ils consommen
 
 Après 40 ans, les niveaux de plusieurs hormones essentielles diminuent graduellement :
 
-- L'hormone de croissance (GH) decline d'environ 15 % par décennie
+- L'hormone de croissance (GH) décline d'environ 15 % par décennie
 - La testostérone diminue chez toutes les personnes, affectant la construction musculaire
 - Le cortisol (hormone du stress) reste élevé, favorisant le stockage abdominal de graisse
 - Les hormones thyroïdiennes ralentissent légèrement
 
-Ces changements hormonaux reduisent naturellement l'efficacité du metabolisme et favorisent l'accumulation de graisse abdominale, particulièrement visibles après 40 ans.
+Ces changements hormonaux réduisent naturellement l'efficacité du métabolisme et favorisent l'accumulation de graisse abdominale, particulièrement visibles après 40 ans.
 
 ### L'activité physique en baisse
 
@@ -51,7 +51,7 @@ Après 40 ans, le corps ne redistribue pas seulement la graisse, il change aussi
 
 Le métabolisme des graisses change avec l'âge. La graisse des bras et des jambes tend à diminuer (ce qui semble positif), mais la graisse abdominale augmente. C'est particulièrement vrai après 50 ans ou durant les transitions hormonales.
 
-Cette graisse viscérale, autour des organes internes, est plus métaboliquement active que la graisse sous-cutanée, mais elle n'est pas saine pour autant. Elle serait liée à l'inflammation systémique et aux problèmes de sante cardiovasculaire.
+Cette graisse viscérale, autour des organes internes, est plus métaboliquement active que la graisse sous-cutanée, mais elle n'est pas saine pour autant. Elle serait liée à l'inflammation systémique et aux problèmes de santé cardiovasculaire.
 
 ### La sensibilité à l'insuline
 
@@ -65,7 +65,7 @@ La bonne nouvelle : vous n'êtes pas prisonnier(e) de ces changements biologique
 
 C'est la priorité absolue. Même 2-3 séances de renforcement par semaine peuvent freiner la sarcopénie. Les exercices de résistance n'ont pas besoin d'être intenses ou longs pour être efficaces.
 
-Le programme BellyOff inclut la Phase C (movement), spécialement conçue pour engager et renforcer les muscles du core et de l'abdomen, aidant à reconstruire la masse musculaire perdue avec l'âge.
+Le programme BellyOff inclut la Phase C (mouvement), spécialement conçue pour engager et renforcer les muscles du core et de l'abdomen, aidant à reconstruire la masse musculaire perdue avec l'âge.
 
 ### Respiration et posture intentionnelles
 
@@ -79,7 +79,7 @@ Quinze à trente minutes d'activité modérée par jour suffisent pour compenser
 
 ### Soigner l'alimentation et le sommeil
 
-Une alimentation riche en proteines supporte la masse musculaire. Le sommeil adequate (7-9 heures) régule les hormones métaboliques comme la leptine et la ghréline. Sans sommeil suffisant, même le meilleur programme d'exercice donnera des resultats limites.
+Une alimentation riche en protéines soutient la masse musculaire. Le sommeil adéquat (7-9 heures) régule les hormones métaboliques comme la leptine et la ghréline. Sans sommeil suffisant, même le meilleur programme d'exercice donnera des résultats limités.
 
 ## FAQ
 
@@ -97,10 +97,10 @@ Partiellement. Vous ne pouvez pas restaurer les niveaux hormonaux d'une personne
 
 ### Combien de temps avant de voir une différence ?
 
-Cela varie, mais la plupart des personnes constatent une meilleure énergie et une meilleure posture en 2-3 semaines avec un exercice régulier. Les changements visibles à la taille et à la composition corporelle apparaissent généralement après 6-8 semaines de cohérence.
+Cela varie, mais la plupart des personnes constatent une meilleure énergie et une meilleure posture en 2-3 semaines avec un exercice régulier. Les changements visibles à la taille et à la composition corporelle apparaissent généralement après 6-8 semaines de constance.
 
 ## Conclusion
 
 Le ralentissement métabolique après 40 ans est réel, mais c'est loin d'être une fatalité. En comprenant les vraies raisons (perte musculaire, changements hormonaux, baisse d'activité), vous pouvez agir efficacement. L'exercice régulier, même court, peut renverser la tendance.
 
-Rejoignez des milliers de personnes qui utilisent BellyOff pour retrouver un metabolisme plus dynamique et réduire la graisse abdominale. Téléchargez l'application gratuitement et commencez votre transformation en 10 minutes par jour.
+Rejoignez des milliers de personnes qui utilisent BellyOff pour retrouver un métabolisme plus dynamique et réduire la graisse abdominale. Téléchargez l'application gratuitement et commencez votre transformation en 10 minutes par jour.

@@ -24,8 +24,8 @@ Pendant cette semaine initiale, vous ne verrez pas forcément de changement maje
 
 ### Les défis de la semaine 1
 
-- Trouver le bon moment pour exercer quotidiennement
-- S'habituer à une respiration consciente (peut sembler maladroit au début)
+- Trouver le bon moment pour s'exercer quotidiennement
+- S'habituer à une respiration consciente (peut sembler peu naturel au début)
 - Réveiller les muscles abdominaux qui ont été inactifs pendant longtemps
 
 ### Conseils pour réussir
@@ -48,7 +48,7 @@ Beaucoup de personnes rapportent une meilleure circulation d'énergie et une ré
 
 ### Adaptations recommandées
 
-À cette étape, vous êtes prêt à augmenter légèrement l'intensité de vos séances. Si vous utilisiez BellyOff, vous avez probablement fini par maîtriser les bases. Vous pouvez maintenant vous concentrer sur la profondeur du travail plutôt que sur la simple exécution des mouvements.
+À cette étape, vous êtes prêt à augmenter légèrement l'intensité de vos séances. Si vous utilisez BellyOff, vous maîtrisez probablement déjà les bases. Vous pouvez maintenant vous concentrer sur la profondeur du travail plutôt que sur la simple exécution des mouvements.
 
 ## Semaine 3 : Tonification et confiance croissante
 
@@ -56,7 +56,7 @@ Beaucoup de personnes rapportent une meilleure circulation d'énergie et une ré
 
 La troisième semaine marque l'entrée dans la Phase C (mouvements), où votre corps commence à renforcer activement la sangle abdominale. Les muscles de base se tonifient progressivement, et vous sentirez une plus grande stabilité dans vos gestes quotidiens.
 
-Certaines personnes remarquent une légère diminution du tour de taille à cette étape. Les vêtements qui semblaient serrés commencent à se sentir plus confortables.
+Certaines personnes remarquent une légère diminution du tour de taille à cette étape. Les vêtements qui semblaient serrés deviennent plus confortables.
 
 ### Signes de progrès
 
@@ -66,7 +66,7 @@ Certaines personnes remarquent une légère diminution du tour de taille à cett
 
 ### Maintenir l'élan
 
-Vous êtes maintenant plus de la moitié du chemin. Il est temps de réfléchir à vos raisons initiales pour avoir commencé ce programme. Notez les changements dans un journal ou prenez une photo de suivi privée pour documenter votre progression.
+Vous êtes maintenant à plus de la moitié du chemin. Il est temps de réfléchir à vos raisons initiales pour avoir commencé ce programme. Notez les changements dans un journal ou prenez une photo de suivi privée pour documenter votre progression.
 
 ## Semaine 4 : Résultats visibles et habitudes établies
 
@@ -74,7 +74,7 @@ Vous êtes maintenant plus de la moitié du chemin. Il est temps de réfléchir 
 
 La quatrième et dernière semaine rassemble tous les progrès antérieurs. La combinaison de la respiration améliorée, de la meilleure posture et des mouvements renforcés crée une transformation visible et mesurable.
 
-Beaucoup de personnes voient une réduction notable du tour de taille (entre 2 et 5 centimètres n'est pas rare avec la cohérence). Plus important encore, votre relation avec votre corps a changé.
+Beaucoup de personnes voient une réduction notable du tour de taille (perdre entre 2 et 5 centimètres n'est pas rare avec la cohérence). Plus important encore, votre relation avec votre corps a changé.
 
 ### Résultats attendus
 

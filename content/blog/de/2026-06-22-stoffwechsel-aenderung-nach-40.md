@@ -26,7 +26,7 @@ Dies ist jedoch kein unvermeidliches Schicksal. Regelmäßiges Krafttraining und
 
 ### Hormonelle Veränderungen
 
-Mit zunehmendem Alter sinken die Spiegel von Hormonen wie Testosteron, Östrogen und Wachstumshormon. Diese Hormone unterstützen normalerweise den Muskelaufbau und die Fettverbrennung. Ein Rückgang dieser Hormone trägt zu langsameren Stoffwechsel bei.
+Mit zunehmendem Alter sinken die Spiegel von Hormonen wie Testosteron, Östrogen und Wachstumshormon. Diese Hormone unterstützen normalerweise den Muskelaufbau und die Fettverbrennung. Ein Rückgang dieser Hormone trägt zu einem langsameren Stoffwechsel bei.
 
 Allerdings bedeutet dies nicht, dass Sie machtlos sind. Ausreichend Schlaf (7-9 Stunden), Stressabbau und regelmäßige Bewegung können diese hormonellen Prozesse positiv beeinflussen.
 
@@ -96,4 +96,4 @@ Für Anfänger und zur Gewichtsverwaltung: Ja. Studien zeigen, dass regelmäßig
 
 ## Machen Sie den ersten Schritt
 
-Sie müssen nicht akzeptieren, dass Ihr Stoffwechsel mit 40 einfach "sich selbst überlässt". Mit den richtigen Werkzeugen und nur 10 Minuten tägliche Bewegung können Sie die Kontrolle zurückgewinnen. Laden Sie BellyOff kostenlos herunter und beginnen Sie noch heute mit Phase A, um Ihre Fitness-Reise nach 40 zu starten.
+Sie müssen nicht akzeptieren, dass Ihr Stoffwechsel mit 40 einfach "sich selbst überlassen" ist. Mit den richtigen Werkzeugen und nur 10 Minuten täglicher Bewegung können Sie die Kontrolle zurückgewinnen. Laden Sie BellyOff kostenlos herunter und beginnen Sie noch heute mit Phase A, um Ihre Fitness-Reise nach 40 zu starten.

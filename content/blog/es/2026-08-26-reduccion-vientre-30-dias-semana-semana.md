@@ -124,7 +124,7 @@ Los resultados serán más lentos, pero no desaparecerán. Lo importante es volv
 
 ### ¿Es seguro este programa si tengo problemas de espalda?
 
-BellyOff está diseñado para adultos 40 y mayores con enfoque en seguridad. Sin embargo, si tienes lesiones o condiciones médicas específicas, consulta con un profesional sanitario antes de comenzar.
+BellyOff está diseñado para adultos de 40 años o más con enfoque en seguridad. Sin embargo, si tienes lesiones o condiciones médicas específicas, consulta con un profesional sanitario antes de comenzar.
 
 ### ¿Necesito equipo especial?
 

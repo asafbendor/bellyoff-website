@@ -63,7 +63,7 @@ Los alimentos ultraprocesados, el azúcar refinado y las grasas trans promueven 
 
 ### Manejo del estrés
 
-Dedica tiempo cada día a actividades relajantes como meditación, lectura o pasar tiempo en la naturaleza. Incluso 10 minutos de práctica consciente puede reducir significativamente el cortisol.
+Dedica tiempo cada día a actividades relajantes como meditación, lectura o pasar tiempo en la naturaleza. Incluso 10 minutos de práctica consciente pueden reducir significativamente el cortisol.
 
 ### Mejora de la calidad del sueño
 
@@ -71,7 +71,7 @@ Establece una rutina nocturna consistente, evita pantallas una hora antes de dor
 
 ### Movimiento moderado y consistente
 
-El ejercicio de intensidad moderada, practicado regularmente, reduce el cortisol sin generador de estrés adicional. Las rutinas cortas de movimiento funcional son ideales para ocupados. BellyOff ofrece sesiones de 10 minutos diarios que combinan el método de tres fases para resultados óptimos sin sobrecarga.
+El ejercicio de intensidad moderada, practicado regularmente, reduce el cortisol sin generar estrés adicional. Las rutinas cortas de movimiento funcional son ideales para personas ocupadas. BellyOff ofrece sesiones de 10 minutos diarios que combinan el método de tres fases para resultados óptimos sin sobrecarga.
 
 ### Nutrición antiinflamatoria
 
@@ -105,7 +105,7 @@ La mayoría de las personas notan cambios en 3-4 semanas con consistencia. Sin e
 
 ### ¿Es el cortisol el único culpable de la grasa abdominal después de los 40?
 
-No, pero es un jugador importante. El cortisol se combina con cambios metabólicos naturales, pérdida de masa muscular y cambios hormonales. Un enfoque integral que incluya movimiento regular, nutrición y manejo del estrés es más efectivo.
+No, pero es un factor importante. El cortisol se combina con cambios metabólicos naturales, pérdida de masa muscular y cambios hormonales. Un enfoque integral que incluya movimiento regular, nutrición y manejo del estrés es más efectivo.
 
 ### ¿Puedo reducir el cortisol solo con ejercicio?
 

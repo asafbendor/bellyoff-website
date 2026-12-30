@@ -3,7 +3,7 @@ title: "¿Cuál es la diferencia entre la grasa subcutánea y visceral en el abd
 date: "2026-06-28"
 lang: "es"
 category: "metabolism"
-excerpt: "Descubre por qué la grasa visceral es más peligrosa que la subcutánea y cómo reducir ambas tipos con ejercicio específico."
+excerpt: "Descubre por qué la grasa visceral es más peligrosa que la subcutánea y cómo reducir ambos tipos con ejercicio específico."
 slug: "diferencia-grasa-subcutanea-visceral"
 image: "/blog/subcutaneous-vs-visceral-fat.jpg"
 image_alt: "grasa subcutánea: primer plano de una cinta métrica rodeando sin apretar una cintura sobre una camiseta lisa"
@@ -54,7 +54,7 @@ La grasa visceral es una bomba de tiempo metabólica. Libera sustancias inflamat
 
 ### Cambios hormonales después de los 40
 
-Con el paso de los años, el metabolismo ralentiza naturalmente entre un 2-5% por década. Además, los cambios hormonales reducen la capacidad del cuerpo para metabolizar grasas eficientemente. Esto significa que después de los 40, incluso manteniendo los mismos hábitos, podemos ganar peso más fácilmente.
+Con el paso de los años, el metabolismo se ralentiza naturalmente entre un 2-5% por década. Además, los cambios hormonales reducen la capacidad del cuerpo para metabolizar grasas eficientemente. Esto significa que después de los 40, incluso manteniendo los mismos hábitos, podemos ganar peso más fácilmente.
 
 ### Disminución de la masa muscular
 
@@ -86,7 +86,7 @@ El ejercicio solo no es suficiente. Necesitas:
 
 - Reducir el azúcar refinado y alimentos ultraprocesados que disparan la inflamación
 - Aumentar la ingesta de fibra, proteína y grasas saludables
-- Dormir de 7-9 horas noche, lo que regula las hormonas del apetito
+- Dormir de 7-9 horas por noche, lo que regula las hormonas del apetito
 - Gestionar el estrés, que aumenta el cortisol y favorece la acumulación de grasa visceral
 - Mantenerte hidratado, especialmente antes del ejercicio
 
@@ -100,7 +100,7 @@ Empezar con solo 10 minutos diarios de ejercicio abdominal específico puede tra
 
 ### ¿Puedo perder solo grasa visceral sin ver cambios en mi abdomen?
 
-Sí, es completamente posible. La grasa visceral se reduce más rápidamente con el ejercicio que la grasa subcutánea. Podrías sentirte más energético y saludable, con mejores lecturas de colesterol y glucosa en sangre, antes de notar que tu vientre se vea más plano. Esto es en realidad una buena noticia: tu metabolismo está mejorando.
+Sí, es completamente posible. La grasa visceral se reduce más rápidamente con el ejercicio que la grasa subcutánea. Podrías sentirte con más energía y saludable, con mejores lecturas de colesterol y glucosa en sangre, antes de notar que tu vientre se vea más plano. Esto es en realidad una buena noticia: tu metabolismo está mejorando.
 
 ### ¿Cuánto tiempo lleva reducir la grasa visceral?
 

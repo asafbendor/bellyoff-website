@@ -26,7 +26,7 @@ Esta transición no es abrupta, pero sus efectos se acumulan. Sin estas hormonas
 
 En todas las personas, la testosterona comienza a declinar después de los 30 años, aproximadamente 1% anual. A los 40, este cambio se hace evidente. La testosterona es responsable de mantener la masa muscular magra y acelerar el metabolismo basal. Sin suficiente testosterona, el cuerpo quema menos calorías en reposo y pierde masa muscular más fácilmente.
 
-Menos músculo significa un metabolismo más lento y mayor tendencia a acumular grasa visceral. Este es un ciclo que se refuerza a sí mismo si no intervenes activamente.
+Menos músculo significa un metabolismo más lento y mayor tendencia a acumular grasa visceral. Este es un ciclo que se refuerza a sí mismo si no intervienes activamente.
 
 ### Insulina y resistencia metabólica
 
@@ -60,7 +60,7 @@ El envejecimiento viene acompañado de una inflamación de bajo grado llamada "i
 
 ## Cómo BellyOff combate la grasa visceral desde la raíz
 
-BellyOff fue diseñado específicamente para abordar estos desafíos metabólicos y hormonales únicos de personas en la edad de 40 en adelante. Su enfoque de 10 minutos diarios se basa en la investigación sobre lo que funciona realmente en esta etapa de la vida.
+BellyOff fue diseñado específicamente para abordar estos desafíos metabólicos y hormonales únicos de personas de 40 años en adelante. Su enfoque de 10 minutos diarios se basa en la investigación sobre lo que funciona realmente en esta etapa de la vida.
 
 ### El método de 3 fases
 
@@ -86,7 +86,7 @@ Este método integrado trabaja con tu biología, no contra ella.
 
 Sí, es completamente normal debido a los cambios hormonales y metabólicos descritos aquí. Sin embargo, "normal" no significa inevitable. Con las estrategias correctas, puedes mantener una composición corporal saludable a cualquier edad.
 
-### ¿Cuánto tiempo tarda en verse resultado al reducir grasa visceral?
+### ¿Cuánto tiempo tardan en verse resultados al reducir grasa visceral?
 
 La grasa visceral es la primera que el cuerpo quema cuando realizas ejercicio adecuado y cambios en tu dieta. Muchas personas notan cambios en cómo se sienten (más energía, mejor digestión) en 2-3 semanas, y cambios visibles en 4-8 semanas.
 

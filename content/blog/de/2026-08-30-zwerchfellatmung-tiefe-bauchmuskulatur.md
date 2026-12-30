@@ -44,7 +44,7 @@ Zwerchfellatmung ist einfacher zu lernen als Sie vielleicht denken. Hier ist ein
 
 1. Setzen Sie sich aufrecht hin oder liegen Sie flach auf dem Rücken.
 2. Legen Sie eine Hand auf den Bauch, eine Hand auf die Brust.
-3. Atmen Sie langsam durch die Nase ein und lassen Sie den Bauch ausdehnnen (die Hand auf dem Bauch sollte sich nach vorne bewegen).
+3. Atmen Sie langsam durch die Nase ein und lassen Sie den Bauch sich ausdehnen (die Hand auf dem Bauch sollte sich nach vorne bewegen).
 4. Die Hand auf der Brust sollte sich kaum bewegen.
 5. Atmen Sie langsam durch den Mund aus und ziehen Sie den Bauch sanft ein.
 6. Wiederholen Sie dies 5-10 Mal pro Tag, besonders morgens und abends.
@@ -55,15 +55,15 @@ Mit etwas Übung wird Zwerchfellatmung zur Gewohnheit. Manche Menschen integrier
 
 Der Beckenboden ist entscheidend für die tiefe Kernstabilität. Wenn Sie durch das Zwerchfell atmen, drückt die Bewegung nach unten sanft auf den Beckenboden. Mit der Ausatmung spannt sich der Beckenboden natürlicherweise an. Diese koordinierte Bewegung zwischen Zwerchfell und Beckenboden ist der Schlüssel zu wahrer Kernstabilität.
 
-## Die BellyOff 3-Phase Methode und Zwerchfellatmung
+## Die BellyOff 3-Phasen-Methode und Zwerchfellatmung
 
 ### Phase A: Atemarbeit
 
-Phase A bei BellyOff konzentriert sich auf das Erlernen korrekter Zwerchfellatmung. Diese Foundation ist entscheidend, bevor Sie zu komplexeren Übungen übergehen. Die tägliche 10-Minuten-Routine der App führt Sie durch atembasierte Bewegungen, die speziell für Ihre Altersgruppe konzipiert sind.
+Phase A bei BellyOff konzentriert sich auf das Erlernen korrekter Zwerchfellatmung. Diese Grundlage ist entscheidend, bevor Sie zu komplexeren Übungen übergehen. Die tägliche 10-Minuten-Routine der App führt Sie durch atembasierte Bewegungen, die speziell für Ihre Altersgruppe konzipiert sind.
 
 ### Phase B: Haltungskorrektur
 
-Sobald Sie Ihre Atmung bewusstsein entwickelt haben, lehrt Phase B, wie Sie diese Atemkontrolle in besserer Körperhaltung nutzen. Eine korrekte Haltung verstärkt die Aktivierung der tiefen Bauchmuskulatur erheblich.
+Sobald Sie Ihr Atembewusstsein entwickelt haben, lehrt Phase B, wie Sie diese Atemkontrolle in besserer Körperhaltung nutzen. Eine korrekte Haltung verstärkt die Aktivierung der tiefen Bauchmuskulatur erheblich.
 
 ### Phase C: Bewegungsintegration
 
@@ -102,7 +102,7 @@ Zwerchfellatmung ist sanft genug für Anfänger und effektiv genug für fortgesc
 
 ### Sollte ich Zwerchfellatmung mit anderen Übungen kombinieren?
 
-Ja, die beste Ergebnisse erreichen Sie durch die Kombination von Zwerchfellatmung mit regelmäßigen Bauchübungen. Die BellyOff App kombiniert genau dies in ihrer 10-Minuten-Routine und bietet einen ausgewogenen Ansatz zur Bauchreduktion.
+Ja, die besten Ergebnisse erreichen Sie durch die Kombination von Zwerchfellatmung mit regelmäßigen Bauchübungen. Die BellyOff App kombiniert genau dies in ihrer 10-Minuten-Routine und bietet einen ausgewogenen Ansatz zur Bauchreduktion.
 
 ## Nächste Schritte
 

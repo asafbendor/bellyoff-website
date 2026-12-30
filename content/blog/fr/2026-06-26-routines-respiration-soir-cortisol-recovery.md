@@ -16,7 +16,7 @@ Les routines de respiration du soir réduisent le cortisol en calmant votre syst
 
 ## Pourquoi le cortisol du soir est un problème pour votre santé
 
-Le cortisol est une hormone naturelle, mais elle devient problématique quand elle reste élevée trop longtemps. Le stress chronique, l'exposition à la lumière bleue et les pensées négatives de la journée maintiennent le cortisol à des niveaux élevés même le soir. Chez les adultes plus âgés, cette dysrégulation hormonale accélère le métabolisme lent et encourage la prise de poids, surtout au niveau du ventre.
+Le cortisol est une hormone naturelle, mais elle devient problématique quand elle reste élevée trop longtemps. Le stress chronique, l'exposition à la lumière bleue et les pensées négatives de la journée maintiennent le cortisol à des niveaux élevés même le soir. Chez les adultes plus âgés, cette dysrégulation hormonale aggrave le ralentissement du métabolisme et encourage la prise de poids, surtout au niveau du ventre.
 
 Une étude a montré que des niveaux de cortisol élevés le soir sont associés à des fringales nocturnes et à une perte musculaire. Quand votre cortisol ne baisse pas correctement avant le coucher, votre sommeil en souffre aussi, ce qui crée un cercle vicieux. En pratiquant des respirations du soir, vous interrompez ce cycle et préparez votre corps à une vraie récupération.
 
@@ -26,13 +26,13 @@ Une étude a montré que des niveaux de cortisol élevés le soir sont associés
 
 Cette technique est parfaite pour réduire rapidement le cortisol. Inspirez par le nez pendant 4 secondes, retenez votre respiration pendant 7 secondes, puis expirez lentement pendant 8 secondes. L'expiration longue active le nerf vague, qui signale à votre corps de se calmer.
 
-Répétez cette séquence 5 à 10 fois. Vous sentirez une baisse de tension dans vos épaules et votre poitrine. Pour les personnes ayant des difficultés de concentration, commencez par 3 cycles et augmentez progressivement. Cette méthode s'aligne parfaitement avec la Phase A breathing de la méthode BellyOff, qui met l'accent sur une respiration consciente comme fondation.
+Répétez cette séquence 5 à 10 fois. Vous sentirez une baisse de tension dans vos épaules et votre poitrine. Pour les personnes ayant des difficultés de concentration, commencez par 3 cycles et augmentez progressivement. Cette méthode s'aligne parfaitement avec la Phase A (respiration) de la méthode BellyOff, qui met l'accent sur une respiration consciente comme fondation.
 
 ### La respiration abdominale (Belly Breathing)
 
 Allongez-vous sur le dos, genoux fléchis. Posez une main sur votre ventre et respirez profondément en gonflant le ventre (pas la poitrine). Inspirez pendant 4 secondes et expirez pendant 6 secondes. Continuez pendant 5 à 10 minutes.
 
-Cette respiration est plus naturelle que la respiration thoracique (respirations courtes et rapides). Elle massage aussi vos organes digestifs et favorise la relaxation. Beaucoup d'utilisateurs de BellyOff découvrent que cette technique réduit les ballonnements et améliore leur digestion le soir.
+Cette respiration est plus naturelle que la respiration thoracique (respirations courtes et rapides). Elle masse aussi vos organes digestifs et favorise la relaxation. Beaucoup d'utilisateurs de BellyOff découvrent que cette technique réduit les ballonnements et améliore leur digestion le soir.
 
 ### La respiration alternée par les narines (Nadi Shodhana)
 
@@ -52,7 +52,7 @@ Après votre respiration, maintenez une bonne posture assise ou allongée. Relâ
 
 ### Phase C: Mouvement léger
 
-Si vous avez de l'énergie, faites quelques étirements doux ou du yoga léger. N'oubliez pas que la Phase C movement doit rester apaisante le soir, pas stimulante. Des mouvements lents aident votre cortisol à continuer à baisser progressivement.
+Si vous avez de l'énergie, faites quelques étirements doux ou du yoga léger. N'oubliez pas que la Phase C (mouvement) doit rester apaisante le soir, pas stimulante. Des mouvements lents aident votre cortisol à continuer à baisser progressivement.
 
 ## Quand et où pratiquer votre routine de respiration
 

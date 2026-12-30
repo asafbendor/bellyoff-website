@@ -3,7 +3,7 @@ title: "Comment le système lymphatique agit-il sur la graisse abdominale après
 date: "2026-09-04"
 lang: "fr"
 category: "metabolism"
-excerpt: "Le système lymphatique évacue les déchets et le liquide des tissus, et il ralentit avec l'âge. Voici comment cela se traduit par un ventre plus plein après 40 ans, et ce qui le remet vraiment en mouvement."
+excerpt: "Le système lymphatique évacue les déchets et le liquide des tissus, et il ralentit avec l'âge. Voici comment cela se traduit par un ventre plus gonflé après 40 ans, et ce qui le remet vraiment en mouvement."
 slug: "systeme-lymphatique-graisse-abdominale-40"
 image: "/blog/lymphatic-drainage-belly-fat-3.jpg"
 image_alt: "drainage lymphatique: une femme se masse doucement le cou et la clavicule, une serviette sur l'épaule"
@@ -20,7 +20,7 @@ La lymphe est le liquide transparent qui occupe l'espace entre les cellules. Tou
 
 Ce liquide circule dans les vaisseaux lymphatiques, passe par les ganglions qui le filtrent, puis rejoint la circulation sanguine près de la clavicule. En chemin, il fait deux travaux à la fois : il évacue les déchets et surveille les infections.
 
-L'abdomen est un carrefour de ce réseau. Le plus grand vaisseau lymphatique du corps traverse l'abdomen et le thorax, et se situe juste sous le diaphragme. Chaque respiration complète le comprime puis le relâche, et c'est ce qui ressemble le plus à un battement de coeur pour le système lymphatique.
+L'abdomen est un carrefour de ce réseau. Le plus grand vaisseau lymphatique du corps traverse l'abdomen et le thorax, et se situe juste sous le diaphragme. Chaque respiration complète le comprime puis le relâche, et c'est ce qui ressemble le plus à un battement de cœur pour le système lymphatique.
 
 ## Pourquoi la circulation lymphatique ralentit après 40 ans
 
@@ -34,7 +34,7 @@ Les vaisseaux lymphatiques sont comprimés par les muscles qui les entourent. Mo
 
 ### Changements hormonaux
 
-La baisse des oestrogènes et la hausse du cortisol moyen favorisent toutes deux la rétention d'eau et l'inflammation autour de la taille. L'inflammation épaissit le liquide des tissus, ce qui gêne le drainage, ce qui augmente l'inflammation. Cette boucle explique pourquoi le ventre paraît gonflé le soir et plus plat le matin.
+La baisse des œstrogènes et la hausse du cortisol moyen favorisent toutes deux la rétention d'eau et l'inflammation autour de la taille. L'inflammation épaissit le liquide des tissus, ce qui gêne le drainage, ce qui augmente l'inflammation. Cette boucle explique pourquoi le ventre paraît gonflé le soir et plus plat le matin.
 
 ### La position assise prolongée
 

@@ -38,7 +38,7 @@ BellyOff aplica este principio: pequeñas sesiones que caben en cualquier agenda
 
 ### El efecto de post-quema (EPOC)
 
-Ejercicio de corta duración pero bien diseñado genera lo que se conoce como "afterburn effect" o exceso de consumo de oxígeno post-ejercicio. Tu metabolismo permanece elevado durante horas después de terminar, quemando calorías incluso en reposo. Este efecto es más pronunciado en entrenamientos que combinan respiración, postura y movimiento estratégico.
+El ejercicio de corta duración pero bien diseñado genera lo que se conoce como "afterburn effect" o exceso de consumo de oxígeno post-ejercicio. Tu metabolismo permanece elevado durante horas después de terminar, quemando calorías incluso en reposo. Este efecto es más pronunciado en entrenamientos que combinan respiración, postura y movimiento estratégico.
 
 ### Preservación de energía mental
 
@@ -56,7 +56,7 @@ La postura determina qué músculos se activan. En adultos mayores de 40, la pos
 
 ### Fase C: Movimiento inteligente
 
-Con respiración y postura establecidas, los movimientos finales se vuelven explosivos pero sostenibles. No es acerca de repeticiones infinitas, sino de activación muscular precisa. Esta fase toma 3-4 minutos y genera el máximo cambio con el menor riesgo de lesión.
+Con respiración y postura establecidas, los movimientos finales se vuelven explosivos pero sostenibles. No se trata de repeticiones infinitas, sino de activación muscular precisa. Esta fase toma 3-4 minutos y genera el máximo cambio con el menor riesgo de lesión.
 
 Este sistema reconoce que después de los 40, la forma es más importante que la fuerza bruta.
 
@@ -64,7 +64,7 @@ Este sistema reconoce que después de los 40, la forma es más importante que la
 
 ### Adaptación a la vida real
 
-A los 40 años, tienes compromisos: trabajo, familia, responsabilidades. Diez minutos se caben en cualquier espacio: antes de desayunar, en el descanso del almuerzo, después de llegar a casa. No compites con tu agenda; trabajas con ella.
+A los 40 años, tienes compromisos: trabajo, familia, responsabilidades. Diez minutos caben en cualquier espacio: antes de desayunar, en el descanso del almuerzo, después de llegar a casa. No compites con tu agenda; trabajas con ella.
 
 ### Menor riesgo de lesión
 
@@ -86,7 +86,7 @@ Después de 12 semanas, los participantes en programas de 10 minutos reportaron 
 
 ## FAQ
 
-### ¿Es suficiente 10 minutos para reducir grasa abdominal?
+### ¿Son suficientes 10 minutos para reducir grasa abdominal?
 
 Sí, si esos 10 minutos están estratégicamente diseñados. La grasa abdominal responde a la combinación de respiración correcta, activación postural y movimiento enfocado. BellyOff integra estas tres fases en cada sesión. Lo importante no es el tiempo, sino la calidad de ese tiempo y la consistencia a lo largo de semanas.
 
@@ -96,7 +96,7 @@ Puedes hacer 10 minutos todos los días. De hecho, la consistencia diaria es lo 
 
 ### ¿A qué edad empieza a ser efectivo este método?
 
-A partir de los 40 años es cuando el método es más relevante, porque es cuando el metabolismo cambia significativamente. Dicho esto, personas mayores de 50, 60 o incluso 70 años pueden beneficiarse completamente adaptando las fases al su nivel actual.
+A partir de los 40 años es cuando el método es más relevante, porque es cuando el metabolismo cambia significativamente. Dicho esto, personas mayores de 50, 60 o incluso 70 años pueden beneficiarse completamente adaptando las fases a su nivel actual.
 
 ### ¿Necesito equipo especial para hacer estas sesiones?
 
@@ -104,4 +104,4 @@ No. Las sesiones de BellyOff requieren solo tu cuerpo y el espacio de una colcho
 
 ## Comienza hoy
 
-La efectividad no viene de hacer más, viene de hacer lo correcto. Diez minutos diarios de movimiento inteligente, basado en respiración, postura y movimiento, produce resultados reales en adultos mayores de 40. Descarga BellyOff hoy de forma gratuita y descubre cómo la brevedad estratégica se transforma en transformación real. Tu abdomen, tu energía y tu vida te lo agradecerán.
+La efectividad no viene de hacer más, viene de hacer lo correcto. Diez minutos diarios de movimiento inteligente, basado en respiración, postura y movimiento, producen resultados reales en adultos mayores de 40. Descarga BellyOff hoy de forma gratuita y descubre cómo la brevedad estratégica se transforma en transformación real. Tu abdomen, tu energía y tu vida te lo agradecerán.

@@ -69,13 +69,13 @@ Comenzar el día con respiración enfocada establece el tono mental y calma el s
 
 ### Fase B: Postura y alineación
 
-La postura afecta tanto la fisiología como la psicología. Una postura encorvada comunica sumisión al cerebro, bajando la confianza y aumentando la cortisol. Mantener la columna erguida, los hombros relajados y el pecho abierto envía señales opuestas al sistema nervioso.
+La postura afecta tanto la fisiología como la psicología. Una postura encorvada comunica sumisión al cerebro, bajando la confianza y aumentando el cortisol. Mantener la columna erguida, los hombros relajados y el pecho abierto envía señales opuestas al sistema nervioso.
 
 La Fase B de BellyOff trabaja la alineación postural que no solo mejora la apariencia, sino que también fortalece la autoestima y reduce la tensión muscular asociada al estrés.
 
 ### Fase C: Movimiento intencional
 
-El ejercicio es uno de los reguladores de estrés más potentes. La Fase C introduce movimiento que quema grasa abdominal mientras libera endorfinas, los "químicos de la felicidad" del cuerpo. El movimiento regular reduce cortisol, mejora el sueño y aumenta la resilencia emocional.
+El ejercicio es uno de los reguladores de estrés más potentes. La Fase C introduce movimiento que quema grasa abdominal mientras libera endorfinas, los "químicos de la felicidad" del cuerpo. El movimiento regular reduce cortisol, mejora el sueño y aumenta la resiliencia emocional.
 
 
 ## Prácticas diarias para fortalecer la conexión mente-cuerpo
@@ -90,7 +90,7 @@ El sueño insuficiente eleva cortisol y grelina (hormona del hambre) mientras re
 
 ### Movimiento regular
 
-No se trata solo de ejercicio intenso. Caminar, estirarse, bailar o practicar yoga activar el cuerpo de formas que reducen estrés. La consistencia importa más que la intensidad.
+No se trata solo de ejercicio intenso. Caminar, estirarse, bailar o practicar yoga activan el cuerpo de formas que reducen estrés. La consistencia importa más que la intensidad.
 
 ### Nutrición consciente
 

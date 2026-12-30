@@ -37,7 +37,7 @@ Esta técnica activa el transverso abdominal, el músculo más profundo de tu n�
 
 Más allá de mantener una buena postura general, existen correcciones específicas que puedes hacer mientras trabajas. La Fase B de BellyOff se enfoca en estos ajustes posturales que fortalecen el núcleo sin interrumpir tu productividad.
 
-Cada 30 minutos, realiza un "ajuste postural consciente". Siéntate completamente erguido, contrae el abdomen como si quisieras acercarte a la columna vertebral, mantén durante 5 segundos y relaja. Haz esto 10 veces. Este ejercicio simple activa constantemente tus músculos abdominales.
+Cada 30 minutos, realiza un "ajuste postural consciente". Siéntate completamente erguido, contrae el abdomen como si quisieras acercarlo a la columna vertebral, mantén durante 5 segundos y relaja. Haz esto 10 veces. Este ejercicio simple activa constantemente tus músculos abdominales.
 
 Otra corrección es elevar ligeramente el pecho mientras estás sentado. Esto previene la compresión abdominal y abre el espacio en tu torso. Cuando el tórax está comprimido, los órganos digestivos no funcionan óptimamente y la grasa tiende a almacenarse en el vientre.
 
@@ -71,7 +71,7 @@ Esta rutina corta es perfecta para hacer en una sala de descanso o junto a tu es
 
 ### ¿Cuánto tiempo tarda en verse una reducción en la protuberancia abdominal?
 
-La mayoría de las personas notan cambios después de 3 a 4 semanas de práctica consistente. A los 8 semanas, la reducción es más notable si combinas los ejercicios con hábitos alimenticios saludables. Recuerda que después de los 40, el cambio corporal es más lento, pero totalmente posible con dedicación.
+La mayoría de las personas notan cambios después de 3 a 4 semanas de práctica consistente. A las 8 semanas, la reducción es más notable si combinas los ejercicios con hábitos alimenticios saludables. Recuerda que después de los 40, el cambio corporal es más lento, pero totalmente posible con dedicación.
 
 ### ¿Puedo hacer estos ejercicios si tengo problemas de espalda?
 
@@ -81,7 +81,7 @@ Sí, pero comienza lentamente. La respiración diafragmática es segura para cas
 
 Los ejercicios son más efectivos cuando se combinan con buenos hábitos alimenticios. No necesitas una dieta restrictiva, pero sí ser consciente de las porciones y elegir alimentos nutritivos. Una alimentación balanceada acelera los resultados significativamente.
 
-### ¿Debo trabajar desde una oficina de pie para reducir la protuberancia abdominal?
+### ¿Debo trabajar en un escritorio de pie para reducir la protuberancia abdominal?
 
 Un escritorio de pie es útil, pero no es esencial. La clave es moverse regularmente y cambiar de posición. Alternar entre sentarse y estar de pie cada hora, combinado con movimiento intencional, es suficiente para ver resultados.
 

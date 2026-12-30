@@ -72,7 +72,7 @@ Moderate exercise like the 10-minute routines in BellyOff improves sleep quality
 
 Better sleep makes your exercise routine more effective. When you're well-rested, you have the energy and motivation to show up consistently. This is where BellyOff fits perfectly into your routine. The app's Phase A breathing techniques also help calm your nervous system before bed. Phase B posture work improves overall body awareness, which reduces tension that keeps you awake. Phase C movement sequences leave you satisfied without overstimulating your nervous system if done earlier in the day.
 
-The mindset shift here is crucial: sleep isn't laziness. It's active recovery. It's a investment in your goals, just like exercise and nutrition are. After 40, honoring your body's need for sleep becomes even more important.
+The mindset shift here is crucial: sleep isn't laziness. It's active recovery. It's an investment in your goals, just like exercise and nutrition are. After 40, honoring your body's need for sleep becomes even more important.
 
 ## FAQ
 

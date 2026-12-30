@@ -38,7 +38,7 @@ Wenn Sie mit dem Zwerchfell atmen, geschieht Folgendes:
 - Die Muskulatur wird gestärkt, ohne dass Sie zusätzliche Übungen machen müssen
 - Ein aktivierter Core verbrennt mehr Kalorien und hält den Bauch straffer
 
-Das ist warum BellyOff die Zwerchfellatmung als Basis des 3-Phasen-Ansatzes nutzt: Phase A (Breathing) schafft die Grundlage, auf der Phase B (Posture) und Phase C (Movement) aufbauen.
+Das ist der Grund, warum BellyOff die Zwerchfellatmung als Basis des 3-Phasen-Ansatzes nutzt: Phase A (Breathing) schafft die Grundlage, auf der Phase B (Posture) und Phase C (Movement) aufbauen.
 
 
 ## Phase A: Atemtraining für Anfänger
@@ -56,7 +56,7 @@ Regelmäßigkeit: 10 Minuten täglich über mehrere Wochen führen zu messbaren 
 
 Nach Wochen stabiler Atemarbeit lernen Sie in Phase B, die aktivierte Rumpfmuskulatur in aufrechter Haltung zu halten. Hier verbinden sich Atmung und Bewegung:
 
-Eine gute Körperhaltung ermöglicht tiefere Zwerchfellatmung. Aufrechte Wirbelsäule, entspannte Schultern und engagierter Bauch schaffen den idealen Zustand für Rumpfstabilität. Die Atmung wird zur Basis der Körperhaltung, nicht umgekehrt.
+Eine gute Körperhaltung ermöglicht tiefere Zwerchfellatmung. Aufrechte Wirbelsäule, entspannte Schultern und ein aktivierter Bauch schaffen den idealen Zustand für Rumpfstabilität. Die Atmung wird zur Basis der Körperhaltung, nicht umgekehrt.
 
 
 ## Phase C: Bewegung mit integrierter Atmung

@@ -94,7 +94,7 @@ Track your stress levels informally. Notice when cortisol spikes - typically mid
 
 ### What if I exercise regularly but still have belly fat?
 
-Chronic stress and elevated cortisol can override the benefits of exercise. If you're doing intense workouts while stressed, poor sleep, and busy, cortisol may actually be driving fat storage. Try adding the BellyOff breathing and posture work before your regular exercise to lower your baseline cortisol first.
+Chronic stress and elevated cortisol can override the benefits of exercise. If you're doing intense workouts while stressed, getting poor sleep, and busy, cortisol may actually be driving fat storage. Try adding the BellyOff breathing and posture work before your regular exercise to lower your baseline cortisol first.
 
 ### Can supplements replace stress management?
 

@@ -26,7 +26,7 @@ Cuando el sistema linfático funciona mal, ocurren varias cosas negativas:
 - La grasa se deposita más fácilmente en la zona abdominal
 - Aumenta la retención de agua y se ralentiza el metabolismo
 
-Por eso muchas personas notan que, después de los 40, la grasa abdominal es más difícil de perder aunque no cambien sus hábitos alimentarios. No es solo acerca de calorías: es un problema de drenaje linfático.
+Por eso muchas personas notan que, después de los 40, la grasa abdominal es más difícil de perder aunque no cambien sus hábitos alimentarios. No se trata solo de calorías: es un problema de drenaje linfático.
 
 
 ## Cómo el sistema linfático lento contribuye a la grasa del vientre
@@ -44,9 +44,9 @@ BellyOff utiliza la metodología de tres fases para estimular el drenaje linfát
 
 ### Fase A: Respiración profunda para mover la linfa
 
-La respiración abdominal profunda es el motor principal del sistema linfático. Cuando respiras profundamente, el diafragma se mueve hacia arriba y hacia abajo, comprimiendo los órganos abdominales y empujando la linfa hacia el corazón. Durante 10 minutos diarios de respiración enfocada, puedes mejorar significativamente el drenaje linfático.
+La respiración abdominal profunda es el motor principal del sistema linfático. Cuando respiras profundamente, el diafragma se mueve hacia arriba y hacia abajo, comprimiendo los órganos abdominales y empujando la linfa hacia el corazón. Con 10 minutos diarios de respiración enfocada, puedes mejorar significativamente el drenaje linfático.
 
-La respiración nasal lenta y profunda también reduce el cortisol, el hormona del estrés que promueve la acumulación de grasa abdominal.
+La respiración nasal lenta y profunda también reduce el cortisol, la hormona del estrés que promueve la acumulación de grasa abdominal.
 
 ### Fase B: Postura correcta para facilitar el flujo
 
@@ -61,7 +61,7 @@ A diferencia del corazón, el sistema linfático se mueve solo gracias al movimi
 
 ## La inflamación y el círculo vicioso de la grasa abdominal
 
-Después de los 40, la inflamación crónica se vuelve más común. El sistema linfático lento permite que la inflamación se perpetúe, especialmente en el abdomen. La grasa visceral en sí es muy activa inflamatorialmente, produciendo citoquinas inflamatorias que ralentizan aún más el metabolismo.
+Después de los 40, la inflamación crónica se vuelve más común. El sistema linfático lento permite que la inflamación se perpetúe, especialmente en el abdomen. La grasa visceral en sí es muy activa inflamatoriamente, produciendo citoquinas inflamatorias que ralentizan aún más el metabolismo.
 
 Reducir la inflamación mediante el drenaje linfático mejora:
 
@@ -70,14 +70,14 @@ Reducir la inflamación mediante el drenaje linfático mejora:
 - La energía durante el día
 - La calidad del sueño
 
-Rutinas cortas de 10 minutos enfocadas en el drenaje linfático pueden romper este ciclo más rápido que cambios dietéticos solos.
+Rutinas cortas de 10 minutos enfocadas en el drenaje linfático pueden romper este ciclo más rápido que los cambios dietéticos por sí solos.
 
 
 ## Cambios en el estilo de vida para apoyar tu sistema linfático
 
 Además de ejercicio, hay hábitos simples que mejoran el drenaje linfático:
 
-- Manténte hidratado: bebe agua durante el día para que la linfa fluya
+- Mantente hidratado: bebe agua durante el día para que la linfa fluya
 - Duerme lo suficiente: el cuerpo drena la linfa principalmente durante el sueño profundo
 - Muévete regularmente: incluso caminar estimula el flujo linfático
 - Reduce el sodio: el exceso de sal retiene agua y ralentiza el drenaje
@@ -91,7 +91,7 @@ Estos cambios, combinados con los ejercicios de BellyOff, crean condiciones ópt
 
 ### ¿Cuánto tiempo tarda el sistema linfático en mejorar?
 
-La mayoría de las personas notan cambios en la hinchazón abdominal dentro de 2 a 3 semanas de ejercicio consistente enfocado en el drenaje linfático. Sin embargo, cambios significativos en la grasa abdominal toman de 8 a 12 semanas. La consistencia es más importante que la intensidad.
+La mayoría de las personas notan cambios en la hinchazón abdominal en 2 a 3 semanas de ejercicio consistente enfocado en el drenaje linfático. Sin embargo, cambios significativos en la grasa abdominal toman de 8 a 12 semanas. La consistencia es más importante que la intensidad.
 
 ### ¿Es seguro estimular el sistema linfático a los 40 o 50 años?
 

@@ -12,7 +12,7 @@ image_caption: "Diaphragmatic breathing wakes up the deep core from the inside, 
 
 ## How Does Diaphragmatic Breathing Activate Your Deep Core Muscles?
 
-Diaphragmatic breathing, also called belly breathing, activates your deep core by engaging your primary breathing muscle - the diaphragm - in coordination with your transverse abdominis and pelvic floor. When you breathe deeply into your belly rather than shallow chest breathing, your diaphragm contracts and flattens downward, creating pressure in your abdominal cavity. This pressure naturally engages your deep core stabilizers, which support your spine and improve posture. For adults 40 and older looking to reduce belly fat and build core strength, diaphragmatic breathing is foundational: it trains your deepest muscle layers to work efficiently, supports better posture, and prepares your body for more effective core workouts.
+Diaphragmatic breathing, also called belly breathing, activates your deep core by engaging your primary breathing muscle - the diaphragm - in coordination with your transverse abdominis and pelvic floor. When you breathe deeply into your belly rather than using shallow chest breathing, your diaphragm contracts and flattens downward, creating pressure in your abdominal cavity. This pressure naturally engages your deep core stabilizers, which support your spine and improve posture. For adults 40 and older looking to reduce belly fat and build core strength, diaphragmatic breathing is foundational: it trains your deepest muscle layers to work efficiently, supports better posture, and prepares your body for more effective core workouts.
 
 ## Understanding Your Deep Core
 
@@ -99,7 +99,7 @@ Aim for a 4-count inhale and 6-count exhale. The slightly longer exhale activate
 
 ### Why is diaphragmatic breathing better than chest breathing?
 
-Chest breathing uses your secondary breathing muscles, which tires easily and does not activate your deep core. Diaphragmatic breathing uses your primary breathing muscle and naturally engages your transverse abdominis and stabilizer muscles with every breath. For core activation and belly reduction, diaphragmatic breathing is far more efficient.
+Chest breathing uses your secondary breathing muscles, which tire easily and do not activate your deep core. Diaphragmatic breathing uses your primary breathing muscle and naturally engages your transverse abdominis and stabilizer muscles with every breath. For core activation and belly reduction, diaphragmatic breathing is far more efficient.
 
 ### How long before I see results from breathing exercises alone?
 

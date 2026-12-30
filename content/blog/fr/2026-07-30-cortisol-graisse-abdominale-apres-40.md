@@ -33,7 +33,7 @@ Lorsque le cortisol reste élevé longtemps, il crée un cercle vicieux difficil
 
 Cette spirale affecte aussi votre nutrition. Vous recherchez naturellement des aliments réconfortants riches en sucres et en graisses, ce qui ajoute des calories superflues. Le cortisol ralentit aussi la digestion et réduit l'assimilation des nutriments, rendant chaque repas moins bénéfique pour votre organisme.
 
-Briser ce cycle nécessite une approche multifonctionnelle touchant le stress, le sommeil, l'alimentation et l'activité physique.
+Briser ce cycle nécessite une approche multifactorielle touchant le stress, le sommeil, l'alimentation et l'activité physique.
 
 ## Réduire le cortisol naturellement: les bases
 
@@ -61,7 +61,7 @@ Quelques conseils pour améliorer votre sommeil:
 
 ### Adapter son alimentation
 
-Privilégiez les aliments anti-inflammatoires: fruits, légumes, poissons gras riches en oméga-3, noix, et grains entiers. Ces aliments supportent une meilleure régulation du cortisol. Inversement, les sucres ajoutés, les ultra-transformés et l'alcool excessif augmentent l'inflammation et le cortisol.
+Privilégiez les aliments anti-inflammatoires: fruits, légumes, poissons gras riches en oméga-3, noix, et grains entiers. Ces aliments soutiennent une meilleure régulation du cortisol. Inversement, les sucres ajoutés, les ultra-transformés et l'alcool excessif augmentent l'inflammation et le cortisol.
 
 ## L'importance du mouvement régulier après 40 ans
 
@@ -86,7 +86,7 @@ Pour maintenir un équilibre hormonal, combinez:
 - Une gestion active du stress
 - Un suivi médical si nécessaire
 
-## Mesurer votre progrès
+## Mesurer vos progrès
 
 Notez que la perte de poids sur la balance n'est pas le seul indicateur. Mesurez plutôt:
 
@@ -105,7 +105,7 @@ Le cortisol augmente l'appétit, réduit la dépense énergétique et pousse le 
 
 ### Est-il possible de réduire le cortisol sans médicament après 40 ans ?
 
-Oui, absolument. La respiration, le sommeil, l'alimentation saine, l'exercice modéré et la gestion du stress réduisent efficacement le cortisol chez la plupart des personnes. Pour un impact durable, combinare ces approches (comme dans BellyOff) est plus efficace qu'une seule méthode.
+Oui, absolument. La respiration, le sommeil, l'alimentation saine, l'exercice modéré et la gestion du stress réduisent efficacement le cortisol chez la plupart des personnes. Pour un impact durable, combiner ces approches (comme dans BellyOff) est plus efficace qu'une seule méthode.
 
 ### Combien de temps faut-il pour voir des résultats en réduisant le cortisol ?
 

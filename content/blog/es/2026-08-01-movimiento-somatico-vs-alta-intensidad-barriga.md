@@ -14,7 +14,7 @@ image_caption: "Los ejercicios somáticos reducen el abdomen sin el pico de cort
 
 Después de los 40 años, la pregunta sobre qué tipo de movimiento es mejor para reducir la grasa abdominal es más común que nunca. La respuesta es clara: ambos enfoques tienen valor, pero funcionan de manera diferente en el cuerpo que envejece.
 
-El movimiento somático es gentil, consciente y se enfoca en la conexión mente-cuerpo. El ejercicio de alta intensidad quema calorías rápidamente y acelera el metabolismo. Para la mayoría de personas adultas, una combinación estratégica de ambos métodos produce los mejores resultados para reducir la barriga. El movimiento somático prepara el cuerpo y construye conciencia corporal, mientras que el ejercicio moderado mantiene la intensidad cardiovascular sin el riesgo de lesión.
+El movimiento somático es suave, consciente y se enfoca en la conexión mente-cuerpo. El ejercicio de alta intensidad quema calorías rápidamente y acelera el metabolismo. Para la mayoría de personas adultas, una combinación estratégica de ambos métodos produce los mejores resultados para reducir la barriga. El movimiento somático prepara el cuerpo y construye conciencia corporal, mientras que el ejercicio moderado mantiene la intensidad cardiovascular sin el riesgo de lesión.
 
 ## ¿Qué es el movimiento somático?
 
@@ -73,7 +73,7 @@ Nunca descuides el componente de estrés y sueño. El movimiento somático es ex
 
 Después de los 40 años, el cuerpo cambia. El metabolismo se ralentiza aproximadamente 5% cada década. Perdemos masa muscular si no la mantenemos activamente. Los niveles hormonales fluctúan, afectando dónde se almacena la grasa. La grasa abdominal, especialmente la visceral profunda alrededor de los órganos, aumenta naturalmente.
 
-Por estas razones, el enfoque que enfatiza el movimiento consciente y la construcción de masa muscular funcional es más sostenible que perseguir entrenamientos de alta intensidad. El movimiento somático, combinado con actividad consistente y moderada, alinea mejor con cómo envejece nuestro cuerpo.
+Por estas razones, el enfoque que enfatiza el movimiento consciente y la construcción de masa muscular funcional es más sostenible que perseguir entrenamientos de alta intensidad. El movimiento somático, combinado con actividad consistente y moderada, se alinea mejor con cómo envejece nuestro cuerpo.
 
 ## FAQ
 
@@ -83,7 +83,7 @@ Sí, es posible. El movimiento somático mejora la postura, reduce la tensión q
 
 ### ¿Es el movimiento somático realmente ejercicio?
 
-Absololutamente. Aunque es gentil, el movimiento somático requiere esfuerzo muscular consciente y proporciona beneficios de entrenamiento. Es especialmente efectivo para entrenar los músculos profundos del núcleo que sostienen la postura y la salud abdominal.
+Absolutamente. Aunque es suave, el movimiento somático requiere esfuerzo muscular consciente y proporciona beneficios de entrenamiento. Es especialmente efectivo para entrenar los músculos profundos del núcleo que sostienen la postura y la salud abdominal.
 
 ### ¿Con qué frecuencia debería hacer ejercicio de alta intensidad a los 40 y más?
 
@@ -91,7 +91,7 @@ Si eres nuevo en fitness, comienza con movimiento somático 4 veces por semana d
 
 ### ¿Cuánto tiempo tarda en verse una reducción de la barriga?
 
-Con movimiento somático consistente, muchas personas notan cambios en postura y cómo se sienten sus pantalones entre 2-4 semanas. Cambios más dramáticos en la composición corporal toman de 8 a 12 semanas, combinados con nutrición y consistencia.
+Con movimiento somático consistente, muchas personas notan cambios en postura y cómo se sienten sus pantalones entre 2 y 4 semanas. Cambios más dramáticos en la composición corporal toman de 8 a 12 semanas, combinados con nutrición y consistencia.
 
 ## Comienza tu transformación hoy
 

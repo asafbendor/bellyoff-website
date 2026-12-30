@@ -100,4 +100,4 @@ Algunos cambios ocurren en semanas, como mejor respiración y postura. Cambios v
 
 ---
 
-Entiender cómo funciona tu metabolismo después de los 40 te empodera para tomar decisiones informadas. No estás lidiando con una situación imposible, sino con cambios naturales que puedes controlar. Descarga BellyOff hoy mismo y comienza con 10 minutos diarios diseñados específicamente para tu cuerpo. Tu metabolismo te lo agradecerá.
+Entender cómo funciona tu metabolismo después de los 40 te empodera para tomar decisiones informadas. No estás lidiando con una situación imposible, sino con cambios naturales que puedes controlar. Descarga BellyOff hoy mismo y comienza con 10 minutos diarios diseñados específicamente para tu cuerpo. Tu metabolismo te lo agradecerá.

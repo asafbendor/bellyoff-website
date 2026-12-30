@@ -18,7 +18,7 @@ La marche somatique est une approche de mouvement conscient qui aligne respirati
 
 ### Définition et origines
 
-La soматique est un domaine qui explore la conscience du corps en mouvement. Elle provient des travaux de Thomas Hanna et d'autres pionniers du mouvement conscient. La marche somatique applique ces principes à la marche quotidienne en vous rendant attentif à chaque pas, chaque appui du pied et chaque engagement musculaire. C'est moins une compétition qu'une redécouverte de votre corps.
+La somatique est un domaine qui explore la conscience du corps en mouvement. Elle provient des travaux de Thomas Hanna et d'autres pionniers du mouvement conscient. La marche somatique applique ces principes à la marche quotidienne en vous rendant attentif à chaque pas, chaque appui du pied et chaque engagement musculaire. C'est moins une compétition qu'une redécouverte de votre corps.
 
 ### Différences avec la marche ordinaire
 
@@ -46,7 +46,7 @@ Après 40 ans, le métabolisme ralentit naturellement et les muscles se dégrade
 
 ### Moins d'impact, plus de résultats
 
-Contrairement aux exercices à fort impact qui peuvent stresser les articulations vieillissantes, la marche somatique est fluide et contrôlée. Elle diminue le risque de blessure tout en offrant une stimulus suffisant pour transformer votre silhouette. C'est pourquoi BellyOff recommande cette approche comme pilier de son programme : elle est accessible et durable à long terme.
+Contrairement aux exercices à fort impact qui peuvent stresser les articulations vieillissantes, la marche somatique est fluide et contrôlée. Elle diminue le risque de blessure tout en offrant un stimulus suffisant pour transformer votre silhouette. C'est pourquoi BellyOff recommande cette approche comme pilier de son programme : elle est accessible et durable à long terme.
 
 ### La gestion du stress et du cortisol
 

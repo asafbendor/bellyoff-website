@@ -123,4 +123,4 @@ The BellyOff program works through movement, breathing, and posture correction. 
 
 ## Ready to Start Your 30-Day Journey?
 
-Whether you're skeptical or excited, the best way to understand what to expect is to experience it yourself. Download BellyOff today and commit to just 30 days of 10 minutes daily. You'll discover firsthand how breathing, posture, and movement work together to reduce belly and build confidence. Your future self will thank you.
+Whether you're skeptical or excited, the best way to understand what to expect is to experience it yourself. Download BellyOff today and commit to just 30 days of 10 minutes daily. You'll discover firsthand how breathing, posture, and movement work together to reduce belly fat and build confidence. Your future self will thank you.

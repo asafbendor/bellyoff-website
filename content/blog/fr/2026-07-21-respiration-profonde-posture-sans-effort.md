@@ -12,7 +12,7 @@ image_caption: "Les bienfaits de la respiration profonde commencent par la postu
 
 ## Comment la respiration profonde améliore votre posture sans effort ?
 
-La respiration profonde est bien plus qu'une technique de relaxation : c'est un levier biomécanique puissant qui repositionne votre corps sans que vous ayez besoin de penser à "tenir droit". Quand vous respirez profondément, vous engagez le diaphragme et les muscles profonds de votre core, notamment le transverse de l'abdomen. Ce muscle agit comme un corset naturel, tirant votre buste vers l'avant et vers le haut. En parallèle, cette activation corrige automatiquement l'alignment de votre bassin et de votre colonne vertébrale. Résultat : une meilleure posture émerge naturellement, sans tension ni effort conscient. C'est particulièrement bénéfique après 40 ans, quand les muscles posturaux commencent à faiblir.
+La respiration profonde est bien plus qu'une technique de relaxation : c'est un levier biomécanique puissant qui repositionne votre corps sans que vous ayez besoin de penser à "vous tenir droit". Quand vous respirez profondément, vous engagez le diaphragme et les muscles profonds de votre core, notamment le transverse de l'abdomen. Ce muscle agit comme un corset naturel, tirant votre buste vers l'avant et vers le haut. En parallèle, cette activation corrige automatiquement l'alignement de votre bassin et de votre colonne vertébrale. Résultat : une meilleure posture émerge naturellement, sans tension ni effort conscient. C'est particulièrement bénéfique après 40 ans, quand les muscles posturaux commencent à faiblir.
 
 ## Pourquoi la posture s'effondre avec l'âge
 
@@ -57,7 +57,7 @@ La phase initiale se concentre sur l'apprentissage d'une respiration diaphragmat
 
 ### Phase B : Posture
 
-Une fois la respiration consciente établie, la Phase B ajoute des mouvements légers qui renforcent votre awareness postural. Les muscles profonds commencent à se tonifier naturellement, créant une posture plus droite sans tension.
+Une fois la respiration consciente établie, la Phase B ajoute des mouvements légers qui renforcent votre conscience posturale. Les muscles profonds commencent à se tonifier naturellement, créant une posture plus droite sans tension.
 
 ### Phase C : Mouvement
 
@@ -87,7 +87,7 @@ Après 3 à 4 semaines de pratique quotidienne, vous remarquerez :
 
 - Une sensation naturelle de "redressement" sans effort conscient
 - Moins de tension dans le cou et les épaules
-- Une silhouette qui paraît plus svelte (même poids identique)
+- Une silhouette qui paraît plus svelte (même à poids identique)
 - Meilleure respiration en général, moins d'essoufflement
 - Réduction des douleurs lombaires liées à la posture
 - Une meilleure confiance et présence
@@ -123,4 +123,4 @@ Oui, c'est même recommandé. Une respiration consciente et profonde peut deveni
 
 ---
 
-Prêt à transformer votre posture en 10 minutes par jour ? Téléchargez l'application BellyOff gratuitement et commencez votre parcours dès demain. Nos séances combinent respiration profonde, renforcement postural et mouvements doux, conçus spécifiquement pour les adultes 40 et plus.
+Prêt à transformer votre posture en 10 minutes par jour ? Téléchargez l'application BellyOff gratuitement et commencez votre parcours dès demain. Nos séances combinent respiration profonde, renforcement postural et mouvements doux, conçus spécifiquement pour les adultes de 40 ans et plus.

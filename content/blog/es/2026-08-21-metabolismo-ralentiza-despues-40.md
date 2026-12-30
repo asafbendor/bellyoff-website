@@ -56,7 +56,7 @@ Los entrenamientos cortos pero eficientes, como los que ofrece BellyOff, se dise
 
 Aumentar la ingesta de proteína ayuda a mantener la masa muscular. La mayoría de personas de 40 años necesita entre 1,2 y 1,6 gramos de proteína por kilogramo de peso corporal diariamente, especialmente si entrenan regularmente.
 
-Reducir el consumo de alimentos ultra-procesados y enfocarse en alimentos integrales mejora la sensibilidad a la insulina y reduce la inflamación crónica.
+Reducir el consumo de alimentos ultraprocesados y enfocarse en alimentos integrales mejora la sensibilidad a la insulina y reduce la inflamación crónica.
 
 ### Manejo del sueño y el estrés
 
@@ -74,9 +74,9 @@ Después de los 40, el cuerpo tiende a almacenar más grasa alrededor del abdome
 
 Perder grasa visceral requiere un enfoque combinado: ejercicio regular, nutrición adecuada y gestión del estrés. El entrenamiento de movimiento funcional (Fase C de BellyOff) es particularmente efectivo porque involucra el core y la estabilidad abdominal de manera integrada.
 
-## La conclusión: adaptación, no decline
+## La conclusión: adaptación, no declive
 
-Después de los 40, el metabolismo no "se apaga": simplemente cambía. Los cambios son reales pero son completamente manejables con las estrategias correctas. La clave es dejar de pensar en la edad como un obstáculo y empezar a verla como información valiosa que te ayuda a entrenar más inteligentemente.
+Después de los 40, el metabolismo no "se apaga": simplemente cambia. Los cambios son reales pero son completamente manejables con las estrategias correctas. La clave es dejar de pensar en la edad como un obstáculo y empezar a verla como información valiosa que te ayuda a entrenar más inteligentemente.
 
 Tres entrenamientos semanales de 10 minutos enfocados, nutrición consistente y sueño adecuado pueden mantener o incluso mejorar tu metabolismo después de los 40. No es magia: es biología inteligentemente aplicada.
 

@@ -3,7 +3,7 @@ title: "Wie reduziert man Bauchvorwölbung im Sitzen am Schreibtisch?"
 date: "2026-07-25"
 lang: "de"
 category: "posture"
-excerpt: "Die meisten Berufstätigen ab 40 Jahren sitzen täglich mehrere Stunden am Schreibtisch. Mit gezielten Haltungskorektionen, Atemtechniken und regelmässigen Bewegungspausen lässt sich Bauchvorwölbung deutlich reduzieren - auch während der Arbeitszeit."
+excerpt: "Die meisten Berufstätigen ab 40 Jahren sitzen täglich mehrere Stunden am Schreibtisch. Mit gezielten Haltungskorrekturen, Atemtechniken und regelmäßigen Bewegungspausen lässt sich Bauchvorwölbung deutlich reduzieren - auch während der Arbeitszeit."
 slug: "bauchvorwolbung-schreibtisch-reduzieren"
 image: "/blog/sitting-posture-desk-belly-2.jpg"
 image_alt: "richtig sitzen am Schreibtisch: eine Frau sitzt aufrecht am Schreibtisch zu Hause, Füße flach auf dem Boden, der Monitor auf Augenhöhe"
@@ -12,13 +12,13 @@ image_caption: "Richtig sitzen am Schreibtisch entscheidet, wohin der Bauch acht
 
 ## Wie reduziert man Bauchvorwölbung im Sitzen am Schreibtisch?
 
-Die Bauchvorwölbung ist ein häufiges Problem für Menschen ab 40 Jahren, die beruflich viel sitzen. Das Gute: Mit der richtigen Sitzhaltung, gezielten Atemübungen und kurzen Bewegungspausen können Sie deutliche Verbesserungen erreichen, ohne den Arbeitsplatz zu verlassen. Der Schlüssel liegt in drei Komponenten: bewusste Haltung, richtige Atmung und regelmässige Mikrobewegungen über den Tag verteilt. Wenn Sie diese Strategien kombinieren und durch ein strukturiertes Trainingsprogramm wie BellyOff ergänzen, sehen Sie bereits nach wenigen Wochen Ergebnisse.
+Die Bauchvorwölbung ist ein häufiges Problem für Menschen ab 40 Jahren, die beruflich viel sitzen. Das Gute: Mit der richtigen Sitzhaltung, gezielten Atemübungen und kurzen Bewegungspausen können Sie deutliche Verbesserungen erreichen, ohne den Arbeitsplatz zu verlassen. Der Schlüssel liegt in drei Komponenten: bewusste Haltung, richtige Atmung und regelmäßige Mikrobewegungen über den Tag verteilt. Wenn Sie diese Strategien kombinieren und durch ein strukturiertes Trainingsprogramm wie BellyOff ergänzen, sehen Sie bereits nach wenigen Wochen Ergebnisse.
 
 ## Die Rolle der Sitzhaltung bei Bauchvorwölbung
 
-### Warum schlechte Haltung Bauch vergrössert
+### Warum schlechte Haltung den Bauch vergrößert
 
-Eine nach vorne gebeugte Körperhaltung, die sogenannte "Schreibtischhaltung", fördert aktiv die Bauchvorwölbung. Wenn die Wirbelsäule gekrümmt ist, entspannen sich die Bauchmuskeln automatisch und verlieren ihre stabilisierende Kraft. Der Bauch fliesst buchstäblich nach vorne, und die Organe schieben sich in diese Richtung. Bei Menschen ab 40 Jahren ist dieser Effekt besonders sichtbar, da die Muskulatur natürlicherweise an Elastizität und Kraft verliert.
+Eine nach vorne gebeugte Körperhaltung, die sogenannte "Schreibtischhaltung", fördert aktiv die Bauchvorwölbung. Wenn die Wirbelsäule gekrümmt ist, entspannen sich die Bauchmuskeln automatisch und verlieren ihre stabilisierende Kraft. Der Bauch fließt buchstäblich nach vorne, und die Organe schieben sich in diese Richtung. Bei Menschen ab 40 Jahren ist dieser Effekt besonders sichtbar, da die Muskulatur natürlicherweise an Elastizität und Kraft verliert.
 
 ### Die richtige Sitzposition
 
@@ -38,7 +38,7 @@ Machen Sie es sich bequem im Sitzen. Legen Sie eine Hand auf den Bauch und atmen
 
 Regelmässig durchgeführte Atemübungen stärken das Zwerchfell und die Tiefenmuskulatur. Nach etwa zwei bis drei Wochen bemerken Sie, dass Sie automatisch tiefer atmen und Ihr Bauch weniger vorgewölbt wirkt.
 
-## Phase B: Haltungskorektionen während der Arbeit
+## Phase B: Haltungskorrekturen während der Arbeit
 
 ### Schultern und Nacken bewusst halten
 
@@ -52,7 +52,7 @@ Während Sie sitzen und arbeiten, spannen Sie Ihre Bauchmuskeln sanft an, etwa m
 
 ### Die 30-Minuten-Regel
 
-Stehen Sie mindestens alle 30 Minuten auf und bewegen Sie sich für zwei bis drei Minuten. Dies bricht den Sitzmarathon unterbruch und reaktiviert die Stabilisatoren des Bauches. Ein kurzer Spaziergang zur Toilette oder zum Fenster genügt bereits.
+Stehen Sie mindestens alle 30 Minuten auf und bewegen Sie sich für zwei bis drei Minuten. Dies unterbricht den Sitzmarathon und reaktiviert die Stabilisatoren des Bauches. Ein kurzer Spaziergang zur Toilette oder zum Fenster genügt bereits.
 
 ### Microworkouts am Schreibtisch
 
@@ -80,7 +80,7 @@ Während Schreibtisch-Anpassungen und Atmung während des Tages wichtig sind, so
 
 ### Wie lange dauert es, bis ich Ergebnisse sehe?
 
-Die meisten Menschen bemerken innerhalb von 2-3 Wochen eine bessere Haltung und ein strafferes Bauchgefühl. Sichtbare Verbesserungen zeigen sich normalerweise nach 4-6 Wochen konsistenter Anwendung. Dies gilt besonders, wenn Sie Haltungskorrektionen mit einem strukturierten Training wie BellyOff kombinieren.
+Die meisten Menschen bemerken innerhalb von 2-3 Wochen eine bessere Haltung und ein strafferes Bauchgefühl. Sichtbare Verbesserungen zeigen sich normalerweise nach 4-6 Wochen konsistenter Anwendung. Dies gilt besonders, wenn Sie Haltungskorrekturen mit einem strukturierten Training wie BellyOff kombinieren.
 
 ### Kann ich diese Übungen machen, wenn ich beruflich viel reise?
 

@@ -52,18 +52,18 @@ Une bonne posture améliore la respiration, la digestion et la confiance. C'est 
 
 Le mouvement doux et conscient achève l'activation de votre nerf vague. Il ne s'agit pas d'exercices intenses, mais de mouvements lents et intentionnels qui engagent vos muscles abdominaux profonds.
 
-BellyOff Phase C propose des mouvements adaptés aux adultes de 40 ans et plus, qui renforcent le ventre sans risque d'injury. Ces mouvements, combinés à la respiration et à la posture, crée un effet synergique qui accélère la perte de graisse abdominale.
+BellyOff Phase C propose des mouvements adaptés aux adultes de 40 ans et plus, qui renforcent le ventre sans risque de blessure. Ces mouvements, combinés à la respiration et à la posture, créent un effet synergique qui accélère la perte de graisse abdominale.
 
 ## Autres techniques pour stimuler votre nerf vague
 
 Au-delà des trois phases de BellyOff, vous pouvez renforcer votre nerf vague avec ces pratiques quotidiennes:
 
-- Chanter ou gazouiller: les vibrations vocales stimulent directement le nerf vague
+- Chanter ou fredonner: les vibrations vocales stimulent directement le nerf vague
 - Exposition au froid modérée: une courte douche froide active le système parasympathique
-- Méditation et pleine conscience: réduisent le stress et favorisent la calme
+- Méditation et pleine conscience: réduisent le stress et favorisent le calme
 - Marche lente dans la nature: combine mouvement doux et détente
 - Gargarismes vigoureux: stimulent les terminaisons du nerf vague dans la gorge
-- Yoga réstorateur ou étirement léger: allongent et détendent le système nerveux
+- Yoga restaurateur ou étirement léger: allongent et détendent le système nerveux
 
 Ces techniques sont particulièrement efficaces quand elles s'accompagnent d'une routine quotidienne comme celle proposée par BellyOff.
 
@@ -76,7 +76,7 @@ En activant régulièrement votre nerf vague pendant 10 minutes par jour, vous r
 - Réduction des ballonnements et meilleure digestion après 3 semaines
 - Changements visibles sur la graisse abdominale après 4 semaines
 
-Ces résultats s'accumulent avec la consistance. Votre corps apprend progressivement à rester dans un état de calme, ce qui crée les conditions idéales pour perdre de la graisse et la maintenir.
+Ces résultats s'accumulent avec la constance. Votre corps apprend progressivement à rester dans un état de calme, ce qui crée les conditions idéales pour perdre de la graisse et la maintenir.
 
 ## FAQ
 
@@ -86,7 +86,7 @@ BellyOff est conçu spécifiquement pour les adultes de 40 ans et plus. À cet �
 
 ### Combien de temps avant de voir des résultats ?
 
-La plupart de nos utilisateurs remarquent une réduction du stress et des ballonnements après 1 à 2 semaines. Pour des changements visibles sur la graisse abdominale, comptez 4 à 8 semaines avec une pratique quotidienne. La patience et la consistance sont clés.
+La plupart de nos utilisateurs remarquent une réduction du stress et des ballonnements après 1 à 2 semaines. Pour des changements visibles sur la graisse abdominale, comptez 4 à 8 semaines avec une pratique quotidienne. La patience et la régularité sont clés.
 
 ### Le nerf vague peut-il être endommagé ?
 

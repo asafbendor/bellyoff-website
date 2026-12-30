@@ -3,7 +3,7 @@ title: "¿Por qué 10 minutos son más efectivos que 60 minutos para el cuerpo d
 date: "2026-08-09"
 lang: "es"
 category: "movement"
-excerpt: "Descubre por qué los entrenamientos cortos e intensos funcionan mejor para reducir la grasa abdominal en adultos mayores de 40 años que las largas sesiones de ejercicio."
+excerpt: "Descubre por qué los entrenamientos cortos y suaves funcionan mejor para reducir la grasa abdominal en adultos mayores de 40 años que las largas sesiones de ejercicio."
 slug: "10-minutos-mas-efectivo-que-60-minutos-40-anos"
 image: "/blog/10-minute-workout-after-40-2.jpg"
 image_alt: "ejercicio de 10 minutos: un temporizador de cocina y una esterilla enrollada sobre un suelo de madera, unas zapatillas al lado"
@@ -18,7 +18,7 @@ La respuesta directa es que después de los 40, el metabolismo, los niveles horm
 
 ### Metabolismo más lento
 
-Después de los 40 años, el metabolismo basal disminuye entre 2 a 8 por ciento por década. Esto significa que el cuerpo quema menos calorías en reposo. Sin embargo, esto no es una sentencia: es un cambio que requiere estrategia, no más volumen de ejercicio.
+Después de los 40 años, el metabolismo basal disminuye entre 2 y 8 por ciento por década. Esto significa que el cuerpo quema menos calorías en reposo. Sin embargo, esto no es una sentencia: es un cambio que requiere estrategia, no más volumen de ejercicio.
 
 ### Recuperación más lenta
 
@@ -36,7 +36,7 @@ Un entrenamiento de 10 minutos bien diseñado eleva la frecuencia cardíaca de f
 
 ### Consistencia sostenible
 
-Es más fácil comprometerse con 10 minutos diarios que con 60 minutos. La consistencia es el factor más importante para ver resultados en la reducción de grasa abdominal. BellyOff aprovecha esto: al ser breve, la aplicación facilita que hagan ejercicio todos los días, sin excusas.
+Es más fácil comprometerse con 10 minutos diarios que con 60 minutos. La consistencia es el factor más importante para ver resultados en la reducción de grasa abdominal. BellyOff aprovecha esto: al ser breve, la aplicación facilita que hagas ejercicio todos los días, sin excusas.
 
 ### Menos riesgo de lesión
 
@@ -72,7 +72,7 @@ Un período de recuperación adecuado entre entrenamientos cortos permite una ad
 
 ### Sostenibilidad psicológica
 
-Las personas que hacen entrenamientos de 10 minutos reportan mayor adherencia a largo plazo. Esto traduce en resultados tangibles después de 4 a 8 semanas de consistencia.
+Las personas que hacen entrenamientos de 10 minutos reportan mayor adherencia a largo plazo. Esto se traduce en resultados tangibles después de 4 a 8 semanas de consistencia.
 
 ## Cómo optimizar tus 10 minutos
 
@@ -87,7 +87,7 @@ Las personas que hacen entrenamientos de 10 minutos reportan mayor adherencia a 
 
 ### ¿Es realmente posible ver resultados en 10 minutos diarios?
 
-Sí, siempre que sea consistencia. Diez minutos cada día son 70 minutos por semana, comparados con una sesión única de 60 minutos. Además, la consistencia diaria activa adaptaciones metabólicas que una sesión semanal larga no logra. Con BellyOff, muchas personas ven cambios visibles en 4 semanas.
+Sí, siempre que haya consistencia. Diez minutos cada día son 70 minutos por semana, comparados con una sesión única de 60 minutos. Además, la consistencia diaria activa adaptaciones metabólicas que una sesión semanal larga no logra. Con BellyOff, muchas personas ven cambios visibles en 4 semanas.
 
 ### ¿Puedo hacer 10 minutos de BellyOff y luego otro ejercicio?
 

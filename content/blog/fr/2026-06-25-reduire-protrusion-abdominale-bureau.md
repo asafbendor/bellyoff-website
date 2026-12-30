@@ -30,7 +30,7 @@ Un alignement correct redonne de l'espace à votre cavité abdominale et permet 
 
 ### Technique de respiration profonde
 
-La respiration superficielle (thoracique) est courante chez les personnes assises longtemps. Pour activiser votre sangle abdominale, pratiquez la respiration abdominale plusieurs fois par jour:
+La respiration superficielle (thoracique) est courante chez les personnes assises longtemps. Pour activer votre sangle abdominale, pratiquez la respiration abdominale plusieurs fois par jour:
 
 - Asseyez-vous le dos droit contre le dossier de votre chaise
 - Inspirez lentement par le nez en gonflant le ventre pendant 4 secondes
@@ -58,7 +58,7 @@ Une chaise ergonomique ou un coussin lombaire peut faire une grande différence.
 
 ### Exercices de correction posturale
 
-Tous les 30 minutes, levez-vous et pratiquez ces mouvements simples:
+Toutes les 30 minutes, levez-vous et pratiquez ces mouvements simples:
 
 - Tirez vos épaules vers l'arrière et vers le bas, puis relâchez: 10 répétitions
 - Rentrez légèrement le menton en regardant droit devant: maintenez 5 secondes, répétez 8 fois
@@ -86,7 +86,7 @@ Chaque heure, levez-vous et marchez dans le bureau ou les couloirs pendant 2 à 
 
 ### Manger sainement à son poste de travail
 
-Les ballonnements aggravents la protrusion abdominale. Préférez des repas légers et équilibrés: salade avec protéines maigres, fruits, noix et eau.
+Les ballonnements aggravent la protrusion abdominale. Préférez des repas légers et équilibrés: salade avec protéines maigres, fruits, noix et eau.
 
 Évitez les aliments transformés, les boissons gazeuses et les excès de sodium, qui favorisent la rétention d'eau et les ballonnements. Buvez régulièrement de l'eau tout au long de la journée pour maintenir une digestion optimale.
 

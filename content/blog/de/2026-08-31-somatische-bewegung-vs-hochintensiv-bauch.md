@@ -46,9 +46,9 @@ Für Menschen über 40 birgt intensives Training zusätzliche Risiken: erhöhte 
 
 Somatische Bewegung zielt gezielt auf die tiefe Transversus-abdominis-Muskulatur ab. Diese Muskeln bilden ein "Korsett" um den Bauch und sind entscheidend für eine straffere Figur. Durch bewusste, langsame Bewegungen lernt dein Körper, diese Muskeln dauerhaft anzuspannen.
 
-Hochintensives Training aktiviert hauptsächlich die oberflächlichen Bauchmuskeln. Zwar wird dabei Energie verbrannt, aber die tiefe Stabilität fehlt oft. Das Ergebnis: Der Bauch bleibt weniger straff, auch wenn die Gewicht sinkt.
+Hochintensives Training aktiviert hauptsächlich die oberflächlichen Bauchmuskeln. Zwar wird dabei Energie verbrannt, aber die tiefe Stabilität fehlt oft. Das Ergebnis: Der Bauch bleibt weniger straff, auch wenn das Gewicht sinkt.
 
-### Stressabbau und Hormonal balance
+### Stressabbau und Hormonbalance
 
 Somatische Bewegung senkt nachweislich den Cortisol-Spiegel. Weniger Stress bedeutet weniger Bauchfett - das ist wissenschaftlich belegt. Die langsamen, bewussten Bewegungen aktivieren das parasympathische Nervensystem, deinen natürlichen Ruhemodus.
 
@@ -126,4 +126,4 @@ Somatische Bewegung aktiviert gezielt die tieferen Bauchmuskeln (Transversus abd
 
 Die beste Zeit, mit somatischer Bewegung zu beginnen, ist jetzt. Dein Körper über 40 wird es dir danken.
 
-Laden dir BellyOff kostenlos herunter und starte mit Phase A. Nach nur 10 Minuten täglich wirst du merken, wie sich dein Körperbewusstsein und deine Bauchmuskulatur verändern. Tausende Menschen über 40 haben bereits begonnen - es ist deine Zeit.
+Lade dir BellyOff kostenlos herunter und starte mit Phase A. Nach nur 10 Minuten täglich wirst du merken, wie sich dein Körperbewusstsein und deine Bauchmuskulatur verändern. Tausende Menschen über 40 haben bereits begonnen - es ist deine Zeit.

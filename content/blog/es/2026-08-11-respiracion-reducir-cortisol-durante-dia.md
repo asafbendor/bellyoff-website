@@ -89,7 +89,7 @@ Esta combinación es especialmente efectiva porque:
 
 Realiza 5 minutos de respiración diafragmática después de despertar. Esto establece un estado de calma desde el inicio del día y reduce el cortisol matutino.
 
-### A medio día
+### A mediodía
 
 Usa la respiración 4-7-8 después del almuerzo o durante un descanso laboral. Este es el momento perfecto para "resetear" tu sistema nervioso.
 
@@ -105,7 +105,7 @@ Haz 10 minutos de respiración diafragmática profunda antes de dormir para mejo
 
 La consistencia es más importante que la duración. Practica 5 minutos diarios en lugar de sesiones largas y esporádicas.
 
-Establece recordatorios en tu teléfono para las práctica de respiración a horas específicas. Muchas personas encuentran útil hacer respiración durante transiciones naturales: mientras se preparan el café, antes de revisar correos, o después de llegar a casa.
+Establece recordatorios en tu teléfono para las prácticas de respiración a horas específicas. Muchas personas encuentran útil hacer respiración durante transiciones naturales: mientras se preparan el café, antes de revisar correos, o después de llegar a casa.
 
 Descarga BellyOff y utiliza los recordatorios de la aplicación para tu rutina de respiración. La app también integra música relajante que complementa estas técnicas perfectamente.
 

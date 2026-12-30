@@ -75,7 +75,7 @@ Es mejor hacer 10 minutos diarios que una sesión larga una o dos veces por sema
 
 ### Calienta antes de ejercitarte
 
-Un calentamiento suave de 2-3 minutos prepara tus músculos y articulaciones. Camina lentamente en su lugar, haz rotaciones de hombros y giros suaves de cuello. Esto aumenta la circulación sin exigir demasiado a la espalda adolorida.
+Un calentamiento suave de 2-3 minutos prepara tus músculos y articulaciones. Camina lentamente en el sitio, haz rotaciones de hombros y giros suaves de cuello. Esto aumenta la circulación sin exigir demasiado a la espalda adolorida.
 
 ### Estira después del ejercicio
 

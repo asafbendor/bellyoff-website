@@ -40,7 +40,7 @@ La respiration est gratuite, peut être pratiquée n'importe où, et offre des b
 
 La Phase B (posture) est souvent négligée après les premiers résultats. Pourtant, c'est votre posture qui maintient visuellement vos gains. Une bonne posture non seulement fait paraître votre silhouette plus fine, mais elle engage aussi continuellement vos abdominaux, même au repos.
 
-Consacrez au minimum 1-2 minutes par jour à des exercices de posture. Cela peut être aussi simple que de pratiquer la position debout correcte pendant que vous consultez vos emails ou attendez votre café.
+Consacrez au minimum 1-2 minutes par jour à des exercices de posture. Cela peut être aussi simple que d'adopter une bonne posture debout pendant que vous consultez vos emails ou attendez votre café.
 
 ### Phase C : le mouvement régulier
 
@@ -52,17 +52,17 @@ La Phase C (movement) est ce qui crée et maintient la transformation visible. �
 
 Les exercices représentent environ 30% du puzzle. Les 70% restants dépendent largement de vos choix alimentaires. Maintenir vos résultats signifie maintenir des habitudes nutritionnelles consciencieuses, même après avoir atteint vos objectifs.
 
-Cela ne signifie pas régime permanent ou restriction totale. Cela signifie développer une relation durable avec la nourriture : faire des choix 80% du temps qui soutiennent votre santé, et vous permettre 20% de flexibilité.
+Cela ne signifie pas régime permanent ou restriction totale. Cela signifie développer une relation durable avec la nourriture : faire, 80% du temps, des choix qui soutiennent votre santé, et vous permettre 20% de flexibilité.
 
 ### L'hydratation souvent oubliée
 
-Boire suffisamment d'eau joue un rôle crucial dans la maintien de la composition corporelle. L'hydratation favorise la digestion, réduit les ballonnements, et aide votre corps à fonctionner optimalement. Visez 2-3 litres par jour selon votre activité physique.
+Boire suffisamment d'eau joue un rôle crucial dans le maintien de la composition corporelle. L'hydratation favorise la digestion, réduit les ballonnements, et aide votre corps à fonctionner optimalement. Visez 2-3 litres par jour selon votre activité physique.
 
 ## Gérer les plateaux et les reculs
 
 ### Reconnaître quand vous avez besoin d'une réinitialisation
 
-Parfois, malgré vos efforts constants, vous pouvez observer un plateau ou une légère régression. C'est normal et fait partie du processus. Votre corps s'adapte à la routine, d'où l'importance de varier légèrement vos exercices tous les 6-8 semaines.
+Parfois, malgré vos efforts constants, vous pouvez observer un plateau ou une légère régression. C'est normal et fait partie du processus. Votre corps s'adapte à la routine, d'où l'importance de varier légèrement vos exercices toutes les 6-8 semaines.
 
 BellyOff offre une variété de mouvements dans chaque séance pour éviter cet épuisement adaptatif. Si vous constatez un plateau, augmentez simplement votre fréquence à 5-6 fois par semaine pendant 2-3 semaines, puis revenez à votre maintenance régulière.
 
@@ -76,7 +76,7 @@ Tenez un journal simple de vos séances d'entraînement et notez comment vous vo
 
 Le plus grand secret pour maintenir les résultats ? Transformer vos entraînements en partie intégrante de votre identité plutôt qu'une corvée temporaire.
 
-Quand vous vous considérez comme quelqu'un qui "fait de l'exercice régulièrement" au lieu de "quelqu'un qui suit un programme pour perdre du ventre", la persistance devient naturelle. C'est une mentalité profonde qui crée une durabilité à long terme.
+Quand vous vous considérez comme quelqu'un qui "fait de l'exercice régulièrement" au lieu de "quelqu'un qui suit un programme pour perdre du ventre", la persévérance devient naturelle. C'est une mentalité profonde qui crée une durabilité à long terme.
 
 ## Questions fréquemment posées
 
@@ -86,9 +86,9 @@ Les changements musculaires commencent à diminuer après 2-3 semaines d'inactiv
 
 ### Q2 : Est-il acceptable de prendre des "semaines de congé" pendant la maintenance ?
 
-Oui, occasionnellement. Une semaine de repos tous les 8-12 semaines peut être bénéfique pour votre récupération et votre motivation mentale. Cependant, évitez plusieurs semaines d'inactivité consécutives. Lors de votre retour, commencez graduellement pour éviter les blessures.
+Oui, occasionnellement. Une semaine de repos toutes les 8-12 semaines peut être bénéfique pour votre récupération et votre motivation mentale. Cependant, évitez plusieurs semaines d'inactivité consécutives. Lors de votre retour, commencez graduellement pour éviter les blessures.
 
-### Q3 : La maintenance signifie-t-elle que je ne peux pas améliorer davantage ?
+### Q3 : La maintenance signifie-t-elle que je ne peux pas m'améliorer davantage ?
 
 Non ! La maintenance stabilise vos résultats, mais vous pouvez toujours progresser. Augmentez progressivement l'intensité, testez de nouveaux mouvements, ou rejoignez un groupe pour plus de motivation. BellyOff permet cette progression continue sans recommencer à zéro.
 

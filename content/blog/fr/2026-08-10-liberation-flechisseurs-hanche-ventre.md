@@ -27,7 +27,7 @@ Imaginez une ceinture mal positionnée : même si vous n'avez pas pris de poids,
 
 ### Respiration et activation musculaire
 
-Les fléchisseurs de la hanche tendus restrictivement interfèrent avec votre respiration diaphragmatique. Une respiration superficielle ne permet pas d'activer correctement votre transverse abdominal, le muscle le plus profond qui maintient votre ventre gainé.
+Les fléchisseurs de la hanche trop tendus interfèrent avec votre respiration diaphragmatique. Une respiration superficielle ne permet pas d'activer correctement votre transverse abdominal, le muscle le plus profond qui maintient votre ventre gainé.
 
 C'est ici que la Phase A du programme BellyOff intervient. En combinant la respiration profonde avec la libération des fléchisseurs, vous apprenez à activer les bons muscles dès le départ.
 

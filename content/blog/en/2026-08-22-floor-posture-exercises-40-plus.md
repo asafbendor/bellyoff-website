@@ -36,7 +36,7 @@ Never push through sharp pain. Mild discomfort during stretching is normal, but 
 
 ## The Three-Phase Approach to Floor Posture Work
 
-BellyOff's training system uses three progressive phases that work together. Phase A focuses on breathing foundation, Phase B develops posture awareness and strength, and Phase C adds dynamic movement. This progression ensures your body has the stability it needs before adding complexity.
+BellyOff's training system uses three progressive phases that work together. Phase A focuses on a breathing foundation, Phase B develops posture awareness and strength, and Phase C adds dynamic movement. This progression ensures your body has the stability it needs before adding complexity.
 
 In Phase B, floor-based exercises become central. You're learning to feel your neutral spine position, engage your deep core, and recognize postural imbalances. This awareness carries into your daily life.
 

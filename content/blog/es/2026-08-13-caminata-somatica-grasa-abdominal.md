@@ -46,19 +46,19 @@ Cuando el cuerpo percibe menos amenaza, necesita acumular menos reserva energét
 
 ## Los tres pilares de la caminata somática
 
-### Phase A: respiración consciente
+### Fase A: respiración consciente
 
 La respiración es el fundamento. Comenzamos con una respiración diafragmática: inhalamos por la nariz durante 4 pasos, exhalamos por la boca durante 6 pasos.
 
 Esta técnica oxigena el cuerpo y activa el diafragma, el músculo respiratorio principal. Un diafragma fuerte apoya a los músculos abdominales profundos durante cada movimiento.
 
-### Phase B: postura alineada
+### Fase B: postura alineada
 
 La postura correcta es la arquitectura sobre la cual construimos la práctica. Los hombros relajados, la columna vertebral neutra, el abdomen levemente contraído: esta es la posición de partida.
 
 Mantener esta alineación durante la caminata exige que los músculos estabilizadores trabajen constantemente. No es trabajo intenso, sino trabajo constante y sostenible, exactamente lo que necesitan los músculos profundos después de los 40.
 
-### Phase C: movimiento integrado
+### Fase C: movimiento integrado
 
 Aquí coordinamos la respiración y la postura con el movimiento de brazos y piernas. Los brazos se balancean de forma natural, pero conscientemente, siguiendo el ritmo de la respiración.
 
@@ -96,7 +96,7 @@ La caminata normal es automática: nuestro cuerpo la realiza sin pensamiento con
 
 Sí. La caminata somática es de bajo impacto y puede adaptarse a cualquier condición. Si tienes limitaciones, camina a un ritmo más lento o reduce la distancia, pero mantén la calidad de la respiración y la postura. Consulta con tu profesional de salud si tienes dudas sobre limitaciones específicas.
 
-### ¿Cuánto tiempo tarda en ver resultados?
+### ¿Cuánto tiempo se tarda en ver resultados?
 
 La mayoría de las personas perciben cambios en energía y postura dentro de 2 a 3 semanas. Los cambios visibles en la circunferencia abdominal generalmente toman entre 6 y 12 semanas, dependiendo de tu consistencia y dieta. Recuerda que la caminata somática es una herramienta, no una solución completa: combinada con movimiento adicional como las rutinas de BellyOff, los resultados son más notables.
 

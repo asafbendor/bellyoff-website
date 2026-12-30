@@ -12,7 +12,7 @@ image_caption: "Les bienfaits de la respiration profonde commencent par la postu
 
 ## Comment la respiration profonde améliore votre posture sans effort ?
 
-La respiration profonde transforme votre posture de façon remarquable, simplement en engageant les muscles profonds de votre core. Lorsque vous respirez profondément, votre diaphragme se contracte et descend, ce qui crée une stabilité naturelle dans votre abdomen et votre colonne vertébrale. Cette activation involontaire redresse votre dos, resserre votre sangle abdominale et crée une meilleure alignement du corps sans effort conscient. Pour les adultes à partir de 40 ans, cette transformation posturale réduit les douleurs dorsales et améliore la confiance visuelle. C'est pourquoi les techniques de respiration profonde constituent une base essentielle dans les programmes de bien-être comme BellyOff, qui intègrent la respiration dans chaque session de 10 minutes.
+La respiration profonde transforme votre posture de façon remarquable, simplement en engageant les muscles profonds de votre core. Lorsque vous respirez profondément, votre diaphragme se contracte et descend, ce qui crée une stabilité naturelle dans votre abdomen et votre colonne vertébrale. Cette activation involontaire redresse votre dos, resserre votre sangle abdominale et crée un meilleur alignement du corps sans effort conscient. Pour les adultes à partir de 40 ans, cette transformation posturale réduit les douleurs dorsales et améliore la confiance visuelle. C'est pourquoi les techniques de respiration profonde constituent une base essentielle dans les programmes de bien-être comme BellyOff, qui intègrent la respiration dans chaque session de 10 minutes.
 
 ## Pourquoi votre posture s'effondre avec l'âge
 
@@ -38,7 +38,7 @@ Une meilleure posture change immédiatement votre apparence en rapprochant votre
 
 ### Phase A : La respiration consciente
 
-La première phase se concentre sur l'apprentissage d'une respiration diaphragmatique complète. Vous apprenez à respirer lentement par le nez, en sentant votre abdomen se gonfler plutôt que votre poitrine. Cette prise de conscience crée une connexion esprit-corps essentielle pour les changements durables. Les sessions courtes de 10 minutes rendent cette apprentissage accessible même pour les agendas chargés.
+La première phase se concentre sur l'apprentissage d'une respiration diaphragmatique complète. Vous apprenez à respirer lentement par le nez, en sentant votre abdomen se gonfler plutôt que votre poitrine. Cette prise de conscience crée une connexion esprit-corps essentielle pour les changements durables. Les sessions courtes de 10 minutes rendent cet apprentissage accessible même pour les agendas chargés.
 
 ### Phase B : L'intégration posturale
 
@@ -62,7 +62,7 @@ Asseyez-vous droit, placez une main sur votre poitrine et une sur votre abdomen.
 
 La meilleure façon d'intégrer la respiration profonde est à travers des séances structurées. Les 10 minutes quotidiennes de BellyOff combinent respiration, posture et mouvement pour des résultats optimaux. Pas besoin de longues séances, juste de la cohérence.
 
-## Résultats attendus et timeline
+## Résultats attendus et calendrier
 
 Après une semaine, vous remarquerez une meilleure posture au travail et moins de tension au cou. Après trois semaines, votre respiration deviendra naturellement profonde, même sans effort conscient. Après deux mois, vous constaterez une réduction visible de votre tour de taille et une meilleure confiance en vous. Ces changements s'accumulent progressivement, créant une transformation réelle et durable.
 

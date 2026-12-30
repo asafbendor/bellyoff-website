@@ -12,7 +12,7 @@ image_caption: "La respiración diafragmática despierta el core profundo desde 
 
 ## ¿Cómo la respiración diafragmática activa el núcleo profundo?
 
-La respiración diafragmática activa el núcleo profundo al involucrar directamente el diafragma, el músculo principal responsable de la respiración. Cuando respiras profundamente usando el diafragma en lugar del pecho, creas una presión intraabdominal que engancha automáticamente los músculos estabilizadores profundos, incluyendo el transverso abdominal. Este músculo es fundamental para la estabilidad del tronco y para reducir la barriga. La mayoría de personas mayores de 40 años respiran de forma superficial sin activar estos músculos cruciales, lo que resulta en un debilitamiento progresivo del core y acumulación de grasa abdominal.
+La respiración diafragmática activa el núcleo profundo al involucrar directamente el diafragma, el músculo principal responsable de la respiración. Cuando respiras profundamente usando el diafragma en lugar del pecho, creas una presión intraabdominal que activa automáticamente los músculos estabilizadores profundos, incluyendo el transverso abdominal. Este músculo es fundamental para la estabilidad del tronco y para reducir la barriga. La mayoría de personas mayores de 40 años respiran de forma superficial sin activar estos músculos cruciales, lo que resulta en un debilitamiento progresivo del core y acumulación de grasa abdominal.
 
 Con BellyOff, descubrirás cómo integrar esta respiración efectiva en tus 10 minutos diarios de entrenamiento, maximizando resultados sin necesidad de ejercicio intenso.
 
@@ -34,13 +34,13 @@ Después de los 40 años, experimentamos una pérdida progresiva de masa muscula
 
 ### El vínculo entre core débil y barriga abdominal
 
-Un core débil no solo afecta tu postura, sino que también impacta cómo se distribuye la grasa en tu cuerpo. Los músculos profundos del abdomen actúan como un corsé natural que sostiene los órganos internos y mantiene la forma del vientre. Cuando estos músculos están débiles, el abdomen se protuye hacia afuera, creando la apariencia de barriga incluso en personas que no tienen sobrepeso significativo.
+Un core débil no solo afecta tu postura, sino que también impacta cómo se distribuye la grasa en tu cuerpo. Los músculos profundos del abdomen actúan como un corsé natural que sostiene los órganos internos y mantiene la forma del vientre. Cuando estos músculos están débiles, el abdomen se protruye hacia afuera, creando la apariencia de barriga incluso en personas que no tienen sobrepeso significativo.
 
 ## Cómo la respiración diafragmática activa el transverso abdominal
 
 ### El mecanismo de activación
 
-Cuando inhalas profundamente a través del diafragma, el abdomen se expande y crea presión en la cavidad abdominal. Esta presión es un señal para que el transverso abdominal se contraiga reflexivamente para estabilizar el tronco. Es una activación involuntaria pero poderosa que ocurre cada vez que respiras correctamente. La exhalación lenta y controlada aumenta esta activación, especialmente si mantienes el abdomen liggeramente comprometido.
+Cuando inhalas profundamente a través del diafragma, el abdomen se expande y crea presión en la cavidad abdominal. Esta presión es una señal para que el transverso abdominal se contraiga de forma refleja para estabilizar el tronco. Es una activación involuntaria pero poderosa que ocurre cada vez que respiras correctamente. La exhalación lenta y controlada aumenta esta activación, especialmente si mantienes el abdomen ligeramente activado.
 
 ### Diferencia entre respiración pasiva y consciente
 
@@ -54,7 +54,7 @@ La Fase A de BellyOff se centra en establecer patrones de respiración diafragm�
 
 ### Fase B: Postura y estabilidad
 
-Una vez que dominas la respiración, la Fase B introduce movimientos simples de postura mientras mantienes la activación diafragmática. Tu postura mejora naturalmente cuando el core profundo está enganchado, y esta mejor alineación reduce la presión sobre la columna vertebral y facilita la reducción de la barriga.
+Una vez que dominas la respiración, la Fase B introduce movimientos simples de postura mientras mantienes la activación diafragmática. Tu postura mejora naturalmente cuando el core profundo está activado, y esta mejor alineación reduce la presión sobre la columna vertebral y facilita la reducción de la barriga.
 
 ### Fase C: Movimiento integrado
 
@@ -64,7 +64,7 @@ La Fase C combina la respiración diafragmática con movimientos funcionales dis
 
 ### Mejora de la postura y alineación
 
-La respiración diafragmática correcta fortalece naturalmente los músculos posturales. Descubrirás que te sientas más erguido, con los hombros relajados y la columna vertebral alineada. Esta mejoría en la postura no solo te ve más joven, sino que también reduce el dolor crónico de espalda.
+La respiración diafragmática correcta fortalece naturalmente los músculos posturales. Descubrirás que te sientas más erguido, con los hombros relajados y la columna vertebral alineada. Esta mejoría en la postura no solo te hace ver más joven, sino que también reduce el dolor crónico de espalda.
 
 ### Reducción del estrés y ansiedad
 
@@ -88,7 +88,7 @@ Con BellyOff, estas técnicas se integran automáticamente en tu rutina diaria d
 
 ## FAQ
 
-### ¿Cuánto tiempo tarda en sentir resultados?
+### ¿Cuánto tiempo se tarda en sentir resultados?
 
 La mayoría de usuarios reportan mejor postura y mayor energía después de 3 a 5 días de práctica consistente. Los cambios visibles en la reducción de barriga generalmente aparecen después de 4 a 6 semanas de seguimiento diario del programa BellyOff, dependiendo de tu punto de partida y estilo de vida.
 

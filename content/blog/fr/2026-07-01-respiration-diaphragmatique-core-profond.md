@@ -83,11 +83,11 @@ Beaucoup de personnes s'attendent à voir des résultats immédiats, mais le ren
 
 Après deux à trois semaines de pratique quotidienne avec BellyOff, vous remarquerez une meilleure posture et moins de fatigue en fin de journée. Après quatre à six semaines, votre tour de taille commence à diminuer naturellement. Après deux à trois mois, la transformation devient vraiment visible.
 
-Cette progression graduelle est importante car elle signifie que vous renforcer votre core de manière durable, sans blessure ou déception.
+Cette progression graduelle est importante car elle signifie que vous renforcez votre core de manière durable, sans blessure ou déception.
 
 ## FAQ
 
-### Peux-je pratiquer la respiration diaphragmatique n'importe quand, n'importe où ?
+### Puis-je pratiquer la respiration diaphragmatique n'importe quand, n'importe où ?
 
 Oui, absolument. La respiration diaphragmatique peut être pratiquée assis à votre bureau, debout à la gare, ou couché dans votre lit. Vous n'avez besoin d'aucun équipement. Même quelques minutes de respiration consciente tout au long de la journée s'additionnent et contribuent à l'activation de votre core.
 

@@ -66,7 +66,7 @@ Phase C bringt Bewegung und Dynamik. Diese Phase kombiniert alle bisherigen Erke
 
 - Dynamische Bewegungen beschleunigen den Fettabbau
 - Funktionale Übungen sind im Alltag unmittelbar anwendbar
-- Ihr Trainingsroutine wird abwechslungsreicher und motivierender
+- Ihre Trainingsroutine wird abwechslungsreicher und motivierender
 
 ## Woche 4: Konsolidierung und Ausblick
 

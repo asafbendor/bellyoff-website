@@ -63,7 +63,7 @@ These movements help release tension held in your shoulders, neck, and lower bac
 You don't need complex sequences. Here's a straightforward routine you can practice every evening:
 
 **Minutes 0-2: Settling and positioning**
-Sit or lie down in a comfortable, upright position. Notice your surroundings without judgment.
+Sit in a comfortable, upright position, or lie down. Notice your surroundings without judgment.
 
 **Minutes 2-5: Phase A breathing**
 Practice 4-4-6 breathing (inhale 4 counts, hold 4, exhale 6). Complete 6-8 full cycles.

@@ -17,7 +17,7 @@ La respiration consciente est l'une des méthodes les plus accessibles pour abai
 
 ## Comprendre le lien entre respiration et cortisol
 
-Lorsque vous êtes stressé ou anxieux, votre respiration devient rapide et superficielle. Ce pattern respiratoire envoie un signal à votre cerveau : vous êtes en danger. En réponse, votre corps libère du cortisol pour vous préparer à fuir ou combattre. Malheureusement, ce mécanisme d'adaptation, autrefois utile face aux menaces réelles, s'active aujourd'hui pour des préoccupations quotidiennes : emails, embouteillages, soucis financiers.
+Lorsque vous êtes stressé ou anxieux, votre respiration devient rapide et superficielle. Ce schéma respiratoire envoie un signal à votre cerveau : vous êtes en danger. En réponse, votre corps libère du cortisol pour vous préparer à fuir ou combattre. Malheureusement, ce mécanisme d'adaptation, autrefois utile face aux menaces réelles, s'active aujourd'hui pour des préoccupations quotidiennes : emails, embouteillages, soucis financiers.
 
 À 40 ans et plus, un cortisol chroniquement élevé favorise le stockage de graisse autour du ventre, ralentit le métabolisme et augmente la fatigue. C'est un cercle vicieux : le stress augmente le cortisol, le cortisol accentue l'anxiété, et vous vous retrouvez piégé dans cette boucle négative.
 
@@ -70,7 +70,7 @@ Pendant la journée, prenez des pauses pour corriger votre posture : redressez-v
 
 ## Phase C : Combiner respiration et mouvements légers
 
-La Phase C de BellyOff associe respiration consciente et mouvements doux pour ampifier la réduction du cortisol. Vous n'avez pas besoin de sport intensif : les mouvements légers, comme la marche, les étirements ou le yoga, associés à une respiration contrôlée, sont plus efficaces pour baisser le stress.
+La Phase C de BellyOff associe respiration consciente et mouvements doux pour amplifier la réduction du cortisol. Vous n'avez pas besoin de sport intensif : les mouvements légers, comme la marche, les étirements ou le yoga, associés à une respiration contrôlée, sont plus efficaces pour baisser le stress.
 
 Essayez cet exercice de 3 minutes :
 
@@ -84,9 +84,9 @@ Cette approche holistique, combinant respiration, posture et mouvement, est plus
 
 ## Moments clés pour pratiquer dans votre journée
 
-La cohérence est plus importante que l'intensité. Pratiquéz ces techniques aux moments où le cortisol pic naturellement :
+La régularité est plus importante que l'intensité. Pratiquez ces techniques aux moments où le cortisol atteint un pic naturellement :
 
-- Au réveil : 5 minutes de respiration abdominale pour commencer la journée en calme
+- Au réveil : 5 minutes de respiration abdominale pour commencer la journée dans le calme
 - Vers 11h : quand le stress s'accumule, une session 4-7-8
 - Vers 15h : le creux de l'énergie, un moment clé pour réinitialiser votre système nerveux
 - En fin d'après-midi : avant de quitter le travail, une respiration synchronisée avec une courte marche
@@ -97,7 +97,7 @@ Intégrer ces moments dans votre routine est plus facile avec une application gu
 
 ## Résultats attendus après 2-4 semaines
 
-La plupart des adultes constatent des changements après 14 jours de pratique régulière. Vous remarquerez probablement une meilleure gestion du stress, un sommeil plus profond et une réduction de la sensation de ballonnement. Après 4 semaines, beaucoup de participants rapportent une diminution visible de la graisse abdominale, car le cortisol baissé réduit le stockage viscéral.
+La plupart des adultes constatent des changements après 14 jours de pratique régulière. Vous remarquerez probablement une meilleure gestion du stress, un sommeil plus profond et une réduction de la sensation de ballonnement. Après 4 semaines, beaucoup de participants rapportent une diminution visible de la graisse abdominale, car la baisse du cortisol réduit le stockage viscéral.
 
 Ne vous découragez pas si vous ne sentez pas tout de suite les résultats : chaque corps répond au rythme qui lui est propre. La constance prime sur la perfection.
 
@@ -112,7 +112,7 @@ Vous pouvez pratiquer la respiration 4-7-8 jusqu'à 3 à 4 fois par jour, idéal
 
 La respiration consciente baisse le cortisol, ce qui réduit le stockage de graisse viscérale. Cependant, pour des résultats optimaux, combinez-la avec une alimentation équilibrée et les mouvements légers de la Phase C. Les 10 minutes quotidiennes de BellyOff combinent ces trois éléments pour un effet maximal.
 
-### À quel moment de la journée est-ce plus efficace de respirer ?
+### À quel moment de la journée est-ce le plus efficace de respirer ?
 
 Chaque moment a ses avantages. Le matin, la respiration abdominale vous aide à commencer sans stress. L'après-midi vers 15h, quand l'énergie baisse, la respiration 4-7-8 vous réinitialise. Le soir, elle prépare un sommeil meilleur. Idéalement, pratiquez à plusieurs moments pour maintenir un cortisol stable toute la journée.
 

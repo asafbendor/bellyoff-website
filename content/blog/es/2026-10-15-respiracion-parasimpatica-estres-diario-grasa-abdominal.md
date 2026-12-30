@@ -3,7 +3,7 @@ title: "¿Cómo reduce la respiración parasimpática el estrés diario y la gra
 date: "2026-10-15"
 lang: "es"
 category: "breathing"
-excerpt: "Respirar despacio, con una exhalación larga, cambia el sistema nervioso del modo estrés al modo recuperación. Repetida a lo largo del día, baja el cortisol, la hormona más ligada a la grasa abdominal después de los 40."
+excerpt: "Respirar despacio, con una exhalación larga, cambia el sistema nervioso del modo estrés al modo recuperación. Repetido a lo largo del día, baja el cortisol, la hormona más ligada a la grasa abdominal después de los 40."
 slug: "respiracion-parasimpatica-estres-diario-grasa-abdominal"
 image: "/blog/parasympathetic-breathing-stress-2.jpg"
 image_alt: "sistema nervioso parasimpático: una mujer sentada en un banco del parque con los ojos cerrados, exhalando despacio, árboles desenfocados detrás"
