@@ -1,6 +1,7 @@
 ---
 title: "Wie verändert sich der Stoffwechsel nach 40? Die wissenschaftlichen Fakten"
 date: "2026-08-21"
+updated: "2026-12-30"
 lang: "de"
 category: "metabolism"
 excerpt: "Nach 40 Jahren verlangsamt sich der Stoffwechsel durch den Verlust von Muskelmasse, hormonelle Veränderungen und eine reduzierte Zellaktivität - aber dieser Prozess lässt sich deutlich verlangsamen."

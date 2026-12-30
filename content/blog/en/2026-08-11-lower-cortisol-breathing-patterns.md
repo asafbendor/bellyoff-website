@@ -1,6 +1,7 @@
 ---
 title: "How to Lower Cortisol with Breathing Patterns: A Daily Guide for Adults 40+"
 date: "2026-08-11"
+updated: "2026-12-30"
 lang: "en"
 category: "breathing"
 excerpt: "Discover evidence-based breathing techniques that reduce stress hormones and belly fat throughout your day."

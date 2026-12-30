@@ -1,6 +1,7 @@
 ---
 title: "Comment le système lymphatique influence-t-il l'accumulation de graisse abdominale après 40 ans ?"
 date: "2026-07-05"
+updated: "2026-12-30"
 lang: "fr"
 category: "metabolism"
 excerpt: "Le système lymphatique joue un rôle clé dans l'élimination des toxines et la régulation du métabolisme. Après 40 ans, un système lymphatique ralenti peut contribuer à l'accumulation de graisse au niveau du ventre."

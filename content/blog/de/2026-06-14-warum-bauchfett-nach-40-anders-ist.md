@@ -1,6 +1,7 @@
 ---
 title: "Warum Bauchfett nach 40 anders ist (und was wirklich hilft)"
 date: "2026-06-14"
+updated: "2026-12-30"
 lang: "de"
 category: "metabolism"
 excerpt: "Nach 40 ist Bauchfett kein Kalorienproblem - es ist ein Cortisol-, Haltungs- und Hormonproblem. Das sagt die Wissenschaft, und das funktioniert wirklich."

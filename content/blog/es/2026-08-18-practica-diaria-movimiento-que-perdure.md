@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo crear una práctica diaria de movimiento que perdure?"
 date: "2026-08-18"
+updated: "2026-12-30"
 lang: "es"
 category: "mindset"
 excerpt: "Descubre los secretos para establecer una rutina de ejercicio consistente que se adapte a tu vida y te mantenga motivado a largo plazo."

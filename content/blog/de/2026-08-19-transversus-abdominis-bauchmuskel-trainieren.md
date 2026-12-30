@@ -1,6 +1,7 @@
 ---
 title: "Wie trainiere ich den Transversus abdominis für einen flacheren Bauch?"
 date: "2026-08-19"
+updated: "2026-12-30"
 lang: "de"
 category: "breathing"
 excerpt: "Der Transversus abdominis ist der tiefste Bauchmuskel und wirkt wie ein natürliches Korsett. Die meisten Bauchtrainingsprogramme ignorieren ihn, obwohl gezielte Übungen und richtige Atmung diesen Muskel aktivieren und den Bauch sichtbar straffen können."

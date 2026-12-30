@@ -1,6 +1,7 @@
 ---
 title: "Wie anteriore Beckenkippung zu Bauchvorwölbung führt: Die posturale Verbindung"
 date: "2026-07-29"
+updated: "2026-12-30"
 lang: "de"
 category: "posture"
 excerpt: "Anteriore Beckenkippung ist eine häufige Haltungsstörung, die den Bauch unnötig hervortreten lässt. Durch die Korrektur dieser Beckenhaltung können Menschen über 40 ihre Bauchkontur verbessern und ihre Kernstabilität erhöhen."

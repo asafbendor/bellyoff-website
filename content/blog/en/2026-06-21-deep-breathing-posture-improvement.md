@@ -1,6 +1,7 @@
 ---
 title: "How Does Deep Breathing Improve Your Posture Without Conscious Effort?"
 date: "2026-06-21"
+updated: "2026-12-30"
 lang: "en"
 category: "breathing"
 excerpt: "Deep breathing naturally lengthens your spine, engages core muscles, and realigns your shoulders by filling your lungs fully and activating stabilizing muscles you don't typically use during shallow breathing."

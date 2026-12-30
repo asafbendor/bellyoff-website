@@ -1,6 +1,7 @@
 ---
 title: "Comment réduire le cortisol par des techniques de respiration simples ?"
 date: "2026-07-12"
+updated: "2026-12-30"
 lang: "fr"
 category: "breathing"
 excerpt: "Découvrez comment maîtriser votre respiration pour abaisser naturellement votre cortisol et réduire le stress viscéral, même à 40 ans et plus."

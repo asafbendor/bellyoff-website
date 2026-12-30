@@ -1,6 +1,7 @@
 ---
 title: "Somatic Movement vs High-Intensity Exercise: Which Works Better for Belly Reduction After 40?"
 date: "2026-08-01"
+updated: "2026-12-30"
 lang: "en"
 category: "movement"
 excerpt: "For adults over 40, somatic movement and high-intensity exercise offer different paths to belly reduction. Discover which approach - or combination - works best for your body."

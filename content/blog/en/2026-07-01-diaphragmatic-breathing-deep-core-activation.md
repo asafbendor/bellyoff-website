@@ -1,6 +1,7 @@
 ---
 title: "How Does Diaphragmatic Breathing Activate Your Deep Core?"
 date: "2026-07-01"
+updated: "2026-12-30"
 lang: "en"
 category: "breathing"
 excerpt: "Diaphragmatic breathing engages your deepest abdominal muscles by creating internal pressure and movement that strengthens the core from the inside out, making it essential for effective belly reduction after 40."

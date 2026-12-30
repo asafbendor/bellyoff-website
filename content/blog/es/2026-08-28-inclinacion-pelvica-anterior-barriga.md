@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo causa la inclinación pélvica anterior una protrusión abdominal?"
 date: "2026-08-28"
+updated: "2026-12-30"
 lang: "es"
 category: "posture"
 excerpt: "La inclinación pélvica anterior es una postura donde la pelvis se inclina hacia adelante, lo que empuja automáticamente el abdomen hacia afuera. Esta posición común en adultos mayores de 40 años causa que el vientre se vea más prominente, aunque no haya ganancia de peso."

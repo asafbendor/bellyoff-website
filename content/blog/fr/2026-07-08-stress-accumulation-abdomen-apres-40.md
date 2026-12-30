@@ -1,6 +1,7 @@
 ---
 title: "Comment le stress s'accumule dans l'abdomen après 40 ans ?"
 date: "2026-07-08"
+updated: "2026-12-30"
 lang: "fr"
 category: "mindset"
 excerpt: "Après 40 ans, le stress se loge particulièrement dans la région abdominale en raison de changements hormonaux et d'une réponse du cortisol qui favorise le stockage des graisses viscérales."

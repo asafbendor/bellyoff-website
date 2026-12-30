@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo activar el transverso abdominal sin hacer abdominales?"
 date: "2026-07-04"
+updated: "2026-12-30"
 lang: "es"
 category: "breathing"
 excerpt: "El transverso abdominal es el músculo profundo que sostiene tu vientre. Aprende técnicas de respiración y movimiento simples para activarlo sin crunches tradicionales."

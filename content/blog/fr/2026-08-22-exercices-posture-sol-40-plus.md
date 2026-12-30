@@ -1,6 +1,7 @@
 ---
 title: "Comment pratiquer des exercices de posture au sol sécuritaires après 40 ans ?"
 date: "2026-08-22"
+updated: "2026-12-30"
 lang: "fr"
 category: "posture"
 excerpt: "Les exercices de posture au sol adaptés aux adultes de 40+ combinent stabilité, sécurité et efficacité pour renforcer le core et réduire la tension abdominale."

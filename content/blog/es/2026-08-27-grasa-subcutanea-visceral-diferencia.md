@@ -1,6 +1,7 @@
 ---
 title: "¿Cuál es la diferencia entre grasa subcutánea y visceral en el abdomen?"
 date: "2026-08-27"
+updated: "2026-12-30"
 lang: "es"
 category: "metabolism"
 excerpt: "La grasa subcutánea se encuentra bajo la piel, mientras que la grasa visceral rodea los órganos internos. Comprender esta diferencia es clave para reducir eficazmente la grasa abdominal después de los 40."

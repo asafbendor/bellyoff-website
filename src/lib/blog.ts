@@ -13,6 +13,7 @@ export interface BlogPostMeta {
   slug: string;
   title: string;
   date: string;
+  updated?: string;
   lang: Lang;
   category: string;
   excerpt: string;
@@ -57,6 +58,7 @@ export function getBlogMeta(lang: Lang, slug: string): BlogPostMeta | null {
     slug,
     title: data.title ?? '',
     date: data.date ?? '',
+    updated: data.updated || undefined,
     lang: data.lang ?? lang,
     category: data.category ?? 'general',
     excerpt: data.excerpt ?? '',

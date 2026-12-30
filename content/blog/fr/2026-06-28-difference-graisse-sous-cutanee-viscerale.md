@@ -1,6 +1,7 @@
 ---
 title: "Quelle est la différence entre la graisse sous-cutanée et la graisse viscérale au niveau du ventre ?"
 date: "2026-06-28"
+updated: "2026-12-30"
 lang: "fr"
 category: "metabolism"
 excerpt: "Comprendre la différence entre ces deux types de graisse abdominale est essentiel pour adopter la bonne stratégie de fitness après 40 ans."

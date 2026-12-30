@@ -1,6 +1,7 @@
 ---
 title: "Comment la connexion esprit-corps influence-t-elle le stockage des graisses abdominales ?"
 date: "2026-08-23"
+updated: "2026-12-30"
 lang: "fr"
 category: "mindset"
 excerpt: "Le stress chronique et les pensées négatives activent des mécanismes hormonaux qui favorisent l'accumulation de graisse au niveau du ventre. En travaillant la connexion esprit-corps, on peut inverser ce processus naturellement."

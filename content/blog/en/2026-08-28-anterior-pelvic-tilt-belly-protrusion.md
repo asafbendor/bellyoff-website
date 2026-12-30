@@ -1,6 +1,7 @@
 ---
 title: "How Does Anterior Pelvic Tilt Cause Belly Protrusion?"
 date: "2026-08-28"
+updated: "2026-12-30"
 lang: "en"
 category: "posture"
 excerpt: "Anterior pelvic tilt pushes your belly forward by tilting your pelvis and exaggerating your lower spine curve, making your stomach appear larger even when your weight hasn't changed."

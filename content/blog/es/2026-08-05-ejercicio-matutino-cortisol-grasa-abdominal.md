@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo el ejercicio matutino ayuda a controlar el cortisol y reduce la grasa abdominal?"
 date: "2026-08-05"
+updated: "2026-12-30"
 lang: "es"
 category: "metabolism"
 excerpt: "El ejercicio matutino regula los niveles de cortisol, la hormona del estrés, lo que facilita la pérdida de grasa abdominal en adultos mayores de 40 años."

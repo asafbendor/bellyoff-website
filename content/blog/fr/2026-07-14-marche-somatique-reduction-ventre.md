@@ -1,6 +1,7 @@
 ---
 title: "Comment la marche somatique peut-elle réduire votre ventre après 40 ans ?"
 date: "2026-07-14"
+updated: "2026-12-30"
 lang: "fr"
 category: "movement"
 excerpt: "La marche somatique est une technique oubliée qui combine la conscience corporelle à la mobilité douce, permettant de réduire progressivement la graisse abdominale chez les adultes de 40 ans et plus."

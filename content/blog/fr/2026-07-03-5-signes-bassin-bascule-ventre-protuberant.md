@@ -1,6 +1,7 @@
 ---
 title: "Avez-vous un bassin basculé ? 5 signes qui expliquent votre ventre proéminent"
 date: "2026-07-03"
+updated: "2026-12-30"
 lang: "fr"
 category: "posture"
 excerpt: "Un bassin mal aligné crée une projection du ventre vers l'avant. Découvrez les 5 signes clés d'un bassin basculé et comment corriger cette posture."

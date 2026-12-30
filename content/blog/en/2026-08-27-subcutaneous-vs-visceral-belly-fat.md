@@ -1,6 +1,7 @@
 ---
 title: "What's the Difference Between Subcutaneous and Visceral Belly Fat?"
 date: "2026-08-27"
+updated: "2026-12-30"
 lang: "en"
 category: "metabolism"
 excerpt: "Not all belly fat is created equal. Understanding the difference between subcutaneous and visceral fat can help you target your efforts more effectively."

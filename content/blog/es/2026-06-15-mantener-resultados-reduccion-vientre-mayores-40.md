@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo mantener los resultados de la reducción de vientre después de los 40?"
 date: "2026-06-15"
+updated: "2026-12-30"
 lang: "es"
 category: "movement"
 excerpt: "Descubre estrategias comprobadas para mantener tus resultados de reducción abdominal a largo plazo y evitar que vuelvan los kilos perdidos."

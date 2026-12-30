@@ -1,6 +1,7 @@
 ---
 title: "Comment activer votre transverse abdominal sans faire de crunchs ?"
 date: "2026-09-02"
+updated: "2026-12-30"
 lang: "fr"
 category: "breathing"
 excerpt: "Découvrez comment renforcer votre transverse abdominal, ce muscle profond qui maintient votre ventre, en utilisant des techniques de respiration et de posture simples - sans un seul crunch."

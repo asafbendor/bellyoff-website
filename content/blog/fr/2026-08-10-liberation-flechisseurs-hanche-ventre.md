@@ -1,6 +1,7 @@
 ---
 title: "Comment la libération des fléchisseurs de la hanche réduit le ventre ?"
 date: "2026-08-10"
+updated: "2026-12-30"
 lang: "fr"
 category: "posture"
 excerpt: "La libération des fléchisseurs de la hanche améliore la posture, réduit la tension abdominale et facilite l'activation du transverse abdominal pour un ventre plus plat."

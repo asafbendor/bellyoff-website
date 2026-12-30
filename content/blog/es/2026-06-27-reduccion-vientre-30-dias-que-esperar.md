@@ -1,6 +1,7 @@
 ---
 title: "¿Qué esperar en tu reducción de vientre durante 30 días?"
 date: "2026-06-27"
+updated: "2026-12-30"
 lang: "es"
 category: "movement"
 excerpt: "Descubre cómo tu cuerpo cambia semana a semana durante un programa de 30 días de ejercicio enfocado en la reducción abdominal, con resultados progresivos y sostenibles."

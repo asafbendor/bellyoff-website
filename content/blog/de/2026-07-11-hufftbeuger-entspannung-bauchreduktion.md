@@ -1,6 +1,7 @@
 ---
 title: "Wie entspannt man die Hüftbeuger zur Bauchreduktion?"
 date: "2026-07-11"
+updated: "2026-12-30"
 lang: "de"
 category: "posture"
 excerpt: "Verspannte Hüftbeuger können zu einer nach vorne geneigten Körperhaltung führen, die den Bauch hervortreten lässt. Durch gezielte Dehnübungen entspannen Sie diese Muskelgruppe und verbessern gleichzeitig Ihre Körperhaltung."

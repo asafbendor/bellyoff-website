@@ -1,6 +1,7 @@
 ---
 title: "Comment le cortisol provoque l'accumulation de graisse abdominale après 40 ans ?"
 date: "2026-06-30"
+updated: "2026-12-30"
 lang: "fr"
 category: "metabolism"
 excerpt: "Après 40 ans, le cortisol - l'hormone du stress - s'accumule plus facilement autour du ventre. Découvrez pourquoi et comment retrouver un ventre plus plat."

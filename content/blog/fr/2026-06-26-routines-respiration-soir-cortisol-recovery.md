@@ -1,6 +1,7 @@
 ---
 title: "Comment utiliser les routines de respiration du soir pour réduire le cortisol ?"
 date: "2026-06-26"
+updated: "2026-12-30"
 lang: "fr"
 category: "breathing"
 excerpt: "Les routines de respiration du soir aident à réduire le cortisol en activant le système nerveux parasympathique. Découvrez comment intégrer ces techniques simples à votre soirée pour favoriser la récupération et réduire le ventre."

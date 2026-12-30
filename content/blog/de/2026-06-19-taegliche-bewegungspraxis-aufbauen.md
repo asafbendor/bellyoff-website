@@ -1,6 +1,7 @@
 ---
 title: "Wie baue ich eine tägliche Bewegungspraxis auf, die wirklich hält?"
 date: "2026-06-19"
+updated: "2026-12-30"
 lang: "de"
 category: "mindset"
 excerpt: "Eine nachhaltige Bewegungspraxis entsteht nicht durch Willenskraft allein, sondern durch kleine, bewusste Entscheidungen und die richtige Struktur. Hier sind die wichtigsten Strategien, um eine Routine zu schaffen, die im Alltag bleibt."

@@ -1,6 +1,7 @@
 ---
 title: "Wie funktioniert somatisches Gehen zur Bauchfettreduktion?"
 date: "2026-07-14"
+updated: "2026-12-30"
 lang: "de"
 category: "movement"
 excerpt: "Somatisches Gehen ist eine vergessene Technik, die Bewusstsein, Atmung und Bewegung verbindet und gezielt beim Bauchfettabbau hilft - besonders für Menschen über 40."

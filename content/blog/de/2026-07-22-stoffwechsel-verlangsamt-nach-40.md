@@ -1,6 +1,7 @@
 ---
 title: "Warum verlangsamt sich der Stoffwechsel nach 40 wirklich?"
 date: "2026-07-22"
+updated: "2026-12-30"
 lang: "de"
 category: "metabolism"
 excerpt: "Nach 40 Jahren verlangsamt sich der Stoffwechsel hauptsächlich durch den Verlust von Muskelmasse, sinkende Hormonproduktion und reduzierte körperliche Aktivität. Mit gezieltem Training und bewusster Ernährung lässt sich dieser natürliche Prozess deutlich verlangsamen."

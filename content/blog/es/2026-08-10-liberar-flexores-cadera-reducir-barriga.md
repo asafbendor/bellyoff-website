@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo liberar los flexores de cadera para reducir la barriga?"
 date: "2026-08-10"
+updated: "2026-12-30"
 lang: "es"
 category: "posture"
 excerpt: "Liberar los flexores de cadera tensos es una estrategia clave para reducir la barriga, mejorar la postura y activar el core profundo en adultos mayores de 40 años."

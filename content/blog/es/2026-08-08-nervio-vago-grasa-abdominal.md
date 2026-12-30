@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo activa el nervio vago la reducción de grasa abdominal?"
 date: "2026-08-08"
+updated: "2026-12-30"
 lang: "es"
 category: "breathing"
 excerpt: "El nervio vago controla funciones digestivas y metabólicas clave. Activarlo mediante técnicas de respiración específicas puede acelerar la pérdida de grasa abdominal en adultos mayores de 40 años."

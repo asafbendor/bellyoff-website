@@ -1,6 +1,7 @@
 ---
 title: "¿Por qué el estrés se acumula en el abdomen después de los 40?"
 date: "2026-07-08"
+updated: "2026-12-30"
 lang: "es"
 category: "mindset"
 excerpt: "Después de los 40 años, el estrés crónico provoca cambios hormonales que favorecen la acumulación de grasa abdominal. Entender este proceso es el primer paso para recuperar el control de tu salud."

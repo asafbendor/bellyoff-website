@@ -1,6 +1,7 @@
 ---
 title: "¿Por qué el transverso abdominal es el músculo clave para reducir la barriga que otros programas ignoran?"
 date: "2026-07-20"
+updated: "2026-12-30"
 lang: "es"
 category: "breathing"
 excerpt: "El transverso abdominal es el músculo más profundo del abdomen y es responsable de comprimir y sostener los órganos internos. Activarlo correctamente es fundamental para lograr una barriga plana y es el enfoque principal que muchos programas de ejercicio pasan por alto."

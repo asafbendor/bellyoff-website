@@ -1,6 +1,7 @@
 ---
 title: "Warum sammelt sich Stress nach 40 Jahren im Bauch an?"
 date: "2026-07-08"
+updated: "2026-12-30"
 lang: "de"
 category: "mindset"
 excerpt: "Nach dem 40. Lebensjahr reagiert der Körper anders auf Stress: Das Hormon Cortisol fördert Fetteinlagerung genau dort, wo wir sie am wenigsten möchten - im Bauchraum. Erfahren Sie, wie dieser biologische Prozess funktioniert und was Sie dagegen tun können."

@@ -1,6 +1,7 @@
 ---
 title: "How to Activate Your Transverse Abdominis Without Crunches"
 date: "2026-07-04"
+updated: "2026-12-30"
 lang: "en"
 category: "breathing"
 excerpt: "Discover how to engage your deepest abdominal muscle using breathing, posture, and gentle movement - no painful crunches required."

@@ -1,6 +1,7 @@
 ---
 title: "Comment construire une pratique quotidienne du mouvement qui dure ?"
 date: "2026-07-19"
+updated: "2026-12-30"
 lang: "fr"
 category: "mindset"
 excerpt: "Découvrez comment créer une habitude d'exercice durable en commençant petit, en alignant vos mouvements avec votre style de vie, et en utilisant des outils simples pour rester motivé."

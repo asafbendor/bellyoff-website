@@ -1,6 +1,7 @@
 ---
 title: "Por Qué la Grasa Abdominal Es Diferente Después de los 40 (y Qué Funciona Realmente)"
 date: "2026-06-14"
+updated: "2026-12-30"
 lang: "es"
 category: "metabolism"
 excerpt: "Después de los 40, la grasa abdominal no es principalmente un problema de calorías, sino de cortisol, postura y hormonas. Aquí está lo que dice la ciencia."

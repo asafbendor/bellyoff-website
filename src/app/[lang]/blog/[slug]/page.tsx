@@ -63,6 +63,7 @@ export default async function BlogPostPage({
     headline: post.title,
     description: post.excerpt,
     datePublished: post.date,
+    dateModified: post.updated || post.date,
     inLanguage: lang,
     mainEntityOfPage: `https://bellyoff.app/${lang}/blog/${slug}/`,
     // The post's photo as an ImageObject with its caption, so image search

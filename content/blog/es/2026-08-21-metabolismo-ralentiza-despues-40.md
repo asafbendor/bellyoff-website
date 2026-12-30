@@ -1,6 +1,7 @@
 ---
 title: "¿Qué ralentiza realmente el metabolismo después de los 40?"
 date: "2026-08-21"
+updated: "2026-12-30"
 lang: "es"
 category: "metabolism"
 excerpt: "Después de los 40 años, el metabolismo no simplemente \"se ralentiza\": cambia su composición muscular, la función hormonal y la capacidad de recuperación. Descubre qué cambios son reales y cómo adaptarse."

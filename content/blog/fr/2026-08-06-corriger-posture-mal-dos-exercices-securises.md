@@ -1,6 +1,7 @@
 ---
 title: "Comment corriger sa posture quand on a mal au dos ?"
 date: "2026-08-06"
+updated: "2026-12-30"
 lang: "fr"
 category: "posture"
 excerpt: "Découvrez des exercices de correction posturale sécuritaires, spécialement conçus pour les adultes de 40 ans et plus souffrant de douleurs dorsales."

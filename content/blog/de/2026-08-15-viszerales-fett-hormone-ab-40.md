@@ -1,6 +1,7 @@
 ---
 title: "Warum nimmt man ab 40 am Bauch zu? Die Wissenschaft von viszeralem Fett und Hormonwandel"
 date: "2026-08-15"
+updated: "2026-12-30"
 lang: "de"
 category: "metabolism"
 excerpt: "Nach dem 40. Lebensjahr verändert sich der Körper: Hormonelle Umbrüche fördern die Ansammlung von viszeralem Fett am Bauch. Erfahren Sie, wie diese biologischen Prozesse ablaufen und was Sie dagegen tun können."

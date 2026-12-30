@@ -1,6 +1,7 @@
 ---
 title: "Why Does Stress Accumulate in Your Belly After 40?"
 date: "2026-07-08"
+updated: "2026-12-30"
 lang: "en"
 category: "mindset"
 excerpt: "After 40, stress doesn't just affect your mood - it physically settles in your abdomen, triggering hormonal changes and stubborn fat storage that younger bodies resist more easily."

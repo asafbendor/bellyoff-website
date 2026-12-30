@@ -1,6 +1,7 @@
 ---
 title: "Viszerales oder subkutanes Bauchfett: Welche Unterschiede gibt es wirklich?"
 date: "2026-08-27"
+updated: "2026-12-30"
 lang: "de"
 category: "metabolism"
 excerpt: "Bauchfett ist nicht gleich Bauchfett. Erfahren Sie, warum viszerales Fett gefährlicher ist als subkutanes Fett und wie Sie gezielt beide Arten reduzieren können."

@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo activar el transverso abdominal sin hacer abdominales?"
 date: "2026-09-02"
+updated: "2026-12-30"
 lang: "es"
 category: "breathing"
 excerpt: "Descubre técnicas efectivas de respiración y movimiento para activar tu transverso abdominal, el músculo profundo clave para reducir la barriga después de los 40."

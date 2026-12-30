@@ -1,6 +1,7 @@
 ---
 title: "Wie beeinflusst die Geist-Körper-Verbindung die Bauchfetteinlagerung?"
 date: "2026-06-24"
+updated: "2026-12-30"
 lang: "de"
 category: "mindset"
 excerpt: "Stress, Schlaf und emotionale Zustände beeinflussen direkt, wie unser Körper Fett im Bauchbereich einlagert. Die Geist-Körper-Verbindung ist ein Schlüsselfaktor bei der Bauchfettreduktion."

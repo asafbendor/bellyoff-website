@@ -1,6 +1,7 @@
 ---
 title: "Comment la respiration profonde améliore votre posture sans effort ?"
 date: "2026-06-21"
+updated: "2026-12-30"
 lang: "fr"
 category: "breathing"
 excerpt: "La respiration profonde active naturellement vos muscles stabilisateurs, redressant votre colonne vertébrale et réduisant les tensions sans exercice supplémentaire."

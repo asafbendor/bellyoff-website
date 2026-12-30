@@ -1,6 +1,7 @@
 ---
 title: "Warum verschlimmert schlechter Schlaf die Bauchfetteinlagerung nach 40?"
 date: "2026-08-12"
+updated: "2026-12-30"
 lang: "de"
 category: "mindset"
 excerpt: "Schlechter Schlaf ist einer der verstecktesten Faktoren für Bauchfettansammlung ab 40. Wer nachts zu wenig oder schlecht schläft, regt den Cortisolspiegel an und verstärkt das Verlangen nach ungesunden Lebensmitteln."

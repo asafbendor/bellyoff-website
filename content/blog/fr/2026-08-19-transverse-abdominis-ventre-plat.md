@@ -1,6 +1,7 @@
 ---
 title: "Comment activer le transverse de l'abdomen pour un ventre plat : le muscle oublié par la plupart des programmes"
 date: "2026-08-19"
+updated: "2026-12-30"
 lang: "fr"
 category: "breathing"
 excerpt: "Le transverse de l'abdomen est le muscle profond qui maintient votre ventre rentré naturellement. Découvrez pourquoi il est essentiel pour réduire le tour de taille après 40 ans."

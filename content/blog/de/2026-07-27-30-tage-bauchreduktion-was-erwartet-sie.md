@@ -1,6 +1,7 @@
 ---
 title: "Was erwartet Sie in den ersten 30 Tagen einer Bauchreduktion?"
 date: "2026-07-27"
+updated: "2026-12-30"
 lang: "de"
 category: "movement"
 excerpt: "Erfahren Sie, welche Veränderungen Sie Woche für Woche beim gezielten Bauchtraining erwarten können und wie Sie mit BellyOff nachhaltige Ergebnisse erzielen."

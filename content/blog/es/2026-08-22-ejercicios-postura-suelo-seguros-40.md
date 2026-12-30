@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo hacer ejercicios de postura en el suelo seguros después de los 40?"
 date: "2026-08-22"
+updated: "2026-12-30"
 lang: "es"
 category: "posture"
 excerpt: "Los ejercicios de postura en el suelo son ideales para fortalecer la espalda y reducir la barriga en adultos mayores de 40 años, siempre que se realicen correctamente y con progresión gradual."

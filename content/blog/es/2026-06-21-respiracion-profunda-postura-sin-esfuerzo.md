@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo la respiración profunda cambia tu postura sin esfuerzo?"
 date: "2026-06-21"
+updated: "2026-12-30"
 lang: "es"
 category: "breathing"
 excerpt: "La respiración profunda realinea naturalmente la columna vertebral y los hombros, mejorando tu postura sin necesidad de ejercicios incómodos."

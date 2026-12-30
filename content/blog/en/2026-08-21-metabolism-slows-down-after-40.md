@@ -1,6 +1,7 @@
 ---
 title: "What Actually Slows Down in Your Metabolism After 40?"
 date: "2026-08-21"
+updated: "2026-12-30"
 lang: "en"
 category: "metabolism"
 excerpt: "Your metabolism doesn't simply \"slow down\" after 40 - specific physiological changes occur that make maintaining muscle and managing weight harder. Understanding these shifts helps you work with your body instead of against it."

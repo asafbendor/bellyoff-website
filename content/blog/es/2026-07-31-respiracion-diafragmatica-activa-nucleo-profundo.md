@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo la respiración diafragmática activa el núcleo profundo?"
 date: "2026-07-31"
+updated: "2026-12-30"
 lang: "es"
 category: "breathing"
 excerpt: "La respiración diafragmática es una técnica científicamente probada que activa los músculos profundos del abdomen, fortaleciendo el core y mejorando la postura sin necesidad de ejercicios intensos."

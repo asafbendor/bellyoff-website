@@ -1,6 +1,7 @@
 ---
 title: "Wie erkenne ich, ob meine Beckenschiefstellung meinen Bauch hervortreten lässt?"
 date: "2026-07-03"
+updated: "2026-12-30"
 lang: "de"
 category: "posture"
 excerpt: "Eine Beckenschiefstellung kann dazu führen, dass der Bauch stärker hervortritt, als er eigentlich sollte. Erfahren Sie, welche fünf Zeichen auf dieses weit verbreitete Haltungsproblem hindeuten."

@@ -1,6 +1,7 @@
 ---
 title: "Comment renforcer le transverse de l'abdomen pour un ventre plat ?"
 date: "2026-06-20"
+updated: "2026-12-30"
 lang: "fr"
 category: "breathing"
 excerpt: "Le transverse de l'abdomen est le muscle profond qui maintient naturellement votre ventre rentré. Découvrez pourquoi la plupart des programmes d'entraînement l'ignorent et comment BellyOff le cible en 10 minutes par jour."

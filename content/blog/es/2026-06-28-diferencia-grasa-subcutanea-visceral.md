@@ -1,6 +1,7 @@
 ---
 title: "¿Cuál es la diferencia entre la grasa subcutánea y visceral en el abdomen?"
 date: "2026-06-28"
+updated: "2026-12-30"
 lang: "es"
 category: "metabolism"
 excerpt: "Descubre por qué la grasa visceral es más peligrosa que la subcutánea y cómo reducir ambos tipos con ejercicio específico."

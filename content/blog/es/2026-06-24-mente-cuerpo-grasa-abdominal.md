@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo afecta el estrés mental al almacenamiento de grasa abdominal?"
 date: "2026-06-24"
+updated: "2026-12-30"
 lang: "es"
 category: "mindset"
 excerpt: "La conexión entre la mente y el cuerpo es más fuerte de lo que imaginas. El estrés crónico dispara la producción de cortisol, una hormona que favorece la acumulación de grasa en el abdomen, especialmente después de los 40 años."

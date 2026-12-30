@@ -1,6 +1,7 @@
 ---
 title: "How Does Poor Sleep Increase Belly Fat After 40?"
 date: "2026-07-13"
+updated: "2026-12-30"
 lang: "en"
 category: "mindset"
 excerpt: "Sleep deprivation disrupts hormones that regulate hunger and fat storage, making it easier to gain belly fat after 40. Understanding this connection helps you tackle weight loss at the root."

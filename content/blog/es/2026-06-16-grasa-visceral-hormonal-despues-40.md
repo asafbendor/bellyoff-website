@@ -1,6 +1,7 @@
 ---
 title: "¿Por qué aumenta la grasa visceral después de los 40 y cómo controlarla?"
 date: "2026-06-16"
+updated: "2026-12-30"
 lang: "es"
 category: "metabolism"
 excerpt: "Después de los 40 años, el cuerpo experimenta cambios hormonales que favorecen la acumulación de grasa visceral. Entender esta ciencia es clave para recuperar el control de tu salud."

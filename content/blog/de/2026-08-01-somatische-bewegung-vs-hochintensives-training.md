@@ -1,6 +1,7 @@
 ---
 title: "Somatische Bewegung oder hochintensives Training: Was reduziert den Bauchspeck wirklich?"
 date: "2026-08-01"
+updated: "2026-12-30"
 lang: "de"
 category: "movement"
 excerpt: "Beide Trainingsarten können beim Abbau von Bauchfett helfen, aber somatische Bewegung bietet für Menschen über 40 oft nachhaltigere Ergebnisse mit weniger Verletzungsrisiko."

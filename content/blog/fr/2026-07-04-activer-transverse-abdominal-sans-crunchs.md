@@ -1,6 +1,7 @@
 ---
 title: "Comment activer votre transverse abdominal sans faire de crunchs ?"
 date: "2026-07-04"
+updated: "2026-12-30"
 lang: "fr"
 category: "breathing"
 excerpt: "Découvrez comment renforcer votre transverse abdominal, le muscle profond de la sangle abdominale, grâce à des techniques de respiration et de posture simples, sans crunchs ni mouvements violents."

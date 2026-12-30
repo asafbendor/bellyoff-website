@@ -1,6 +1,7 @@
 ---
 title: "Que se passe-t-il pendant 30 jours de réduction du ventre : à quoi s'attendre chaque semaine"
 date: "2026-06-27"
+updated: "2026-12-30"
 lang: "fr"
 category: "movement"
 excerpt: "Pendant 30 jours de réduction du ventre avec BellyOff, vous observerez des changements progressifs : respiration améliorée la semaine 1, posture renforcée la semaine 2, mouvements plus énergiques la semaine 3, et résultats visibles la semaine 4."

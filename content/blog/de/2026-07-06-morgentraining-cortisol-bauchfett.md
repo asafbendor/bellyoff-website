@@ -1,6 +1,7 @@
 ---
 title: "Wie beeinflusst Morgentraining den Cortisolspiegel?"
 date: "2026-07-06"
+updated: "2026-12-30"
 lang: "de"
 category: "metabolism"
 excerpt: "Morgentraining hilft, den Cortisolspiegel zu regulieren und Bauchfett gezielt abzubauen, besonders ab 40 Jahren."

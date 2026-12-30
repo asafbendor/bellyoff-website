@@ -1,6 +1,7 @@
 ---
 title: "¿Por qué se acumula el estrés en el abdomen después de los 40?"
 date: "2026-08-07"
+updated: "2026-12-30"
 lang: "es"
 category: "mindset"
 excerpt: "Después de los 40 años, el estrés crónico se deposita específicamente en la zona abdominal debido a cambios hormonales y patrones de respiración alterados. Entender este mecanismo es el primer paso para reducir la grasa visceral y recuperar tu bienestar."

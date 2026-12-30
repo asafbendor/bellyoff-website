@@ -1,6 +1,7 @@
 ---
 title: "Wie reduziert man Bauchvorwölbung im Sitzen am Schreibtisch?"
 date: "2026-07-25"
+updated: "2026-12-30"
 lang: "de"
 category: "posture"
 excerpt: "Die meisten Berufstätigen ab 40 Jahren sitzen täglich mehrere Stunden am Schreibtisch. Mit gezielten Haltungskorrekturen, Atemtechniken und regelmäßigen Bewegungspausen lässt sich Bauchvorwölbung deutlich reduzieren - auch während der Arbeitszeit."

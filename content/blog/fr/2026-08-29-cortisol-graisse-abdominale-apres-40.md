@@ -1,6 +1,7 @@
 ---
 title: "Comment le cortisol crée-t-il de la graisse abdominale après 40 ans ?"
 date: "2026-08-29"
+updated: "2026-12-30"
 lang: "fr"
 category: "metabolism"
 excerpt: "Le cortisol, l'hormone du stress, favorise l'accumulation de graisse au niveau du ventre chez les adultes de 40 ans et plus. Découvrez comment réduire ce phénomène naturellement."

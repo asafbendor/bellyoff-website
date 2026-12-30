@@ -1,6 +1,7 @@
 ---
 title: "Comment le cortisol favorise l'accumulation de graisse abdominale après 40 ans ?"
 date: "2026-07-30"
+updated: "2026-12-30"
 lang: "fr"
 category: "metabolism"
 excerpt: "Le cortisol, l'hormone du stress, stimule le stockage des graisses au niveau du ventre après 40 ans. Découvrez comment réduire votre stress pour retrouver une silhouette plus fine."

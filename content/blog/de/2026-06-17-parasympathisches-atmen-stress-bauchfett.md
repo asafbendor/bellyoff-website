@@ -1,6 +1,7 @@
 ---
 title: "Wie funktioniert parasympathisches Atmen zum Stressabbau und zur Bauchfettreduktion?"
 date: "2026-06-17"
+updated: "2026-12-30"
 lang: "de"
 category: "breathing"
 excerpt: "Parasympathisches Atmen aktiviert das Nervensystem, das Stress abbaut und den Körper in einen Zustand versetzt, der Bauchfettabbau unterstützt."

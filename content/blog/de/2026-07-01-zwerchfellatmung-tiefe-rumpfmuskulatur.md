@@ -1,6 +1,7 @@
 ---
 title: "Wie aktiviert Zwerchfellatmung die tiefe Rumpfmuskulatur?"
 date: "2026-07-01"
+updated: "2026-12-30"
 lang: "de"
 category: "breathing"
 excerpt: "Zwerchfellatmung ist der Schlüssel zur Aktivierung der tiefen Bauchmuskulatur. Diese natürliche Atemtechnik stärkt den Core und reduziert Bauchfett gezielt."

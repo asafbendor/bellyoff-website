@@ -1,6 +1,7 @@
 ---
 title: "How to Do Floor-Based Posture Exercises Safely After 40"
 date: "2026-08-22"
+updated: "2026-12-30"
 lang: "en"
 category: "posture"
 excerpt: "Floor-based posture exercises strengthen your core and improve alignment without straining your joints. These gentle, effective movements are designed specifically for adults 40 and older."

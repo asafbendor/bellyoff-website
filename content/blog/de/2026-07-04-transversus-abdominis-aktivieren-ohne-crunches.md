@@ -1,6 +1,7 @@
 ---
 title: "Wie aktiviert man den Transversus abdominis ohne Crunches?"
 date: "2026-07-04"
+updated: "2026-12-30"
 lang: "de"
 category: "breathing"
 excerpt: "Der Transversus abdominis ist der tiefste Bauchmuskel und lässt sich am effektivsten durch gezielte Atemtechniken und Haltungsübungen aktivieren - ohne anstrengende Crunches."

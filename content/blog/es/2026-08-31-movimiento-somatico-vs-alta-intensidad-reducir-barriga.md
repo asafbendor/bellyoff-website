@@ -1,6 +1,7 @@
 ---
 title: "¿Movimiento somático o ejercicio de alta intensidad para reducir la barriga? ¿Cuál funciona mejor después de los 40?"
 date: "2026-08-31"
+updated: "2026-12-30"
 lang: "es"
 category: "movement"
 excerpt: "Descubre cuál enfoque es más efectivo para reducir grasa abdominal en adultos mayores de 40 años: el movimiento somático consciente o el entrenamiento de alta intensidad."

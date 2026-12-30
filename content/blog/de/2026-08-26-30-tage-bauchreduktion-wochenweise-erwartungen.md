@@ -1,6 +1,7 @@
 ---
 title: "Was kann ich in 30 Tagen bei täglichem Bauchtraining erwarten?"
 date: "2026-08-26"
+updated: "2026-12-30"
 lang: "de"
 category: "movement"
 excerpt: "In 30 Tagen kontinuierlichen Trainings mit BellyOff sehen Sie messbare Veränderungen: verbesserte Körperhaltung ab Woche 1, sichtbare Muskelaktivierung ab Woche 2, und deutliche Umfangsreduktion ab Woche 3."

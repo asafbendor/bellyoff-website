@@ -1,6 +1,7 @@
 ---
 title: "Why Does Stress Accumulate in Your Belly After 40?"
 date: "2026-08-07"
+updated: "2026-12-30"
 lang: "en"
 category: "mindset"
 excerpt: "After 40, your body stores stress differently, and the abdomen becomes a primary target for cortisol-driven fat accumulation. Understanding this shift is the first step to reclaiming your body."

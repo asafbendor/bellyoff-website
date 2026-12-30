@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo la respiración parasimpática reduce el estrés y la grasa abdominal?"
 date: "2026-06-17"
+updated: "2026-12-30"
 lang: "es"
 category: "breathing"
 excerpt: "La respiración parasimpática activa el sistema nervioso de descanso, reduce el cortisol y facilita la pérdida de grasa abdominal. Aprende técnicas simples que puedes practicar en 10 minutos diarios."

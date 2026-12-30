@@ -1,6 +1,7 @@
 ---
 title: "Comment maintenir les résultats de réduction du ventre après vos entraînements ?"
 date: "2026-06-15"
+updated: "2026-12-30"
 lang: "fr"
 category: "movement"
 excerpt: "Découvrez comment préserver les résultats obtenus grâce à vos efforts quotidiens de réduction du ventre. Nous partageons des stratégies éprouvées pour maintenir vos progrès à long terme."

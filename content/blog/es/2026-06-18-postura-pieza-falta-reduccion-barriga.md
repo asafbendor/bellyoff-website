@@ -1,6 +1,7 @@
 ---
 title: "¿Por qué la postura es la pieza que falta en los programas de reducción de barriga?"
 date: "2026-06-18"
+updated: "2026-12-30"
 lang: "es"
 category: "posture"
 excerpt: "La mayoría de programas para reducir la barriga se enfocan en dieta y ejercicio, pero ignoran un factor fundamental: la postura. Una postura correcta activa los músculos profundos del abdomen, mejora la digestión y transforma tu apariencia en minutos."

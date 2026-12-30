@@ -1,6 +1,7 @@
 ---
 title: "How to Build a Daily Movement Practice That Actually Sticks"
 date: "2026-08-18"
+updated: "2026-12-30"
 lang: "en"
 category: "mindset"
 excerpt: "Building a sustainable movement habit doesn't require willpower alone. By starting small, connecting practice to identity, and removing friction, anyone over 40 can create a routine that becomes as natural as brushing teeth."

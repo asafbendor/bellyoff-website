@@ -1,6 +1,7 @@
 ---
 title: "Comment réduire le cortisol par des techniques de respiration simples ?"
 date: "2026-08-11"
+updated: "2026-12-30"
 lang: "fr"
 category: "breathing"
 excerpt: "Découvrez comment maîtriser votre respiration pour abaisser naturellement votre cortisol, diminuer le stress viscéral et retrouver un ventre plus plat."

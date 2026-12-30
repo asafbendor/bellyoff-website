@@ -1,6 +1,7 @@
 ---
 title: "Comment créer une habitude d'activité physique quotidienne qui dure vraiment ?"
 date: "2026-06-19"
+updated: "2026-12-30"
 lang: "fr"
 category: "mindset"
 excerpt: "Découvrez comment construire une pratique de mouvement durable en 10 minutes par jour, même si vous avez plus de 40 ans et une vie chargée."

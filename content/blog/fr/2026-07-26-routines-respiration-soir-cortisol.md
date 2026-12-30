@@ -1,6 +1,7 @@
 ---
 title: "Comment utiliser les routines de respiration du soir pour réguler le cortisol ?"
 date: "2026-07-26"
+updated: "2026-12-30"
 lang: "fr"
 category: "breathing"
 excerpt: "Les routines de respiration du soir aident à réduire le cortisol, l'hormone du stress, en activant le système nerveux parasympathique. Découvrez comment intégrer ces techniques simples à votre soirée."

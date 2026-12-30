@@ -1,6 +1,7 @@
 ---
 title: "Wie beeinflusst das Lymphsystem die Bauchfettansammlung nach 40?"
 date: "2026-07-05"
+updated: "2026-12-30"
 lang: "de"
 category: "metabolism"
 excerpt: "Das Lymphsystem spielt eine zentrale Rolle bei der Fettverbrennung und dem Stoffwechsel. Nach dem 40. Lebensjahr verlangsamt sich die Lymphzirkulation, was zu Bauchfettansammlung führen kann - aber gezielte Bewegung und Atemtechniken können das ändern."

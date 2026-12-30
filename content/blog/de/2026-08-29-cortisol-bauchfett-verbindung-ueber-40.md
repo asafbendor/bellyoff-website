@@ -1,6 +1,7 @@
 ---
 title: "Wie beeinflusst Cortisol die Bauchfettanlagerung nach 40?"
 date: "2026-08-29"
+updated: "2026-12-30"
 lang: "de"
 category: "metabolism"
 excerpt: "Cortisol, das Stresshormon, ist einer der Hauptgründe, warum sich nach dem 40. Lebensjahr Bauchfett hartnäckiger ansammelt. Verstehen Sie den Zusammenhang und lernen Sie, damit umzugehen."

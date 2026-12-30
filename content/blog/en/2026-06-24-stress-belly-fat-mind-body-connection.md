@@ -1,6 +1,7 @@
 ---
 title: "How Does Stress Affect Belly Fat Storage in Adults Over 40?"
 date: "2026-06-24"
+updated: "2026-12-30"
 lang: "en"
 category: "mindset"
 excerpt: "Chronic stress triggers cortisol release, which drives fat storage around your midsection. Understanding this mind-body connection is key to sustainable belly reduction."

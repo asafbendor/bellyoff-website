@@ -1,6 +1,7 @@
 ---
 title: "Warum sammelt sich Bauchfett nach 40 an? Die Wissenschaft hinter Hormonen und Stoffwechsel"
 date: "2026-07-16"
+updated: "2026-12-30"
 lang: "de"
 category: "metabolism"
 excerpt: "Nach dem 40. Lebensjahr verändern sich Hormone und der Stoffwechsel - das führt zu vermehrtem Bauchfett. Verstehen Sie, warum das passiert und was Sie dagegen tun können."

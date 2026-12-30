@@ -1,6 +1,7 @@
 ---
 title: "Comment savoir si votre bassin basculé provoque l'arrondissement de votre ventre ?"
 date: "2026-08-02"
+updated: "2026-12-30"
 lang: "fr"
 category: "posture"
 excerpt: "Un bassin mal aligné peut être la raison cachée derrière votre ventre qui s'arrondit. Découvrez les 5 signes qui révèlent un problème de basculement pelvien."

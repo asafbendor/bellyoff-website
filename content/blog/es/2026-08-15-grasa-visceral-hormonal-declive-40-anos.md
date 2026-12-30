@@ -1,6 +1,7 @@
 ---
 title: "¿Por qué aumenta la grasa visceral después de los 40 años y cómo el declive hormonal lo acelera?"
 date: "2026-08-15"
+updated: "2026-12-30"
 lang: "es"
 category: "metabolism"
 excerpt: "Después de los 40 años, la combinación de menor producción hormonal y cambios metabólicos acelera la acumulación de grasa visceral, especialmente alrededor del abdomen. Comprender esta conexión es clave para recuperar el control de tu salud."

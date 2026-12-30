@@ -1,6 +1,7 @@
 ---
 title: "Comment le système lymphatique agit-il sur la graisse abdominale après 40 ans ?"
 date: "2026-09-04"
+updated: "2026-12-30"
 lang: "fr"
 category: "metabolism"
 excerpt: "Le système lymphatique évacue les déchets et le liquide des tissus, et il ralentit avec l'âge. Voici comment cela se traduit par un ventre plus gonflé après 40 ans, et ce qui le remet vraiment en mouvement."

@@ -1,6 +1,7 @@
 ---
 title: "Unterbauchfett oder Organfett: Welche Art von Bauchfett ist gefährlicher?"
 date: "2026-07-28"
+updated: "2026-12-30"
 lang: "de"
 category: "metabolism"
 excerpt: "Es gibt zwei Arten von Bauchfett mit sehr unterschiedlichen Auswirkungen auf die Gesundheit. Erfahren Sie, warum Organfett besonders problematisch ist und wie Sie gezielt dagegen vorgehen können."

@@ -1,6 +1,7 @@
 ---
 title: "Qu'est-ce qui ralentit vraiment le métabolisme après 40 ans ?"
 date: "2026-08-21"
+updated: "2026-12-30"
 lang: "fr"
 category: "metabolism"
 excerpt: "Le métabolisme ne ralentit pas simplement avec l'âge : c'est la perte musculaire, les changements hormonaux et les habitudes qui en sont responsables. Découvrez ce qui change réellement et comment adapter votre approche fitness."

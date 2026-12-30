@@ -1,6 +1,7 @@
 ---
 title: "¿Qué esperar en tu reducción de vientre en 30 días? Semana a semana"
 date: "2026-08-26"
+updated: "2026-12-30"
 lang: "es"
 category: "movement"
 excerpt: "Durante 30 días de entrenamiento consistente con BellyOff, verás cambios progresivos cada semana: desde mayor conciencia corporal hasta visibilidad de resultados físicos reales."

@@ -1,6 +1,7 @@
 ---
 title: "Comment réduire la protrusion du ventre en restant assis à un bureau ?"
 date: "2026-07-25"
+updated: "2026-12-30"
 lang: "fr"
 category: "posture"
 excerpt: "Découvrez comment améliorer votre posture au bureau et réduire la protrusion abdominale avec des exercices simples et des ajustements posturaux efficaces."

@@ -1,6 +1,7 @@
 ---
 title: "Comment la marche somatique peut-elle réduire votre ventre ?"
 date: "2026-08-13"
+updated: "2026-12-30"
 lang: "fr"
 category: "movement"
 excerpt: "La marche somatique est une pratique oubliée qui combine conscience corporelle et mouvement doux pour réduire la graisse abdominale chez les adultes de 40 ans et plus."

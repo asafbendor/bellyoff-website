@@ -1,6 +1,7 @@
 ---
 title: "Wie können abendliche Atemroutinen bei der Cortisol-Erholung helfen?"
 date: "2026-08-25"
+updated: "2026-12-30"
 lang: "de"
 category: "breathing"
 excerpt: "Abendliche Atemroutinen reduzieren Cortisol, senken Stress und fördern besseren Schlaf - ideal für alle über 40, die gezielt Bauchfett abbauen möchten."

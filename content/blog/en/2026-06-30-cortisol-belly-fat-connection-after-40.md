@@ -1,6 +1,7 @@
 ---
 title: "How Does Cortisol Cause Belly Fat After 40?"
 date: "2026-06-30"
+updated: "2026-12-30"
 lang: "en"
 category: "metabolism"
 excerpt: "Stress hormones like cortisol trigger visceral fat storage around your midsection, especially after 40. Understanding this connection helps you target the real cause of stubborn belly weight."

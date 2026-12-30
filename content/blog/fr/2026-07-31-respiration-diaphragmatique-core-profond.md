@@ -1,6 +1,7 @@
 ---
 title: "Comment la respiration diaphragmatique active-t-elle les muscles profonds ?"
 date: "2026-07-31"
+updated: "2026-12-30"
 lang: "fr"
 category: "breathing"
 excerpt: "La respiration diaphragmatique engage directement les muscles profonds de la sangle abdominale, notamment le transverse de l'abdomen, en créant une pression intra-abdominale contrôlée qui renforce naturellement votre corset musculaire."

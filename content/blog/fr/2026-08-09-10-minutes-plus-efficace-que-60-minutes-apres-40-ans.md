@@ -1,6 +1,7 @@
 ---
 title: "Pourquoi 10 minutes par jour sont plus efficaces que 60 minutes pour le corps après 40 ans ?"
 date: "2026-08-09"
+updated: "2026-12-30"
 lang: "fr"
 category: "movement"
 excerpt: "À 40 ans et plus, notre métabolisme change et notre récupération ralentit. Découvrez pourquoi les séances courtes et ciblées surpassent les longs entraînements pour réduire la graisse abdominale."

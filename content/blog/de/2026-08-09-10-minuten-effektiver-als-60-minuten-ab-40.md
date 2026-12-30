@@ -1,6 +1,7 @@
 ---
 title: "Warum 10 Minuten täglich effektiver sind als 60 Minuten für Menschen über 40"
 date: "2026-08-09"
+updated: "2026-12-30"
 lang: "de"
 category: "movement"
 excerpt: "Intensives Training über lange Zeit ist für den Körper ab 40 Jahren kontraproduktiv. Kurze, fokussierte Workouts mit gezielten Bewegungen zeigen bessere Ergebnisse für Bauchfettabbau und langfristige Erfolge."

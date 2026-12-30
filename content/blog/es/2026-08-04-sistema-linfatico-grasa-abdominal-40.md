@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo afecta el sistema linfático a la grasa abdominal después de los 40?"
 date: "2026-08-04"
+updated: "2026-12-30"
 lang: "es"
 category: "metabolism"
 excerpt: "El sistema linfático juega un papel crucial en la acumulación de grasa abdominal después de los 40. Descubre cómo activarlo para mejorar tu metabolismo y reducir la barriga."

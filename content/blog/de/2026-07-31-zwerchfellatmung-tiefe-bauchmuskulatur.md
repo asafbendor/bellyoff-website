@@ -1,6 +1,7 @@
 ---
 title: "Wie aktiviert Zwerchfellatmung die tiefe Bauchmuskulatur?"
 date: "2026-07-31"
+updated: "2026-12-30"
 lang: "de"
 category: "breathing"
 excerpt: "Zwerchfellatmung ist der Schlüssel zur Aktivierung deiner tiefsten Bauchmuskulatur. Durch bewusstes, tiefes Atmen aktivierst du den Transversus abdominis und stabilisierst deinen Kern auf natürliche Weise."

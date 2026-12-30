@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo saber si la inclinación pélvica está causando tu barriga abultada?"
 date: "2026-08-02"
+updated: "2026-12-30"
 lang: "es"
 category: "posture"
 excerpt: "La inclinación pélvica es uno de los factores posturales más ignorados que contribuye a un abdomen prominente. Descubre los 5 signos clave que indican que tu pelvis está desalineada y cómo corregirlo."

@@ -1,6 +1,7 @@
 ---
 title: "How to Build a Daily Movement Practice That Actually Sticks After 40"
 date: "2026-06-19"
+updated: "2026-12-30"
 lang: "en"
 category: "mindset"
 excerpt: "Building a sustainable daily movement habit requires starting small, removing friction, and understanding your personal motivation. Most people fail because they aim too high too fast, not because they lack discipline."

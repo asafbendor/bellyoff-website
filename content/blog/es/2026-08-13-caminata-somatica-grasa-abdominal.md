@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo reduce la caminata somática la grasa abdominal en mayores de 40?"
 date: "2026-08-13"
+updated: "2026-12-30"
 lang: "es"
 category: "movement"
 excerpt: "La caminata somática combina movimiento consciente con respiración profunda para activar los músculos estabilizadores del abdomen, reduciendo grasa visceral de forma natural y sostenible."

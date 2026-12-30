@@ -1,6 +1,7 @@
 ---
 title: "How to Release Hip Flexors for Better Posture and Belly Reduction"
 date: "2026-08-10"
+updated: "2026-12-30"
 lang: "en"
 category: "posture"
 excerpt: "Tight hip flexors pull your pelvis forward, creating a slouch and belly protrusion. Learning to release them properly can improve posture, reduce belly appearance, and enhance your core stability."

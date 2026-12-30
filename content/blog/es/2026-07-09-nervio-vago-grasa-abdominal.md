@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo activa el nervio vago la reducción de grasa abdominal?"
 date: "2026-07-09"
+updated: "2026-12-30"
 lang: "es"
 category: "breathing"
 excerpt: "El nervio vago es una estructura clave del sistema nervioso que regula el metabolismo, la digestión y la inflamación. Activarlo mediante técnicas específicas de respiración y movimiento puede acelerar la pérdida de grasa en la zona abdominal, especialmente después de los 40 años."

@@ -1,6 +1,7 @@
 ---
 title: "Comment réduire la protrusion abdominale en restant assis au bureau ?"
 date: "2026-06-25"
+updated: "2026-12-30"
 lang: "fr"
 category: "posture"
 excerpt: "Découvrez des techniques simples de posture et de respiration pour minimiser le ventre proéminent pendant vos heures de travail au bureau."

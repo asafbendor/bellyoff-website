@@ -1,6 +1,7 @@
 ---
 title: "Wie aktiviert der Vagusnerv den Fettabbau am Bauch?"
 date: "2026-07-09"
+updated: "2026-12-30"
 lang: "de"
 category: "breathing"
 excerpt: "Der Vagusnerv ist ein kraftvoller Regulator des Stoffwechsels und der Stressreaktion. Durch gezielte Atemtechniken und Bewegung können Sie diesen \"Ruhehormon-Schalter\" aktivieren und Bauchfett effizienter reduzieren."

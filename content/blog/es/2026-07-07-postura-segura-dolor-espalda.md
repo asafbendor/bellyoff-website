@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo corregir la postura de forma segura si tengo dolor de espalda?"
 date: "2026-07-07"
+updated: "2026-12-30"
 lang: "es"
 category: "posture"
 excerpt: "Descubre ejercicios de corrección postural diseñados específicamente para personas mayores de 40 años que experimentan dolor de espalda, sin riesgo de lesiones."

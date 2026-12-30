@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo usar rutinas de respiración nocturna para equilibrar los niveles de cortisol?"
 date: "2026-08-25"
+updated: "2026-12-30"
 lang: "es"
 category: "breathing"
 excerpt: "Las rutinas de respiración por la noche ayudan a reducir el cortisol y preparar el cuerpo para dormir profundamente, especialmente importante después de los 40 años cuando el estrés afecta más la acumulación de grasa abdominal."

@@ -1,6 +1,7 @@
 ---
 title: "Was ist der Unterschied zwischen subkutanem und viszeralem Bauchfett?"
 date: "2026-06-28"
+updated: "2026-12-30"
 lang: "de"
 category: "metabolism"
 excerpt: "Subkutanes Fett sitzt unter der Haut, während viszerales Fett um die inneren Organe liegt. Viszerales Fett ist metabolisch aktiver und birgt größere Gesundheitsrisiken."

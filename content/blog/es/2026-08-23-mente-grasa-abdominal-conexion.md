@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo afecta la mente al almacenamiento de grasa abdominal?"
 date: "2026-08-23"
+updated: "2026-12-30"
 lang: "es"
 category: "mindset"
 excerpt: "La conexión entre el estrés mental y la acumulación de grasa en el abdomen es más profunda de lo que muchos creen. Descubre cómo tu mente influye directamente en dónde y cómo tu cuerpo almacena grasa."

@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo reducir el cortisol con patrones de respiración durante el día?"
 date: "2026-07-12"
+updated: "2026-12-30"
 lang: "es"
 category: "breathing"
 excerpt: "Aprende técnicas de respiración científicamente comprobadas para bajar los niveles de cortisol y reducir la acumulación de grasa abdominal en adultos mayores de 40 años."

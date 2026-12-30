@@ -1,6 +1,7 @@
 ---
 title: "How to Reduce Belly Protrusion While Sitting at a Desk"
 date: "2026-06-25"
+updated: "2026-12-30"
 lang: "en"
 category: "posture"
 excerpt: "Desk work doesn't have to lead to belly protrusion. With proper posture, breathing techniques, and strategic movement breaks, you can reduce abdominal expansion and build a stronger core throughout your workday."

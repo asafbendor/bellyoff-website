@@ -1,6 +1,7 @@
 ---
 title: "Was erwartet Sie in 30 Tagen Bauchreduktion: Eine Woche-für-Woche-Anleitung"
 date: "2026-06-27"
+updated: "2026-12-30"
 lang: "de"
 category: "movement"
 excerpt: "In den ersten 30 Tagen regelmäßigen Trainings mit BellyOff können Sie konkrete Veränderungen in Ihrer Bauchregion, Ihrer Haltung und Ihrem Energieniveau erwarten. Jede Woche bringt neue Fortschritte."

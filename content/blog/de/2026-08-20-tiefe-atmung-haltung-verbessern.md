@@ -1,6 +1,7 @@
 ---
 title: "Wie tiefe Atmung deine Körperhaltung mühelos verbessert"
 date: "2026-08-20"
+updated: "2026-12-30"
 lang: "de"
 category: "breathing"
 excerpt: "Tiefe Atmung aktiviert deine Bauchmuskulatur und dehnt deine Wirbelsäule auf natürliche Weise, wodurch deine Haltung sich automatisch aufrichtet - ohne extra Trainingsaufwand."

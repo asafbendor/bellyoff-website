@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo crear una práctica diaria de movimiento que perdure?"
 date: "2026-07-19"
+updated: "2026-12-30"
 lang: "es"
 category: "mindset"
 excerpt: "Descubre las estrategias clave para establecer un hábito de ejercicio sostenible que se adapte a tu vida después de los 40."

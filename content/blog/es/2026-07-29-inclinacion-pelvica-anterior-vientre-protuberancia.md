@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo la inclinación pélvica anterior causa protuberancia abdominal?"
 date: "2026-07-29"
+updated: "2026-12-30"
 lang: "es"
 category: "posture"
 excerpt: "La inclinación pélvica anterior empuja los órganos internos hacia adelante, creando una apariencia de vientre prominente incluso sin exceso de grasa. Corregir la alineación pélvica es clave para reducir la protuberancia abdominal."

@@ -1,6 +1,7 @@
 ---
 title: "Wie wirkt sich Cortisol nach 40 auf Bauchfett aus?"
 date: "2026-07-30"
+updated: "2026-12-30"
 lang: "de"
 category: "metabolism"
 excerpt: "Cortisol ist ein Stresshormon, das nach dem 40. Lebensjahr vermehrt zu Bauchfettansammlung führt. Verstehen Sie die Verbindung und lernen Sie, wie Sie gegensteuern können."

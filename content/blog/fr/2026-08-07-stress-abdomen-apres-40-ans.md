@@ -1,6 +1,7 @@
 ---
 title: "Comment le stress s'accumule-t-il dans l'abdomen après 40 ans ?"
 date: "2026-08-07"
+updated: "2026-12-30"
 lang: "fr"
 category: "mindset"
 excerpt: "Après 40 ans, le stress crée une réaction hormonale qui favorise le stockage de graisse viscérale autour du ventre. Découvrez comment gérer cette accumulation naturelle."

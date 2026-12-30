@@ -1,6 +1,7 @@
 ---
 title: "Comment pratiquer des exercices de posture au sol sûrs après 40 ans ?"
 date: "2026-06-23"
+updated: "2026-12-30"
 lang: "fr"
 category: "posture"
 excerpt: "Les exercices de posture au sol sont parfaits pour renforcer votre ceinture abdominale et améliorer votre alignement. Découvrez des mouvements adaptés et sécuritaires pour votre corps à 40 ans et plus."

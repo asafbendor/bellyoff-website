@@ -1,6 +1,7 @@
 ---
 title: "Wie trainiere ich den Transversus abdominis für einen flacheren Bauch?"
 date: "2026-07-20"
+updated: "2026-12-30"
 lang: "de"
 category: "breathing"
 excerpt: "Der Transversus abdominis ist ein tiefer Bauchmuskel, den die meisten Fitnessprogramme ignorieren - aber gerade dieser Muskel ist entscheidend für einen flachen Bauch bei Menschen über 40."

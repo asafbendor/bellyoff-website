@@ -1,6 +1,7 @@
 ---
 title: "Comment la posture transforme votre programme de réduction du ventre ?"
 date: "2026-06-18"
+updated: "2026-12-30"
 lang: "fr"
 category: "posture"
 excerpt: "La posture est souvent négligée dans les programmes de réduction du ventre, mais elle joue un rôle crucial dans l'activation des muscles profonds et l'amélioration de votre silhouette."

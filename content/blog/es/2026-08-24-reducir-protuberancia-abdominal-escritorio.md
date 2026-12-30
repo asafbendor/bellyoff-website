@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo reducir la protuberancia abdominal mientras trabajas sentado en el escritorio?"
 date: "2026-08-24"
+updated: "2026-12-30"
 lang: "es"
 category: "posture"
 excerpt: "Reducir la protuberancia abdominal mientras estás sentado es posible mediante la corrección de la postura, ejercicios de respiración consciente y movimiento regular durante el día laboral."

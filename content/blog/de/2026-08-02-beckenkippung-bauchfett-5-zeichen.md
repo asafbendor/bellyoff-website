@@ -1,6 +1,7 @@
 ---
 title: "Wie erkennst du, dass deine Beckenkippung deinen Bauch verursacht?"
 date: "2026-08-02"
+updated: "2026-12-30"
 lang: "de"
 category: "posture"
 excerpt: "Eine fehlerhafte Beckenkippung ist einer der Hauptgründe, warum der Bauch auch bei trainierenden Menschen über 40 hervorsteht. Erfahre, wie du die 5 Warnsignale erkennst."

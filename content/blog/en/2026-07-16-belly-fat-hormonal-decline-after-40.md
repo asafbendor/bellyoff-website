@@ -1,6 +1,7 @@
 ---
 title: "Why Does Belly Fat Increase After 40? The Hormonal Science Explained"
 date: "2026-07-16"
+updated: "2026-12-30"
 lang: "en"
 category: "metabolism"
 excerpt: "After 40, hormonal shifts naturally redirect fat storage toward the belly. Understanding visceral fat and hormonal decline helps you take control of your health with targeted strategies."

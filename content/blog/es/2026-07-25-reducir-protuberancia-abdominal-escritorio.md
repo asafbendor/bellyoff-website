@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo reducir la protuberancia abdominal mientras trabajas sentado en el escritorio?"
 date: "2026-07-25"
+updated: "2026-12-30"
 lang: "es"
 category: "posture"
 excerpt: "Pasar horas sentado en el escritorio puede aumentar la protuberancia abdominal, pero existen estrategias simples de postura y movimiento que puedes aplicar durante tu jornada laboral para combatirla."

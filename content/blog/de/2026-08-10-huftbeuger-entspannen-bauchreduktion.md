@@ -1,6 +1,7 @@
 ---
 title: "Wie lockert man die Hüftbeuger, um den Bauch zu reduzieren?"
 date: "2026-08-10"
+updated: "2026-12-30"
 lang: "de"
 category: "posture"
 excerpt: "Verspannte Hüftbeuger drücken das Becken nach vorne und lassen den Bauch hervortreten. Durch gezielte Dehnübungen können Sie diese Muskeln entspannen und eine bessere Körperhaltung erreichen."

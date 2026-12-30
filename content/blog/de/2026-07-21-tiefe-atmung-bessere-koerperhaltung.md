@@ -1,6 +1,7 @@
 ---
 title: "Wie tiefe Atemzüge Ihre Körperhaltung ohne Anstrengung verbessern"
 date: "2026-07-21"
+updated: "2026-12-30"
 lang: "de"
 category: "breathing"
 excerpt: "Tiefe Atmung aktiviert automatisch die tiefen Bauchmuskelgruppen und unterstützt eine aufrechte Körperhaltung - ohne dass Sie bewusst Ihre Schultern zurückziehen müssen."

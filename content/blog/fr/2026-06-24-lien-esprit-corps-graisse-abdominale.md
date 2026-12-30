@@ -1,6 +1,7 @@
 ---
 title: "Comment le lien esprit-corps influence-t-il le stockage des graisses abdominales ?"
 date: "2026-06-24"
+updated: "2026-12-30"
 lang: "fr"
 category: "mindset"
 excerpt: "Le stress chronique et les pensées négatives activent des mécanismes hormonaux qui favorisent l'accumulation de graisse au niveau du ventre. Comprendre cette connexion est essentiel pour réduire efficacement votre tour de taille après 40 ans."

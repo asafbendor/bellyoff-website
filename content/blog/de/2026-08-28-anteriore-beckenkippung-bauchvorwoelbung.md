@@ -1,6 +1,7 @@
 ---
 title: "Wie anteriore Beckenkippung zu Bauchvorwölbung führt: Die versteckte Ursache"
 date: "2026-08-28"
+updated: "2026-12-30"
 lang: "de"
 category: "posture"
 excerpt: "Anteriore Beckenkippung ist eine häufige Fehlhaltung, bei der das Becken nach vorne kippt und den unteren Rücken übermäßig wölbt. Dies drückt die Bauchorgane nach vorne und erzeugt den Eindruck eines Bauches, selbst wenn wenig Körperfett vorhanden ist."

@@ -1,6 +1,7 @@
 ---
 title: "Wie verändert sich der Stoffwechsel nach 40 wirklich?"
 date: "2026-06-22"
+updated: "2026-12-30"
 lang: "de"
 category: "metabolism"
 excerpt: "Nach dem 40. Geburtstag verlangsamt sich der Stoffwechsel tatsächlich, aber nicht so dramatisch wie oft behauptet. Erfahren Sie, welche Faktoren wirklich eine Rolle spielen und wie Sie aktiv gegensteuern können."

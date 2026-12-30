@@ -1,6 +1,7 @@
 ---
 title: "How to Correct Your Posture When You Have Back Pain: Safe Exercises for Adults 40+"
 date: "2026-07-07"
+updated: "2026-12-30"
 lang: "en"
 category: "posture"
 excerpt: "Learn which posture correction exercises are safe for back pain, and how to strengthen your core without aggravating existing discomfort."

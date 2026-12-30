@@ -1,6 +1,7 @@
 ---
 title: "Comment le système lymphatique influence-t-il l'accumulation de graisse abdominale après 40 ans ?"
 date: "2026-08-04"
+updated: "2026-12-30"
 lang: "fr"
 category: "metabolism"
 excerpt: "Le système lymphatique joue un rôle crucial dans l'élimination des toxines et des graisses. Après 40 ans, un système lymphatique moins actif contribue à l'accumulation de graisse abdominale, mais des exercices ciblés peuvent relancer ce processus."

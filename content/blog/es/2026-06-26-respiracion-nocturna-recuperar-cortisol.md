@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo usar rutinas de respiración nocturna para recuperar el equilibrio del cortisol?"
 date: "2026-06-26"
+updated: "2026-12-30"
 lang: "es"
 category: "breathing"
 excerpt: "Las rutinas de respiración vespertina reducen los niveles de cortisol, el estrés acumulado del día y favorecen la recuperación metabólica necesaria para la reducción de grasa abdominal en adultos mayores de 40 años."

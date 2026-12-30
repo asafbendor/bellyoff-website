@@ -1,6 +1,7 @@
 ---
 title: "Wie aktiviert man den Vagusnerv zur Reduktion von Bauchfett?"
 date: "2026-08-08"
+updated: "2026-12-30"
 lang: "de"
 category: "breathing"
 excerpt: "Der Vagusnerv spielt eine Schlüsselrolle bei der Bauchfettreduktion, indem er den Stress reduziert und die Verdauung verbessert. Durch gezielte Atemtechniken und Bewegung können Sie diesen wichtigen Nerv aktivieren."

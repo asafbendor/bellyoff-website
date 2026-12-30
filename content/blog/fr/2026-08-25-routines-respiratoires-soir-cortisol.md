@@ -1,6 +1,7 @@
 ---
 title: "Comment utiliser les routines respiratoires du soir pour réduire le cortisol ?"
 date: "2026-08-25"
+updated: "2026-12-30"
 lang: "fr"
 category: "breathing"
 excerpt: "Les routines respiratoires du soir aident à réduire le cortisol en activant le système nerveux parasympathique, favorisant la récupération et le bien-être digestif avant le coucher."

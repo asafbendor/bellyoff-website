@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo afecta el sistema linfático a la grasa abdominal después de los 40?"
 date: "2026-07-05"
+updated: "2026-12-30"
 lang: "es"
 category: "metabolism"
 excerpt: "El sistema linfático juega un papel crucial en la eliminación de toxinas y grasas después de los 40. Un sistema linfático lento contribuye a la acumulación de grasa abdominal y a la hinchazón."

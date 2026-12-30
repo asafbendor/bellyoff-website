@@ -1,6 +1,7 @@
 ---
 title: "Somatische Bewegung oder hochintensives Training: Was hilft besser gegen Bauchfett?"
 date: "2026-07-02"
+updated: "2026-12-30"
 lang: "de"
 category: "movement"
 excerpt: "Für Menschen über 40 ist somatische Bewegung oft effektiver gegen Bauchfett als hochintensives Training, da sie weniger belastend ist und nachhaltige Ergebnisse liefert."

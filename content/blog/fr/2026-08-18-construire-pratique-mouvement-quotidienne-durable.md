@@ -1,6 +1,7 @@
 ---
 title: "Comment construire une pratique quotidienne du mouvement qui dure ?"
 date: "2026-08-18"
+updated: "2026-12-30"
 lang: "fr"
 category: "mindset"
 excerpt: "Découvrez comment établir une routine d'exercice durable en 10 minutes par jour pour réduire la graisse abdominale après 40 ans."

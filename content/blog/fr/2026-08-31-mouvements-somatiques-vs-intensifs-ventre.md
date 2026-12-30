@@ -1,6 +1,7 @@
 ---
 title: "Mouvements somatiques ou exercices intensifs : quelle approche choisir pour réduire le ventre ?"
 date: "2026-08-31"
+updated: "2026-12-30"
 lang: "fr"
 category: "movement"
 excerpt: "Les mouvements somatiques et les exercices intensifs offrent tous deux des bénéfices pour la réduction du ventre, mais ils fonctionnent différemment. Découvrez quelle approche convient le mieux à votre corps après 40 ans."

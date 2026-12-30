@@ -39,7 +39,7 @@ export function GET() {
       const image = meta.image
         ? `    <image:image>\n      <image:loc>${esc(BASE_URL + meta.image)}</image:loc>\n      <image:title>${esc(meta.title)}</image:title>\n      <image:caption>${esc(meta.imageCaption || meta.imageAlt || meta.title)}</image:caption>\n    </image:image>\n`
         : '';
-      urls.push(url(`${BASE_URL}/${lang}/blog/${meta.slug}/`, meta.date || today, 'monthly', '0.6', image));
+      urls.push(url(`${BASE_URL}/${lang}/blog/${meta.slug}/`, meta.updated || meta.date || today, 'monthly', '0.6', image));
     }
   }
 

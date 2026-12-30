@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo reduce la respiración parasimpática el estrés diario y la grasa abdominal?"
 date: "2026-10-15"
+updated: "2026-12-30"
 lang: "es"
 category: "breathing"
 excerpt: "Respirar despacio, con una exhalación larga, cambia el sistema nervioso del modo estrés al modo recuperación. Repetido a lo largo del día, baja el cortisol, la hormona más ligada a la grasa abdominal después de los 40."

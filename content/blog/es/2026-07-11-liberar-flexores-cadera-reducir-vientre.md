@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo liberar los flexores de cadera para reducir el vientre?"
 date: "2026-07-11"
+updated: "2026-12-30"
 lang: "es"
 category: "posture"
 excerpt: "Los flexores de cadera tensos contribuyen a la postura encorvada y la acumulación de grasa abdominal. Aprender a liberarlos es clave para mejorar tu postura y reducir el vientre de forma efectiva."

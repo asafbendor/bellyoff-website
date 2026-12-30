@@ -1,6 +1,7 @@
 ---
 title: "Comment la posture peut transformer votre programme de réduction du ventre ?"
 date: "2026-07-18"
+updated: "2026-12-30"
 lang: "fr"
 category: "posture"
 excerpt: "La posture est souvent négligée dans les programmes de perte de poids, mais elle joue un rôle crucial dans la réduction du ventre. Une mauvaise posture affaiblit les muscles abdominaux, favorise l'accumulation de graisse et sabote vos efforts de fitness."

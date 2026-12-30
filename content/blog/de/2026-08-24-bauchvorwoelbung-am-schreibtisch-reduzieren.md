@@ -1,6 +1,7 @@
 ---
 title: "Wie reduziert man Bauchvorwölbung im Sitzen am Schreibtisch?"
 date: "2026-08-24"
+updated: "2026-12-30"
 lang: "de"
 category: "posture"
 excerpt: "Die richtige Körperhaltung, gezieltes Atemtraining und regelmäßige Bewegungspausen sind die wichtigsten Strategien, um Bauchvorwölbung während der Schreibtischarbeit zu verringern."

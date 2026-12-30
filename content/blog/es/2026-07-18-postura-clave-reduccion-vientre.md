@@ -1,6 +1,7 @@
 ---
 title: "¿Por qué la postura es la pieza clave que falta en los programas de reducción de vientre?"
 date: "2026-07-18"
+updated: "2026-12-30"
 lang: "es"
 category: "posture"
 excerpt: "La postura correcta es fundamental para reducir el vientre, pero la mayoría de los programas la ignoran. Descubre cómo alinear tu cuerpo puede transformar tus resultados."

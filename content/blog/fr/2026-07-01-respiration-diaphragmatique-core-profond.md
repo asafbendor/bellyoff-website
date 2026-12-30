@@ -1,6 +1,7 @@
 ---
 title: "Comment la respiration diaphragmatique active-t-elle les muscles profonds de l'abdomen ?"
 date: "2026-07-01"
+updated: "2026-12-30"
 lang: "fr"
 category: "breathing"
 excerpt: "La respiration diaphragmatique engage directement le diaphragme et les muscles stabilisateurs profonds, créant une activation naturelle de la sangle abdominale sans effort excessif."

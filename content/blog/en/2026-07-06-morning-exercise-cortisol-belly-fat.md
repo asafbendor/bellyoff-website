@@ -1,6 +1,7 @@
 ---
 title: "How Does Morning Exercise Help Control Cortisol and Reduce Belly Fat?"
 date: "2026-07-06"
+updated: "2026-12-30"
 lang: "en"
 category: "metabolism"
 excerpt: "Morning workouts regulate your body's stress hormone cortisol, which directly impacts belly fat storage. Discover why timing matters for adults 40 and older."

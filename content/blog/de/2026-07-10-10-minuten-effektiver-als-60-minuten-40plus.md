@@ -1,6 +1,7 @@
 ---
 title: "Warum 10 Minuten effektiver sind als 60 Minuten für den Körper 40+"
 date: "2026-07-10"
+updated: "2026-12-30"
 lang: "de"
 category: "movement"
 excerpt: "Kurze, fokussierte Workouts passen besser zu den biologischen Veränderungen ab 40 und fördern gezielt den Fettabbau im Bauchbereich."

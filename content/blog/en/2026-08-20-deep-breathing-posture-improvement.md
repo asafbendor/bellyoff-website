@@ -1,6 +1,7 @@
 ---
 title: "How Does Deep Breathing Improve Your Posture Without Conscious Effort?"
 date: "2026-08-20"
+updated: "2026-12-30"
 lang: "en"
 category: "breathing"
 excerpt: "Deep breathing naturally elongates your spine and engages your core muscles, correcting slouching and improving posture automatically, even while you're sitting at your desk."

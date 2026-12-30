@@ -1,6 +1,7 @@
 ---
 title: "Wie beeinflusst das Lymphsystem die Bauchfettansammlung nach 40?"
 date: "2026-08-04"
+updated: "2026-12-30"
 lang: "de"
 category: "metabolism"
 excerpt: "Das Lymphsystem spielt eine wichtige Rolle bei der Stoffwechselgesundheit und kann beeinflussen, wie der Körper Fett speichert und abbaut, besonders ab Mitte 40."

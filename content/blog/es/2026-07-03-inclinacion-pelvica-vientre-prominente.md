@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo saber si tu inclinación pélvica está causando que tu vientre sobresalga?"
 date: "2026-07-03"
+updated: "2026-12-30"
 lang: "es"
 category: "posture"
 excerpt: "La inclinación pélvica anterior es una de las razones más comunes por las que el vientre parece más prominente, especialmente después de los 40 años. Reconocer los signos te ayudará a corregir tu postura y reducir la apariencia de barriga."

@@ -1,6 +1,7 @@
 ---
 title: "¿Cuáles son los mejores ejercicios de postura en el piso seguros para mayores de 40?"
 date: "2026-06-23"
+updated: "2026-12-30"
 lang: "es"
 category: "posture"
 excerpt: "Los ejercicios de postura en el piso son seguros y efectivos para personas mayores de 40 años, mejorando la alineación corporal y reduciendo el dolor de espalda mientras fortalecen el core."

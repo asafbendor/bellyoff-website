@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo activa la respiración diafragmática el core profundo?"
 date: "2026-07-01"
+updated: "2026-12-30"
 lang: "es"
 category: "breathing"
 excerpt: "La respiración diafragmática es la clave para activar los músculos abdominales profundos que sostienen el vientre y mejoran la postura."

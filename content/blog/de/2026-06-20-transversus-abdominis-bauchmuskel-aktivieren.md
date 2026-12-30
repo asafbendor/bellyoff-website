@@ -1,6 +1,7 @@
 ---
 title: "Wie aktiviere ich den Transversus abdominis? Der Muskel, den die meisten Programme übersehen"
 date: "2026-06-20"
+updated: "2026-12-30"
 lang: "de"
 category: "breathing"
 excerpt: "Der Transversus abdominis ist der tiefste Bauchmuskel und funktioniert wie ein natürliches Korsett. Die richtige Aktivierung durch gezieltes Atmen und kontrollierte Bewegungen hilft, den Bauch zu straffen - etwas, das viele Trainingsprogramme ignorieren."

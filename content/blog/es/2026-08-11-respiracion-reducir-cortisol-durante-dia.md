@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo reducir el cortisol con patrones de respiración durante el día?"
 date: "2026-08-11"
+updated: "2026-12-30"
 lang: "es"
 category: "breathing"
 excerpt: "Aprende técnicas de respiración simples que puedes practicar en cualquier momento para mantener los niveles de cortisol bajos y reducir la grasa abdominal."

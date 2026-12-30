@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo bajar el cortisol reduce la grasa abdominal después de los 40?"
 date: "2026-07-30"
+updated: "2026-12-30"
 lang: "es"
 category: "metabolism"
 excerpt: "El cortisol elevado tras los 40 años favorece el almacenamiento de grasa en el abdomen. Controlar el estrés mediante ejercicio y técnicas de respiración ayuda a normalizar esta hormona y reducir la barriga."

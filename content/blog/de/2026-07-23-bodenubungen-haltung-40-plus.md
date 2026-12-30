@@ -1,6 +1,7 @@
 ---
 title: "Wie führe ich sichere Bodenübungen für die Körperhaltung ab 40 Jahren durch?"
 date: "2026-07-23"
+updated: "2026-12-30"
 lang: "de"
 category: "posture"
 excerpt: "Bodengestützte Haltungsübungen sind ideal für Menschen über 40, da sie die Wirbelsäule stabilisieren, ohne übermäßige Belastung zu erzeugen. Mit den richtigen Techniken können diese Übungen täglich sicher durchgeführt werden."

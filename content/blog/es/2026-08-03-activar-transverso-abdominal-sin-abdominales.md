@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo activar el transverso abdominal sin hacer abdominales?"
 date: "2026-08-03"
+updated: "2026-12-30"
 lang: "es"
 category: "breathing"
 excerpt: "Aprende a activar tu transverso abdominal, el músculo más profundo del abdomen, mediante respiración consciente y ejercicios suaves sin necesidad de hacer abdominales tradicionales."

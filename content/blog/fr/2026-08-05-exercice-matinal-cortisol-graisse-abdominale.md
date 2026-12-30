@@ -1,6 +1,7 @@
 ---
 title: "Comment l'exercice matinal régule le cortisol et réduit la graisse abdominale ?"
 date: "2026-08-05"
+updated: "2026-12-30"
 lang: "fr"
 category: "metabolism"
 excerpt: "L'exercice matinal est l'une des stratégies les plus efficaces pour équilibrer le cortisol, l'hormone du stress. En vous entraînant le matin, vous maîtrisez les pics de cortisol naturels et favorisez une meilleure gestion du poids, particulièrement au niveau abdominal."

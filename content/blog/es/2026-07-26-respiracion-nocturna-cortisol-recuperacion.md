@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo usar rutinas de respiración nocturna para recuperarte del cortisol?"
 date: "2026-07-26"
+updated: "2026-12-30"
 lang: "es"
 category: "breathing"
 excerpt: "Las rutinas de respiración nocturna ayudan a reducir el cortisol y preparar el cuerpo para dormir mejor. Aprende técnicas simples que puedes hacer en 10 minutos antes de acostarte."

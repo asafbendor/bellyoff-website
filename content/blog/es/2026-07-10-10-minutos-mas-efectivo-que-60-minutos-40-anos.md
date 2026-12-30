@@ -1,6 +1,7 @@
 ---
 title: "¿Por qué 10 minutos es más efectivo que 60 minutos para el cuerpo después de los 40?"
 date: "2026-07-10"
+updated: "2026-12-30"
 lang: "es"
 category: "movement"
 excerpt: "Descubre por qué los entrenamientos cortos y enfocados funcionan mejor que las sesiones largas para reducir la grasa abdominal en adultos mayores de 40 años."

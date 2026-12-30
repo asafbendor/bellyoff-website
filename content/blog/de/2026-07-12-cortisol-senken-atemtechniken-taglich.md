@@ -1,6 +1,7 @@
 ---
 title: "Wie senken Sie Ihren Cortisol-Spiegel durch Atemtechniken während des Tages?"
 date: "2026-07-12"
+updated: "2026-12-30"
 lang: "de"
 category: "breathing"
 excerpt: "Einfache Atemtechniken können Ihren Cortisol-Spiegel deutlich senken und damit Bauchfett reduzieren - erfahren Sie, welche Atemweisen den ganzen Tag über wirken."

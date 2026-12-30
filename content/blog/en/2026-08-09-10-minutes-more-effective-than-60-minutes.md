@@ -1,6 +1,7 @@
 ---
 title: "Why Is 10 Minutes More Effective Than 60 Minutes for the 40+ Body?"
 date: "2026-08-09"
+updated: "2026-12-30"
 lang: "en"
 category: "movement"
 excerpt: "Short, focused workouts align better with how bodies over 40 respond to exercise. Learn why quality beats quantity when reducing belly fat."

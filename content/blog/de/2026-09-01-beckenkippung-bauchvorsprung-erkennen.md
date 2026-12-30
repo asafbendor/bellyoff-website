@@ -1,6 +1,7 @@
 ---
 title: "Wie erkenne ich, ob meine Beckenkippung meinen Bauch hervortreten lässt?"
 date: "2026-09-01"
+updated: "2026-12-30"
 lang: "de"
 category: "posture"
 excerpt: "Eine Beckenkippung nach vorne ist ein häufiger Haltungsfehler bei Erwachsenen über 40, der einen Bauchvorsprung verursachen kann. Wenn Sie diese fünf Warnsignale bei sich bemerken, könnte eine fehlerhafte Beckenhaltung das Problem sein."

@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo afecta el sueño deficiente a la grasa abdominal después de los 40?"
 date: "2026-08-12"
+updated: "2026-12-30"
 lang: "es"
 category: "mindset"
 excerpt: "El sueño insuficiente acelera la acumulación de grasa abdominal en adultos mayores de 40 años al alterar los niveles de cortisol e insulina. Descubre cómo mejorar tu descanso y reducir la grasa del vientre."

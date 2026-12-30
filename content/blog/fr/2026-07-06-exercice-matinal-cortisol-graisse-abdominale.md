@@ -1,6 +1,7 @@
 ---
 title: "Comment l'exercice matinal peut réguler votre cortisol et réduire la graisse abdominale ?"
 date: "2026-07-06"
+updated: "2026-12-30"
 lang: "fr"
 category: "metabolism"
 excerpt: "Découvrez pourquoi faire de l'exercice le matin est la clé pour équilibrer votre cortisol et transformer votre silhouette après 40 ans."

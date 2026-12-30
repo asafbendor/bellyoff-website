@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo activar el transverso abdominal para reducir vientre sin hacer crunches?"
 date: "2026-06-20"
+updated: "2026-12-30"
 lang: "es"
 category: "breathing"
 excerpt: "El transverso abdominal es el músculo más profundo del abdomen y clave para un vientre plano, pero la mayoría de programas de ejercicio lo ignoran. Descubre cómo activarlo correctamente."

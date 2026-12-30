@@ -1,6 +1,7 @@
 ---
 title: "Wie senken Atemübungen am Abend den Cortisol-Spiegel?"
 date: "2026-07-26"
+updated: "2026-12-30"
 lang: "de"
 category: "breathing"
 excerpt: "Abendliche Atemroutinen helfen dem Körper, nach einem stressigen Tag herunterzufahren und den Cortisol-Spiegel zu senken - ein wesentlicher Schritt für besseren Schlaf und Bauchfettabbau."

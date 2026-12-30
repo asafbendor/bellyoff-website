@@ -1,6 +1,7 @@
 ---
 title: "Wie aktivierst du deinen Transversus abdominis ohne Crunches?"
 date: "2026-08-03"
+updated: "2026-12-30"
 lang: "de"
 category: "breathing"
 excerpt: "Lerne, wie du deinen tiefsten Bauchmuskel gezielt aktivierst - ohne anstrengende Crunches und mit Methoden, die wirklich funktionieren."

@@ -1,6 +1,7 @@
 ---
 title: "Wie können Sie die Ergebnisse Ihrer Bauchreduktion langfristig halten?"
 date: "2026-06-15"
+updated: "2026-12-30"
 lang: "de"
 category: "movement"
 excerpt: "Erfahren Sie, wie Sie Ihre mühsam erreichten Ergebnisse beim Bauchtraining dauerhaft bewahren und welche täglichen Gewohnheiten den größten Unterschied machen."

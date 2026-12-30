@@ -1,6 +1,7 @@
 ---
 title: "Wie verändert tiefes Atmen deine Körperhaltung mühelos?"
 date: "2026-06-21"
+updated: "2026-12-30"
 lang: "de"
 category: "breathing"
 excerpt: "Tiefes Atmen aktiviert deine Rumpfmuskulatur und dehnt deine Wirbelsäule, wodurch sich deine Haltung automatisch aufrichtet - ohne dass du dich anstrengen musst."

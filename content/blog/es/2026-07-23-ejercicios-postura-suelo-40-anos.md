@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo realizar ejercicios de postura en el suelo seguros después de los 40?"
 date: "2026-07-23"
+updated: "2026-12-30"
 lang: "es"
 category: "posture"
 excerpt: "Los ejercicios de postura en el suelo son ideales para mayores de 40 años. Descubre cómo realizarlos de forma segura y efectiva para fortalecer tu core y reducir la grasa abdominal."

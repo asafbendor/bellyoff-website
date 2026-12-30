@@ -1,6 +1,7 @@
 ---
 title: "What Should You Expect in Your First 30 Days of Belly Reduction?"
 date: "2026-08-26"
+updated: "2026-12-30"
 lang: "en"
 category: "movement"
 excerpt: "A realistic week-by-week breakdown of belly reduction progress, from initial breathing work through visible changes, showing what typically happens when you commit to 10 minutes daily."

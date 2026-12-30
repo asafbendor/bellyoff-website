@@ -1,6 +1,7 @@
 ---
 title: "Wie korrigiere ich meine Körperhaltung sicher bei Rückenschmerzen?"
 date: "2026-08-06"
+updated: "2026-12-30"
 lang: "de"
 category: "posture"
 excerpt: "Sanfte Haltungskorrekturübungen können Rückenschmerzen lindern und die Wirbelsäule stabilisieren, besonders wenn sie mit richtiger Atemtechnik kombiniert werden."

@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo saber si tu inclinación pélvica está causando que tu vientre sobresalga?"
 date: "2026-09-01"
+updated: "2026-12-30"
 lang: "es"
 category: "posture"
 excerpt: "La inclinación pélvica anterior es una de las causas más comunes de protuberancia abdominal en adultos mayores de 40 años. Descubre cinco señales clave que indican que tu postura pélvica podría ser la culpable de tu barriga."

@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo afecta el estrés mental al almacenamiento de grasa abdominal?"
 date: "2026-07-24"
+updated: "2026-12-30"
 lang: "es"
 category: "mindset"
 excerpt: "El estrés crónico y la ansiedad disparan la producción de cortisol, una hormona que favorece la acumulación de grasa en el vientre. Comprender esta conexión mente-cuerpo es clave para reducir la grasa abdominal de forma efectiva."

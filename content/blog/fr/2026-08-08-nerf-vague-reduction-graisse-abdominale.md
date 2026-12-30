@@ -1,6 +1,7 @@
 ---
 title: "Comment le nerf vague aide-t-il à réduire la graisse abdominale ?"
 date: "2026-08-08"
+updated: "2026-12-30"
 lang: "fr"
 category: "breathing"
 excerpt: "Le nerf vague joue un rôle clé dans la digestion, le métabolisme et la gestion du stress. En l'activant par des techniques de respiration spécifiques, on peut réduire efficacement la graisse du ventre et améliorer sa santé globale après 40 ans."

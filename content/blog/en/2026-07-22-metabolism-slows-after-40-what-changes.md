@@ -1,6 +1,7 @@
 ---
 title: "What Actually Slows Down in Your Metabolism After 40?"
 date: "2026-07-22"
+updated: "2026-12-30"
 lang: "en"
 category: "metabolism"
 excerpt: "After 40, your metabolism doesn't just slow down randomly - specific changes in muscle, hormones, and cellular function actually shift how your body burns calories and stores fat."

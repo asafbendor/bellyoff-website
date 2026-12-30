@@ -1,6 +1,7 @@
 ---
 title: "¿Por qué aumenta la grasa visceral después de los 40 y cómo el cambio hormonal la acelera?"
 date: "2026-07-16"
+updated: "2026-12-30"
 lang: "es"
 category: "metabolism"
 excerpt: "Después de los 40, el cuerpo experimenta cambios hormonales que favorecen la acumulación de grasa visceral alrededor de los órganos internos, afectando la salud metabólica y aumentando riesgos cardiovasculares."

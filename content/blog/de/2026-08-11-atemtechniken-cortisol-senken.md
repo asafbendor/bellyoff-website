@@ -1,6 +1,7 @@
 ---
 title: "Wie senke ich meinen Cortisolspiegel durch richtige Atemtechniken?"
 date: "2026-08-11"
+updated: "2026-12-30"
 lang: "de"
 category: "breathing"
 excerpt: "Gezielte Atemtechniken sind eines der wirksamsten Werkzeuge, um den Cortisolspiegel zu senken und den Bauchspeck zu reduzieren. Mit einfachen, täglich anwendbaren Methoden können Sie Ihren Stress regulieren und Ihren Körper in einen entspannteren Zustand versetzen."

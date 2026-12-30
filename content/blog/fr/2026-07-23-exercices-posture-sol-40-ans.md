@@ -1,6 +1,7 @@
 ---
 title: "Comment pratiquer des exercices de posture au sol sécuritaires après 40 ans ?"
 date: "2026-07-23"
+updated: "2026-12-30"
 lang: "fr"
 category: "posture"
 excerpt: "Découvrez les exercices de posture au sol adaptés aux corps de plus de 40 ans, conçus pour renforcer votre sangle abdominale et améliorer votre alignement sans risque de blessure."

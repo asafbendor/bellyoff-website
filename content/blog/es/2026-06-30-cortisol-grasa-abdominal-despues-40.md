@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo afecta el cortisol la grasa abdominal después de los 40?"
 date: "2026-06-30"
+updated: "2026-12-30"
 lang: "es"
 category: "metabolism"
 excerpt: "El cortisol elevado es uno de los principales culpables del aumento de grasa abdominal en adultos mayores de 40. Descubre cómo controlar esta hormona del estrés para reducir la barriga."

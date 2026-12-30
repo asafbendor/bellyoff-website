@@ -1,6 +1,7 @@
 ---
 title: "Que se passe-t-il pendant 30 jours de réduction du ventre : à quoi s'attendre chaque semaine ?"
 date: "2026-07-27"
+updated: "2026-12-30"
 lang: "fr"
 category: "movement"
 excerpt: "Découvrez comment votre corps se transforme semaine après semaine avec un programme de réduction du ventre adapté aux adultes de 40 ans et plus."

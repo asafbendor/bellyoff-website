@@ -1,6 +1,7 @@
 ---
 title: "Wie beeinflusst Cortisol die Bauchfettanlagerung nach 40?"
 date: "2026-06-30"
+updated: "2026-12-30"
 lang: "de"
 category: "metabolism"
 excerpt: "Cortisol, das Stresshormon, fördert nach dem 40. Lebensjahr gezielt die Fetteinlagerung am Bauch. Verstehen Sie die Mechanismen und lernen Sie, wie Sie diesen Prozess umkehren können."

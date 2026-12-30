@@ -1,6 +1,7 @@
 ---
 title: "How Can Pelvic Tilt Cause Your Belly to Protrude? 5 Signs You Should Know"
 date: "2026-09-01"
+updated: "2026-12-30"
 lang: "en"
 category: "posture"
 excerpt: "Poor pelvic alignment pushes your belly forward, creating the appearance of excess weight even when you're fit. Recognizing these five signs can help you correct your posture and reduce belly protrusion naturally."

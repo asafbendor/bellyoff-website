@@ -1,6 +1,7 @@
 ---
 title: "Warum sammelt sich Bauchfett nach 40 an? Die Wissenschaft hinter viszeralem Fett und hormonellem Wandel"
 date: "2026-06-16"
+updated: "2026-12-30"
 lang: "de"
 category: "metabolism"
 excerpt: "Nach dem 40. Lebensjahr verändert sich der Körper: Hormone sinken, der Stoffwechsel verlangsamt sich, und Bauchfett wird hartnäckiger. Verstehen Sie die biologischen Gründe und erfahren Sie, wie gezieltes Training helfen kann."

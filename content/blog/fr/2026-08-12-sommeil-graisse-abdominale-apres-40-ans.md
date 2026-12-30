@@ -1,6 +1,7 @@
 ---
 title: "Comment le manque de sommeil augmente la graisse abdominale après 40 ans ?"
 date: "2026-08-12"
+updated: "2026-12-30"
 lang: "fr"
 category: "mindset"
 excerpt: "Le sommeil insuffisant perturbe vos hormones et ralentit votre métabolisme, favorisant l'accumulation de graisse au niveau du ventre. Découvrez pourquoi et comment retrouver un sommeil réparateur."

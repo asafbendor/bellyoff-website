@@ -1,6 +1,7 @@
 ---
 title: "Wie funktioniert Somatisches Gehen für die Bauchreduktion?"
 date: "2026-08-13"
+updated: "2026-12-30"
 lang: "de"
 category: "movement"
 excerpt: "Somatisches Gehen ist eine bewusste Bewegungspraxis, die Körperwahrnehmung mit gezieltem Training verbindet und besonders für Menschen ab 40 Jahren eine effektive Methode zur Bauchreduktion darstellt."

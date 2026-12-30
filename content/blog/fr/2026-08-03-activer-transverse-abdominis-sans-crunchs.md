@@ -1,6 +1,7 @@
 ---
 title: "Comment activer votre transverse abdominal sans faire de crunchs ?"
 date: "2026-08-03"
+updated: "2026-12-30"
 lang: "fr"
 category: "breathing"
 excerpt: "Découvrez comment engager votre muscle transverse de l'abdomen, le véritable corset naturel de votre corps, grâce à des techniques de respiration et de posture simples et efficaces."

@@ -1,6 +1,7 @@
 ---
 title: "¿Qué ralentiza realmente el metabolismo después de los 40?"
 date: "2026-07-22"
+updated: "2026-12-30"
 lang: "es"
 category: "metabolism"
 excerpt: "Después de los 40, el metabolismo se ralentiza principalmente por la pérdida de masa muscular y cambios hormonales, no simplemente por envejecer. Entender estos cambios es clave para mantener un peso saludable."

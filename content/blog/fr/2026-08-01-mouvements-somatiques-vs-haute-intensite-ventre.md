@@ -1,6 +1,7 @@
 ---
 title: "Mouvements somatiques ou exercices à haute intensité : lesquels choisir pour réduire le ventre ?"
 date: "2026-08-01"
+updated: "2026-12-30"
 lang: "fr"
 category: "movement"
 excerpt: "Les mouvements somatiques et l'exercice haute intensité offrent tous deux des résultats pour la réduction du ventre, mais ils fonctionnent différemment. Découvrez l'approche qui convient le mieux à votre corps après 40 ans."

@@ -1,6 +1,7 @@
 ---
 title: "Comment corriger sa posture sans aggraver son mal de dos ?"
 date: "2026-07-07"
+updated: "2026-12-30"
 lang: "fr"
 category: "posture"
 excerpt: "Les exercices de correction posturale peuvent soulager le mal de dos si on les pratique correctement. Découvrez les mouvements sûrs et efficaces adaptés aux adultes de 40 ans et plus."

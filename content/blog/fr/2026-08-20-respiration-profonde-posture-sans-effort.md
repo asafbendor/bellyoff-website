@@ -1,6 +1,7 @@
 ---
 title: "Comment la respiration profonde améliore votre posture sans effort ?"
 date: "2026-08-20"
+updated: "2026-12-30"
 lang: "fr"
 category: "breathing"
 excerpt: "La respiration profonde réaligne naturellement votre colonne vertébrale et engage vos muscles profonds, transformant votre posture en quelques minutes sans exercices forcés."

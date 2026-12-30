@@ -1,6 +1,7 @@
 ---
 title: "Wie anteriore Beckenneigung zu Bauchvorwölbung führt"
 date: "2026-06-29"
+updated: "2026-12-30"
 lang: "de"
 category: "posture"
 excerpt: "Anteriore Beckenneigung ist eine Fehlhaltung, bei der das Becken nach vorne kippt und die Bauchmuskulatur überdehnt wird. Dies führt zu einer sichtbaren Bauchvorwölbung, selbst wenn man nicht übergewichtig ist."

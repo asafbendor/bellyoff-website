@@ -1,6 +1,7 @@
 ---
 title: "Comment activer le transverse abdominal pour un ventre plus plat après 40 ans ?"
 date: "2026-07-20"
+updated: "2026-12-30"
 lang: "fr"
 category: "breathing"
 excerpt: "Le transverse abdominal est le muscle profond qui maintient votre ventre rentré naturellement. Découvrez pourquoi la plupart des programmes l'ignorent et comment l'activer efficacement."

@@ -1,6 +1,7 @@
 ---
 title: "Mouvements somatiques ou exercices intenses : lesquels choisir pour réduire la graisse abdominale ?"
 date: "2026-07-02"
+updated: "2026-12-30"
 lang: "fr"
 category: "movement"
 excerpt: "Les mouvements somatiques et l'exercice intense offrent deux approches différentes pour la réduction de la graisse du ventre. Découvrez laquelle convient le mieux à votre corps après 40 ans."

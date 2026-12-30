@@ -1,6 +1,7 @@
 ---
 title: "Warum sammelt sich Stress nach 40 im Bauch an?"
 date: "2026-08-07"
+updated: "2026-12-30"
 lang: "de"
 category: "mindset"
 excerpt: "Nach dem 40. Lebensjahr lagert der Körper Stress vermehrt als Bauchfett ein. Dies liegt an hormonellen Veränderungen und einem verlangsamten Stoffwechsel."

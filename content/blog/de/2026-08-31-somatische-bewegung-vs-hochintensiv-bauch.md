@@ -1,6 +1,7 @@
 ---
 title: "Somatische Bewegung oder hochintensives Training: Was ist besser für die Bauchreduktion?"
 date: "2026-08-31"
+updated: "2026-12-30"
 lang: "de"
 category: "movement"
 excerpt: "Für Menschen über 40 ist somatische Bewegung oft effektiver als intensives Training, wenn es um nachhaltige Bauchreduktion geht. Sie aktiviert tiefe Muskeln, reduziert Stress und schont die Gelenke."

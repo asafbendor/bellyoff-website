@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo activar el transverso abdominal para reducir la barriga?"
 date: "2026-08-19"
+updated: "2026-12-30"
 lang: "es"
 category: "breathing"
 excerpt: "El transverso abdominal es el músculo más profundo del abdomen y el que más impacto tiene en la reducción de grasa abdominal, pero la mayoría de programas de ejercicio lo ignoran completamente."

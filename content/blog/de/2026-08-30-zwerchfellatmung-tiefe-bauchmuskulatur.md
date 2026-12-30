@@ -1,6 +1,7 @@
 ---
 title: "Wie aktiviert Zwerchfellatmung die tiefe Bauchmuskulatur?"
 date: "2026-08-30"
+updated: "2026-12-30"
 lang: "de"
 category: "breathing"
 excerpt: "Zwerchfellatmung aktiviert die tiefe Bauchmuskulatur, indem sie den Beckenboden, die queren Bauchmuskeln und die inneren stabilisierenden Muskeln gezielt anspannt und koordiniert."

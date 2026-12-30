@@ -1,6 +1,7 @@
 ---
 title: "Pourquoi 10 minutes sont plus efficaces que 60 minutes pour le corps après 40 ans ?"
 date: "2026-07-10"
+updated: "2026-12-30"
 lang: "fr"
 category: "movement"
 excerpt: "À 40 ans et plus, le corps change. Découvrez pourquoi les séances courtes et ciblées surpassent les longues séances d'exercice pour brûler les graisses abdominales."

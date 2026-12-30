@@ -1,6 +1,7 @@
 ---
 title: "How Can Evening Breathing Routines Help Lower Cortisol and Reduce Belly Fat?"
 date: "2026-07-26"
+updated: "2026-12-30"
 lang: "en"
 category: "breathing"
 excerpt: "Evening breathing routines activate your parasympathetic nervous system, signaling your body to wind down and lower cortisol levels. This natural stress reduction helps reduce stubborn belly fat, especially for adults over 40."

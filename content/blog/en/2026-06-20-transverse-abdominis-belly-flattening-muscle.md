@@ -1,6 +1,7 @@
 ---
 title: "How to Activate Your Transverse Abdominis: The Hidden Muscle That Flattens Your Belly"
 date: "2026-06-20"
+updated: "2026-12-30"
 lang: "en"
 category: "breathing"
 excerpt: "The transverse abdominis is the deepest core muscle that wraps around your midsection like a corset. Most belly-reduction programs ignore it, but activating this muscle is key to visible results."

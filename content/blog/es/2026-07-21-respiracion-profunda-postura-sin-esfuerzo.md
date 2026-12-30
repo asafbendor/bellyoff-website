@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo la respiración profunda mejora tu postura sin esfuerzo?"
 date: "2026-07-21"
+updated: "2026-12-30"
 lang: "es"
 category: "breathing"
 excerpt: "La respiración profunda activa los músculos del núcleo y alinea automáticamente la columna vertebral, mejorando tu postura sin necesidad de pensar en ella."

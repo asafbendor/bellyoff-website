@@ -1,6 +1,7 @@
 ---
 title: "How Does Diaphragmatic Breathing Activate Your Deep Core Muscles?"
 date: "2026-07-31"
+updated: "2026-12-30"
 lang: "en"
 category: "breathing"
 excerpt: "Diaphragmatic breathing engages your deepest abdominal layers by creating intra-abdominal pressure and coordinating your diaphragm with your transverse abdominis, the muscle most responsible for core stability and belly reduction."

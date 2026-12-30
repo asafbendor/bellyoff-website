@@ -1,6 +1,7 @@
 ---
 title: "How to Use Evening Breathing Routines to Lower Cortisol and Reduce Belly Fat"
 date: "2026-06-26"
+updated: "2026-12-30"
 lang: "en"
 category: "breathing"
 excerpt: "Evening breathing routines can help regulate cortisol levels, your body's stress hormone, which directly impacts belly fat storage. Learn simple techniques to calm your nervous system and support your weight management goals before bed."

@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo reduce el caminar somático la grasa abdominal en adultos de 40+?"
 date: "2026-07-14"
+updated: "2026-12-30"
 lang: "es"
 category: "movement"
 excerpt: "El caminar somático es una técnica olvidada que conecta la conciencia corporal con el movimiento, activando los músculos profundos del abdomen y mejorando la postura para reducir la barriga de forma natural."

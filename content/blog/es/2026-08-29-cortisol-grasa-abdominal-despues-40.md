@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo el cortisol afecta la acumulación de grasa abdominal después de los 40?"
 date: "2026-08-29"
+updated: "2026-12-30"
 lang: "es"
 category: "metabolism"
 excerpt: "El cortisol es una hormona del estrés que, cuando se eleva crónicamente después de los 40, promueve el almacenamiento de grasa en el abdomen. Comprender esta conexión es clave para reducir la barriga de forma efectiva."

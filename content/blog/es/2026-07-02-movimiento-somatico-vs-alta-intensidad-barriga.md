@@ -1,6 +1,7 @@
 ---
 title: "¿Movimiento somático o ejercicio de alta intensidad para reducir la barriga? ¿Cuál funciona mejor después de los 40?"
 date: "2026-07-02"
+updated: "2026-12-30"
 lang: "es"
 category: "movement"
 excerpt: "El movimiento somático y el ejercicio de alta intensidad tienen beneficios diferentes para la reducción de grasa abdominal. A partir de los 40 años, el movimiento somático ofrece resultados más sostenibles con menos riesgo de lesión."

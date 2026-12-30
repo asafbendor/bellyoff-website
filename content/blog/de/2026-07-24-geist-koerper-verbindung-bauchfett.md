@@ -1,6 +1,7 @@
 ---
 title: "Wie beeinflusst die Geist-Körper-Verbindung die Bauchfetteinlagerung?"
 date: "2026-07-24"
+updated: "2026-12-30"
 lang: "de"
 category: "mindset"
 excerpt: "Der Zusammenhang zwischen Stress, Emotionen und Bauchfett ist wissenschaftlich belegt. Wenn wir verstehen, wie unser Geist unseren Körper beeinflusst, können wir gezielter gegen Bauchfett ankämpfen."

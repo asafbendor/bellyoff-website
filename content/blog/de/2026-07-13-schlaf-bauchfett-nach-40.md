@@ -1,6 +1,7 @@
 ---
 title: "Wie beeinflusst schlechter Schlaf die Bauchfettansammlung nach 40?"
 date: "2026-07-13"
+updated: "2026-12-30"
 lang: "de"
 category: "mindset"
 excerpt: "Schlechter Schlaf ist einer der häufigsten, aber unterschätzten Gründe für Bauchfettansammlung nach 40. Wenn Sie nachts nicht ausreichend ruhen, steigt Ihr Cortisol-Spiegel, was direkt zu Gewichtszunahme rund um die Taille führt."

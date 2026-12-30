@@ -1,6 +1,7 @@
 ---
 title: "¿Por qué el mal sueño aumenta la grasa abdominal después de los 40?"
 date: "2026-07-13"
+updated: "2026-12-30"
 lang: "es"
 category: "mindset"
 excerpt: "La falta de sueño de calidad acelera la acumulación de grasa en el vientre en adultos mayores de 40 años debido a cambios hormonales y metabólicos que ocurren durante la noche."

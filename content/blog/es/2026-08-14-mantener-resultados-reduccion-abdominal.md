@@ -1,6 +1,7 @@
 ---
 title: "¿Cómo mantener los resultados de tus prácticas de reducción abdominal?"
 date: "2026-08-14"
+updated: "2026-12-30"
 lang: "es"
 category: "movement"
 excerpt: "Descubre estrategias efectivas para preservar tus logros en la reducción abdominal después de comenzar con entrenamientos regulares."

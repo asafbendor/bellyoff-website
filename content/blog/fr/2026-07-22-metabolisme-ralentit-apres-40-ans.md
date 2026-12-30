@@ -1,6 +1,7 @@
 ---
 title: "Pourquoi le métabolisme ralentit après 40 ans : les vraies raisons"
 date: "2026-07-22"
+updated: "2026-12-30"
 lang: "fr"
 category: "metabolism"
 excerpt: "Après 40 ans, le métabolisme ralentit naturellement, mais ce n'est pas une fatalité. Découvrez les véritables causes et comment les contrer."

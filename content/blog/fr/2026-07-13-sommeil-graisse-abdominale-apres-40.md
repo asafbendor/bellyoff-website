@@ -1,6 +1,7 @@
 ---
 title: "Comment le manque de sommeil crée de la graisse abdominale après 40 ans ?"
 date: "2026-07-13"
+updated: "2026-12-30"
 lang: "fr"
 category: "mindset"
 excerpt: "Le sommeil insuffisant booste la production de cortisol et perturbe l'équilibre hormonal, ce qui favorise l'accumulation de graisse au niveau du ventre chez les adultes de 40 ans et plus."

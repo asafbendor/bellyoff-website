@@ -1,6 +1,7 @@
 ---
 title: "¿Cuál es la diferencia entre la grasa subcutánea y la grasa visceral del vientre?"
 date: "2026-07-28"
+updated: "2026-12-30"
 lang: "es"
 category: "metabolism"
 excerpt: "Conocer la diferencia entre estos dos tipos de grasa abdominal es clave para entender por qué el vientre es un área problemática después de los 40 años."

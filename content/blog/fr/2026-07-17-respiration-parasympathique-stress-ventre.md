@@ -1,6 +1,7 @@
 ---
 title: "Comment la respiration parasympathique réduit le stress et la graisse abdominale ?"
 date: "2026-07-17"
+updated: "2026-12-30"
 lang: "fr"
 category: "breathing"
 excerpt: "La respiration parasympathique active votre système nerveux de détente, réduit le cortisol et aide à diminuer la graisse du ventre. Découvrez comment cette technique simple transforme votre santé."
