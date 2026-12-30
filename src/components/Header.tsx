@@ -24,6 +24,8 @@ export default function Header({ lang }: { lang: Lang }) {
     segments[1] = newLang;
     const isBlogPost = segments[2] === 'blog' && Boolean(segments[3]);
     if (isBlogPost) return `/${newLang}/blog/`;
+    // The guides exist in English and Hebrew only: the other languages open their home page.
+    if (segments[2] === 'guides' && newLang !== 'en' && newLang !== 'he') return `/${newLang}/`;
     return segments.join('/');
   }
 
